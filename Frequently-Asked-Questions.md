@@ -1,0 +1,19 @@
+**Why have I been blocked? How long am I blocked for?**
+
+We block testers for failing to follow instructions during jobs or violating our policies in this Wiki or the guide (seen during tests). Blocks are permanent for everyone and mean you cannot do tasks with Rainforest in the future on the blocked account or any other account you create. You can read our Blocking Policy for more information.
+
+**How do I start testing for Rainforest?**
+
+You must register with a CrowdFlower channel or Amazon Turk and find our task “Test A Web Application.” Once you add your email address during a job, you can register for a Portal account and install our Chrome extension to get notified of new work. 
+
+**I don’t see jobs on CrowdFlower.**
+
+This is due to all the work being taken by testers using the Chrome extension. If you already have an account that has been paid by us in the last several months, you can sign into your Portal account and install the extension to get jobs. Otherwise, you must get a job on CrowdFlower directly (currently difficult due to this issue).
+
+**I haven’t received a job in X months.**
+
+This is likely because you haven’t completed a CrowdFlower job recently enough for us to be able to pay you. You must get a new Rainforest job on CrowdFlower to refresh your payment info, and then you can begin using the Chrome extension.
+
+**I can’t sign into the correct portal profile.**
+
+Each account on CrowdFlower is tied to one Rainforest Portal account. You may have the same email address tied to multiple accounts (this behavior has been fixed), so you’ll have to log in to one of the accounts and change the email address associated with it. If you’re not sure what your email address is on the account, you can see it while doing a job on the respective CrowdFlower account.
