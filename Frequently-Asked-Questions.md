@@ -4,11 +4,11 @@ We block testers for failing to follow instructions during jobs or violating our
 
 **How do I start testing for Rainforest?**
 
-You must register with a CrowdFlower channel or Amazon Turk and find our task “Test A Web Application.” Once you add your email address during a job, you can register for a Portal account and install our Chrome extension to get notified of new work. 
+You must register with a CrowdFlower channel or Amazon Turk and find our task “Test A Web Application.” Once you add your email address during a job, you can register for a Portal account and install our Chrome extension to get notified of new work. (This is currently difficult due to https://github.com/rainforestapp/tester-chrome-extension/issues/24)
 
 **I don’t see jobs on CrowdFlower.**
 
-This is due to all the work being taken by testers using the Chrome extension. If you already have an account that has been paid by us in the last several months, you can sign into your Portal account and install the extension to get jobs. Otherwise, you must get a job on CrowdFlower directly (currently difficult due to this issue).
+This is due to all the work being taken by testers using the Chrome extension. If you already have an account that has been paid by us in the last several months, you can sign into your Portal account and install the extension to get jobs. Otherwise, you must get a job on CrowdFlower directly (currently difficult due to https://github.com/rainforestapp/tester-chrome-extension/issues/24).
 
 **I haven’t received a job in X months.**
 
