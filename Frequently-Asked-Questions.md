@@ -1,6 +1,6 @@
 **Why have I been blocked? How long am I blocked for?**
 
-We block testers for failing to follow instructions during jobs or violating our policies in this Wiki or the guide (seen during tests). Blocks are permanent for everyone and mean you cannot do tasks with Rainforest in the future on the blocked account or any other account you create. You can read our Blocking Policy for more information.
+We block testers for failing to follow instructions during jobs or violating our policies in this Wiki or the guide (seen during tests). Blocks are permanent for everyone and mean you cannot do tasks with Rainforest in the future on the blocked account or any other account you create. You can read our [Blocking Policy](https://github.com/rainforestapp/tester-chrome-extension/wiki/Blocking-Policy) for more information.
 
 **How do I start testing for Rainforest?**
 
