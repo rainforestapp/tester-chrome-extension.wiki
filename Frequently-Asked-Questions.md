@@ -21,3 +21,7 @@ Each account on CrowdFlower is tied to one Rainforest Portal account. You may ha
 **Can I change my CrowdFlower ID used for payment?**
 
 Each CrowdFlower account has a different Rainforest Portal account associated with it. If you have done tests and gotten paid using your new ID, you can use it by logging into its portal account and reinstalling the Chrome extension. Otherwise, it is currently very difficult to start working on a new account due to this issue: https://github.com/rainforestapp/tester-chrome-extension/issues/24. You can check that page to see when there is an update and fix for this. 
+
+**When will you create an extension for Firefox?**
+
+At this time we don't have plans for a Firefox version of the extension, as we already have a high volume of Chrome extension users who want more work from us.
