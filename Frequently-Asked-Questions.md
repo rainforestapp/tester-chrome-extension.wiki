@@ -17,3 +17,7 @@ This is likely because you haven’t completed a CrowdFlower job recently enough
 **I can’t sign into the correct portal profile.**
 
 Each account on CrowdFlower is tied to one Rainforest Portal account. You may have the same email address tied to multiple accounts (this behavior has been fixed), so you’ll have to log in to one of the accounts and change the email address associated with it. If you’re not sure what your email address is on the account, you can see it while doing a job on the respective CrowdFlower account.
+
+**Can I change my CrowdFlower ID used for payment?**
+
+Each CrowdFlower account has a different Rainforest Portal account associated with it. If you have done tests and gotten paid using your new ID, you can use it by logging into its portal account and reinstalling the Chrome extension. Otherwise, it is currently very difficult to start working on a new account due to this issue: https://github.com/rainforestapp/tester-chrome-extension/issues/24. You can check that page to see when there is an update and fix for this. 
