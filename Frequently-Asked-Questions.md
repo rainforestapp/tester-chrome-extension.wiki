@@ -32,4 +32,5 @@ This is by design and expected.  The extension polls for work available to assig
 
 **Why am I getting paid less than what is shown under 'bonus paid' in my history ?**
 
-The payment you are receiving is correct.  Since this is an externally managed task, it does not automatically deduct the commission to the channel you are working from.  Once the payment is sent to your channel, it will only then automatically deduct the commission. So for instance, if you have earned $1.00 (100c) from a job and the channel you get paid to, takes 30%, you will receive $0.70.   Regular CrowdFlower tasks interface directly with the API and therefore show the true value from the start as it automatically takes into account the channel commission.
+The payment you are receiving is correct.  Since this is an externally managed task, it does not automatically deduct the commission to the channel you are working from. So for instance, if you have earned $1.00 (100c) from a job and the channel you get paid to takes 30 %, you will receive $0.70.  Other tasks on CrowdFlower interface directly with their API, therefore the value you see there is automatically adjusted to the channel's commission.
+
