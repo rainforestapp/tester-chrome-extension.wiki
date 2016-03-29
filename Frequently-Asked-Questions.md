@@ -26,9 +26,9 @@ Each CrowdFlower account has a different Rainforest Portal account associated wi
 
 At this time we don't have plans for a Firefox version of the extension, as we already have a high volume of Chrome extension users who want more work from us.
 
-**I am getting a lot of "Ooops: another worker accepted the job....", what's wrong ?**
+**I am getting a lot of "Another worker accepted the job before you....", what's wrong ?**
 
-This is by design and expected.  The extension polls for work available to assign to you.  Once it finds a job, it will pass along the assignment link to your browser in a new tab and open it, and only then, work is reserved to you. At any time during the process of checking, assigning, passing URL and opening, another person may have gotten the job before you, as everyone is competing for work from a common pool.  If there is another job available to assign, you will receive it, otherwise you will get the "oops" which simply means that there is no work AVAILABLE to assign to you at the moment. 
+This is by design and expected.  The extension polls for work available to assign to you.  Once it finds a job, it will pass along the assignment link to your browser in a new tab and open it, and only then, work is reserved to you. At any time during the process of checking, assigning, passing URL and opening, another person may have gotten the job before you, as everyone is competing for work from a common pool.  If there is another job available to assign, you will receive it, otherwise you will get this message, which simply means that there is no work AVAILABLE to assign to you at the moment. 
 
 **Why am I getting paid less than what is shown under 'bonus paid' in my history ?**
 
