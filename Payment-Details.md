@@ -1,4 +1,3 @@
-# **Payment**
 * You will receive 4c for each complete step (see note below)
 * After 10 approved jobs in a day, an additional bonus of whatever you made that day
 * After 100 approved jobs in a day, an additional 20% of whatever you made that day
