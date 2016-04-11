@@ -11,7 +11,7 @@ Our test guide has some pretty strict rules! Here are a few scenarios you might 
 * If I’m instructed to click the red button on a test, but the button is blue, is that a problem? Should I need to report this?
   - You should report this as “Other” - “I couldn’t follow the instructions.” There is no red button, so you can’t follow the instructions.
   
-* If I’m instructed to click on the "Update Settings" button and I only see an "Update Account" button, what should I do?
+* If I’m instructed to click on the "Update Settings" button and I only see an "update account" button, what should I do?
   - You should report this as “Other” - “I couldn’t follow the instructions.” You can’t click on an “Update Settings” button, because there is only an “Update Account” button. Quotes matter, including capitalization. 
 
 * If I’m instructed to click on the button that says “Done.” but the button says “Done” with no period, should that be reported?
