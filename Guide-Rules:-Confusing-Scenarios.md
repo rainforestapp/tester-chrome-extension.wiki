@@ -14,7 +14,9 @@ Our test guide has some pretty strict rules! Here are a few scenarios you might 
   - The message in quotes does not match the quotes in the instructions. Quotes matter, including punctuation.
 * The instructions ask if I see an option for “interviews” but I only see an option for “interview” with no “s” 
   - There is no “interviews” option because the “s” is missing. 
-  
+* The instructions ask if the button says "YOUR SCHEDULED RUNS" but the button says "YOUR SCHEDULED RUNS :"
+ - The quotes do no match because ":" is extra content
+
 ### **Examples of when to report “Other - I couldn’t follow the instructions”**
 * If I’m instructed to click the red button on a test, but the button is blue, is that a problem? Should I need to report this?
   - You should report this as “Other” - “I couldn’t follow the instructions.” There is no red button, so you can’t follow the instructions. 
