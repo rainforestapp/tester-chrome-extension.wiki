@@ -16,6 +16,8 @@ Our test guide has some pretty strict rules! Here are a few scenarios you might 
   - There is no “interviews” option because the “s” is missing. 
 * The instructions ask if the button says "YOUR SCHEDULED RUNS" but the button says "YOUR SCHEDULED RUNS :"
  - The quotes do no match because ":" is extra content
+*  The text inside the quotation is "Get My Quote" but the button says "Get my Quote" or "Banana" VS "banana" or "Log In" VS "LOG IN" or "Log in". In that case should I continue the hit or report? Here words in the web and quotation exactly matches except capitalization.
+- Report this. Matching quotes exactly matters -- including capitalization
 
 ### **Examples of when to report “Other - I couldn’t follow the instructions”**
 * If I’m instructed to click the red button on a test, but the button is blue, is that a problem? Should I need to report this?
