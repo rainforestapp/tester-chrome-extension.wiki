@@ -5,7 +5,13 @@ Our test guide has some pretty strict rules! Here are a few scenarios you might 
 * You answer a question with "no" or "other" that should have been answered with "yes"
 * You don't follow test instructions. (e.g You're asked to try to click on a disabled icon, but you only hover over the disabled icon)
 * You reported the step because you applied the "quote" rule inappropriately. For example, the instructions say to click the log in button next to the word "Attendees." I reported it because the button next to "Attendees." says "login" not "log in" 
- - The word in quotes was "Attendees" not "log in". You should not have reported this, so you got rejected. 
+ - The word in quotes was "Attendees" not "log in". You should not have reported this, so you got rejected.
+
+### Examples of when to answer "Yes"
+ 
+* Be tolerant of intentionally-vague tests.
+ - For example, a test asking "Can you click on the edit button?" should be answered "yes" whether the button says "Edit" , "edit" or just shows a pencil icon, because the instructions don't include quotes around the word "edit button"
+ - On the other hand, instructions asking "Can you click on the "edit" button?" should fail if the only button there says "Edit" because the instructions included quotes around the word "edit." Exact quote matches matter, including capitalization differences.
 
 ### **Examples of when to report “No”**
 * The instructions ask if the "home icon" is in the right hand corner, but it's in the left hand corner
