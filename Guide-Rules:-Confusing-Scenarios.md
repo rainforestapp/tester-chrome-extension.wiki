@@ -30,15 +30,15 @@ Our test guide has some pretty strict rules! Here are a few scenarios you might 
  - Report this. Matching quotes exactly matters -- including capitalization
 
 ### **Examples of when to report “Other - I couldn’t follow the instructions”**
-* If I’m instructed to click the red button on a test, but the button is blue, is that a problem? Should I need to report this?
-  - You should report this as “Other” - “I couldn’t follow the instructions.” There is no red button, so you can’t follow the instructions. 
-* If I’m instructed to click on the "Update Settings" button and I only see an "update account" button, what should I do?
-  - You should report this as “Other” - “I couldn’t follow the instructions.” You can’t click on an “Update Settings” button, because there is only an “update account” button. Quotes matter, including wording and capitalization. 
-* If I’m instructed to click on the button that says “Register” but the button says “Regster”, should that be reported?
-  - You should report this as “Other” - “I couldn’t follow the instructions.” You can’t follow the instructions because “Regster” does not exactly match “Register”
+* The instructions as you to click the red button on a test, but the button is blue.
+  - There is no red button, so you can’t follow the instructions. 
+* If you're instructed to click on the "Update Settings" button and you only see an "update account" button.
+  - You can’t click on an “Update Settings” button, because there is only an “update account” button. Quotes matter, including wording and capitalization. 
+* If you're instructed to click on the button that says “Register” but the button says “Regster”.
+  - You can’t follow the instructions because “Regster” does not exactly match “Register”, which is in quotes.
 
 ### **Examples of when to report “Other - the instructions are unclear”**
-* The instructions tell me to click on the button, but when I look at the screen I see 3 different buttons. I don’t know which one they want me to click.
+* The instructions say "Click on the button", but when you look at the screen you see 3 different buttons.
   - Report this as “Other - the instructions are unclear” since you have no way of knowing which button to click. 
 
 ### **Miscellaneous Questions**
