@@ -17,7 +17,7 @@ Our test guide has some pretty strict rules! Here are a few scenarios you might 
   - If the instructions ask `Click on the "Log In" button`, but there is only a “log in” button, answer Yes.
   - If the instructions ask `Click on the "Log In" button`, but there is only a “LOG IN” button, answer Yes.
 - There is one exception to the text-in-quote rule. If you see _ in the instructions, it is meant to be a placeholder for what you will see on the test. Do not report this. 
-  - If the instructions ask `Do you see a message that says "(_) Users Online"`   and you see `37 Users Online` , answer Yes
+  - If the instructions ask `Do you see a message that says "_ Users Online"`   and you see `37 Users Online` , answer Yes
 - When asked to `Click on the edit button` and there is a button with a pencil icon, that is OK. Answer Yes.
 - If the page looks wrong (e.g. styling is weird), but you can follow the instructions exactly and the question does not ask about the overall look of the page, answer Yes. If the test allows leaving subjective comments, write a note about the possible issue there.
 - If there are multiple questions asked and ALL of them are true, answer Yes.
