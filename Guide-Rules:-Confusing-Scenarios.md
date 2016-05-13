@@ -8,7 +8,7 @@ Our test guide has some pretty strict rules! Here are a few scenarios you might 
   
 ## Examples of when to answer "Yes"
 
-- Be tolerant of intentionally-vague tests, as long as it makes sense.
+- Be tolerant of intentionally-vague tests, as long as it makes sense.These tests are intentionally vague and SHOULD BE PASSED because the tester author DOES NOT include quotations around specific words, so what you see on the test doesn't have to match exactly.
   - If the instructions ask `Click on the login button` and there is a “Sign In” button, answer Yes.
   - If the instructions ask `Click the button to send a message` and there is a “Submit” button that looks like it will send a message, answer Yes.
   - If the instructions ask `Click on the login button` and there is a “Log In!” button, answer Yes.
