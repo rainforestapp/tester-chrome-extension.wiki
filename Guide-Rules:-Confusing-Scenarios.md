@@ -1,46 +1,64 @@
 Our test guide has some pretty strict rules! Here are a few scenarios you might find yourself in, along with what you should do. Of course this doesn't cover everything you may encounter, but hopefully these examples provide enough information that you can apply these concepts next time you're confused about what to do.
 
-### **Examples of when your work will be rejected**
-* You answer a question with "yes" that should have been answered with "no" or "other"
-* You answer a question with "no" or "other" that should have been answered with "yes"
-* You don't follow test instructions. (e.g You're asked to try to click on a disabled icon, but you only hover over the disabled icon)
-* You reported the step because you applied the "quote" rule inappropriately. For example, the instructions say to click the log in button next to the word "Attendees." I reported it because the button next to "Attendees." says "login" not "log in" 
- - The word in quotes was "Attendees" not "log in". You should not have reported this, so you got rejected.
 
-### Examples of when to answer "Yes"
- 
-* Be tolerant of intentionally-vague tests.
- - For example, a test asking "Can you click on the edit button?" should be answered "yes" whether the button says "Edit" , "edit" or just shows a pencil icon, because the instructions don't include quotes around the word "edit button"
- - On the other hand, instructions asking "Can you click on the "edit" button?" should fail if the only button there says "Edit" because the instructions included quotes around the word "edit." Exact quote matches matter, including capitalization differences.
+## **Examples of when your work will be rejected**
+* You answered a question with "yes" that should have been answered with "No"
+* You answered a question with "no" that should have been answered with "Yes"
+* You don't follow test instructions. (e.g. you were asked to try to click on a disabled icon, but you only hovered over the disabled icon)
+  
+## Examples of when to answer "Yes"
 
-### **Examples of when to report “No”**
-* The instructions ask if the "home icon" is in the right hand corner, but it's in the left hand corner
-* The instructions ask if I see a page with 4 images, but there are only 3 images
-* The instructions ask if I see the number "20" in the last row of the table, but I see the number "20.5" in the last row
-* The instructions ask if the website has a blue menu with 3 sections and a telephone number. Most things match up, but the menu is purple.
-* The instructions ask if “Your order has been confirmed!” is on the screen, but I see “Your order has been confirmed.” 
-  - The message in quotes does not match the quotes in the instructions. Quotes matter, including punctuation.
-* The instructions ask if a page loads that says "Results" but the page says "Results(273 matches found)"
- - The message in quotes does not match the quotes in the instructions. Quotes matter, including extra content.
-* The instructions ask if I see an option for “interviews” but I only see an option for “interview” with no “s” 
-  - There is no “interviews” option because the “s” is missing. 
-* The instructions ask if the button says "YOUR SCHEDULED RUNS" but the button says "YOUR SCHEDULED RUNS :"
- - The quotes do no match because ":" is extra content
-*  The text inside the quotation is "Get My Quote" but the button says "Get my Quote" or "Banana" VS "banana" or "Log In" VS "LOG IN" or "Log in". In that case should I continue the hit or report? Here words in the web and quotation exactly matches except capitalization.
- - Report this. Matching quotes exactly matters -- including capitalization
+- Be tolerant of intentionally-vague tests, as long as it makes sense.
+  - If the instructions ask `Click on the login button` and there is a “Sign In” button, answer Yes.
+  - If the instructions ask `Click the button to send a message` and there is a “Submit” button that looks like it will send a message, answer Yes.
+  - If the instructions ask `Click on the login button` and there is a “Log In!” button, answer Yes.
+  - If the instructions ask  `Click on the login button` and there is a “Click here to log in” button, answer Yes.
+- You must match quotes exactly, except in the case of capitalization differences.
+  - If the instructions ask `Click on the "Log In" button`, but there is only a “log in” button, answer Yes.
+  - If the instructions ask `Click on the "Log In" button`, but there is only a “LOG IN” button, answer Yes.
+- There is one exception to the text-in-quote rule. If you see _ in the instructions, it is meant to be a placeholder for what you will see on the test. Do not report this. 
+  - If the instructions ask `Do you see a message that says "(_) Users Online"`   and you see `37 Users Online` , answer Yes
+- When asked to `Click on the edit button` and there is a button with a pencil icon, that is OK. Answer Yes.
+- If the page looks wrong (e.g. styling is weird), but you can follow the instructions exactly and the question does not ask about the overall look of the page, answer Yes. If the test allows leaving subjective comments, write a note about the possible issue there.
+- If there are multiple questions asked and ALL of them are true, answer Yes.
 
-### **Examples of when to report “Other - I couldn’t follow the instructions”**
-* The instructions as you to click the red button on a test, but the button is blue.
-  - There is no red button, so you can’t follow the instructions. 
-* If you're instructed to click on the "Update Settings" button and you only see an "update account" button.
-  - You can’t click on an “Update Settings” button, because there is only an “update account” button. Quotes matter, including wording and capitalization. 
-* If you're instructed to click on the button that says “Register” but the button says “Regster”.
-  - You can’t follow the instructions because “Regster” does not exactly match “Register”, which is in quotes.
 
-### **Examples of when to report “Other - the instructions are unclear”**
-* The instructions say "Click on the button", but when you look at the screen you see 3 different buttons.
-  - Report this as “Other - the instructions are unclear” since you have no way of knowing which button to click. 
+## **Examples of when to report “No”**
 
-### **Miscellaneous Questions**
-* Are these strict rules useful to the test authors?
+- The answer to the question is No.
+- You could not follow the instructions, or the instructions were not clear enough to follow.
+- There was an unexpected error (one that is not mentioned in the instructions), answer No
+  - If the page does not load, answer No.
+  - If you you experience browser errors (e.g. browser crash),  website errors (e.g. red boxes showing up) or any other unexpected errors (e.g. alerts), answer No.
+- If your actions do not have expected consequences, answer No.
+  - E.g. if the instructions say `Click the "Continue" button to go the confirmation page`, but clicking the “Continue” button does nothing, answer No.
+- If you have to click on a button or dismiss a pop-up that’s not mentioned in the instructions to perform some specified action, answer No. Our team has worked to disable non-test related popups like “save password” and “browser update” popups.
+  - E.g. If the instructions ask `Does clicking "checkout now" bring you to your shopping cart?` but clicking  `checkout now` results in a pop up saying `"Are you sure you want to quit shopping?"` , answer No.
+- Report any mismatched text in quotes, including differences in spelling, spaces and punctuation (disregard capitalization).
+  - If the question asks `Do you see a "Log In" button?`, but there is only a “Sign In” button, answer No.
+  - If the question asks `Do you see a "Send" button?`, but there is only a “Submit” button, answer No.
+  - If the question asks `Do you see a "Log In" button?`, but there is only a “login” button, it answer No.
+  - If the question asks `Do you see a "Log In" button?` , but there is only a “Log In!” button, answer No.
+- There is one exception to the text-in-quotes rule: if you see `_` inside quotes, that means that any text is allowed. For example:
+  - If the instructions ask `Do you see a "Results (_)" button?` and there is a “Results (15)” button, answer Yes.
+- If the instructions are intentionally vague and general, follow them as closely as you can. You should report any errors that show up and anything that prevents you from completing the task.
+  - If the page looks wrong and the question asks whether the page looks OK, answer No.
+  - If the instructions ask  `Click on the login button` , but there is only a “login” link, answer No.
+  - Report obvious spelling errors in items you are asked to test. If the instructions ask  `Click on the login button` , but there is only a “loginn” button, answer No.
+  - E.g. when asked to `Go through the signup flow` do all the things you would normally do to sign up to a website. If you see an error or are unable to actually sign up, answer No.
+- If the question asks `Do you see a blue "Continue" button?`, but there is only a green “Continue” button, answer No.
+- Do not perform any actions that are not specified.
+  - If the question is `Do you see "Thank you" on the page?`  and you have to dismiss a pop-up that’s not mentioned to reveal the text, answer No.
+  - If the question asks `Do you see the title "hats"?`, but to see that you first have to expand the “clothes” menu, which is not mentioned, answer No.
+- If the question asks `Did you receive a notification?`, but there was no notification shown, answer No.
+- If there are multiple questions asked and ANY of them is false, answer No.
+- If the question asks `Is the home icon is in the right hand corner?` but it's in the left hand corner, answer No
+- If the question asks `Do you see a page with 4 images?` but there are only 3 images, answer No
+- If the question asks `Do you see the number 20 in the last row of the table?` but you see the number 20.5 in the last row, answer No.
+- If the instructions say `Click on the button` but there are 3 different buttons, answer No since you have no way of knowing which button to click.
+- If you see any pop-up or notification that is not mentioned in the instructions, answer No.
+  
+## **Miscellaneous Questions**
+- Are these strict rules useful to the test authors?
   - Yes! Following these rules will 1) Give them the feedback they need to improve their product 2) Help them write more accurate test instructions 3) Give them the confidence to rely on testers to catch subtle mistakes
+
