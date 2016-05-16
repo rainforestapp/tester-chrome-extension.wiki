@@ -1,6 +1,6 @@
 # Rainforest QA Guide to Good Testing
 
-During this job, you will use our terminal to test a website. For each step, you will be asked to perform some actions and answer a question with "Yes” or “No." If you do not follow these testing principles, your work will be rejected.
+During each job, you will use our terminal to test a website. For each step, you will be asked to perform some actions and answer a question with "Yes” or “No." If you do not follow these testing principles, your work will be rejected.
 
 ## 5 Principles of Testing:
 
@@ -13,3 +13,14 @@ During this job, you will use our terminal to test a website. For each step, you
 * There is one exception to the text-in-quote rule. If you see `_` in the instructions, it is meant to be a placeholder for what you will see on the test. Do not report this. (e.g. if the question asks `Do you see a message that says "Results (``_``)"`   and you see `Results (15)`, answer Yes).
 You can check out some potential test scenarios that will help you understand how to apply these principles in action:
 [See Examples](https://github.com/rainforestapp/tester-chrome-extension/wiki/Guide-Rules:-Confusing-Scenarios)
+
+## Your role as a Rainforest tester
+
+Being a great tester is purely about following the instructions in the test to the letter, and passing or failing the test as the steps require. Nothing else.
+ 
+ It is not your job to worry about…
+
+- whether failing a test will make a customer unhappy. The only thing you should worry about is whether your answer is correct or not. 
+- whether the answer is useful to the customer. If the answer is correct it is useful to the customer. 
+- providing the same result many times to one customer. It is the customer’s job to decide whether the issues you uncover are worth fixing or not. Your job is to tell them with 100% accuracy whether things are working or not.
+- making a judgement call to pass a test you are uncertain of. It is better to fail a test you are uncertain of than to pass a test you should fail. If you pass a test that you should fail, your work will be rejected. 
