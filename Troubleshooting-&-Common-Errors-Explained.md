@@ -19,6 +19,17 @@ If you can't get a working terminal for any job, try the following, one at a tim
 
 This message will appear if you have refreshed too many times - currently you can refresh a maximum of 4 times. If you request the job after that, you will see this message and have to close the tab and wait for a new job.
 
+### "You reached maximum of unsubmitted applications"
+
+You are only allowed to do one job at a time, and this will appear if one of the following happens:
+
+- You try cheat the system to do more than one job at a time.
+- You shared computers with another tester.
+- You receive a job too soon after an abandoned job (before it has timed-out)
+- Our backend is slow processing your completed job and you receive another job
+
+To resolve, make sure you are only using one account, doing one job at a time and you aren't sharing computers with another tester. Otherwise, the problem should resolve itself in a matter of minutes.
+
 ### "Your job could not be completed" popup
 
 This is a rare error that can happen at the beginning of a job if there is a problem connecting with our Punchclock service. Please check your network connection, and reload the page. If it continues to happen, send us a screenshot with the javascript console open.
