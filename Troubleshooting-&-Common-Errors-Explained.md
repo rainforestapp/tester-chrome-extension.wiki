@@ -1,0 +1,16 @@
+### "Another worker accepted the job before you...."
+
+This is by design and expected. The extension polls for work available to assign to you. Once it finds a job, it will pass along the assignment link to your browser in a new tab and open it, and only then, work is reserved to you. At any time during the process of checking, assigning, passing URL and opening, another person may have gotten the job before you, as everyone is competing for work from a common pool. If there is another job available to assign, you will receive it, otherwise you will get this message, which simply means that there is no work AVAILABLE to assign to you at the moment.
+
+### Black, unresponsive terminal
+
+If you receive a job and the terminal appears to load but remains black, try each of the following:
+
+- Wait a few moments and click a few times in the terminal to make sure it's not just loading slowly due to connection, or inactive due to a screensaver.
+- Refresh the page to get a new VM.
+- If you can't get a working VM, please report it to us with a screenshot.
+
+If you can't get a working terminal for any job, try the following, one at a time:
+
+- Remove any extensions (including adblock) that might interfere with the terminal loading.
+- Make sure Google Chrome is updated to the latest version.
