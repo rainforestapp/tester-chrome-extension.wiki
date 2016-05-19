@@ -18,3 +18,7 @@ If you can't get a working terminal for any job, try the following, one at a tim
 ### You have requested this job too often. Please return the work.
 
 This message will appear if you have refreshed too many times - currently you can refresh a maximum of 4 times. If you request the job after that, you will see this message and have to close the tab and wait for a new job.
+
+### "Your job could not be completed" popup
+
+This is a rare error that can happen at the beginning of a job if there is a problem connecting with our Punchclock service. Please check your network connection, and reload the page. If it continues to happen, send us a screenshot with the javascript console open.
