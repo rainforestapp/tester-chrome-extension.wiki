@@ -23,6 +23,10 @@ This message will appear if you have refreshed too many times - currently you ca
 
 This is a rare error that can happen at the beginning of a job if there is a problem connecting with our Punchclock service. Please check your network connection, and reload the page. If it continues to happen, send us a screenshot with the javascript console open.
 
+### Job abandoned
+
+This happens if you are idle for too long after receiving a job. You will have to wait for a new job. Please see our idle policy for up to date rules.
+
 ### A security error occurred - popup inside terminal
 
 If you see this message inside the terminal, try refreshing the page to get a new one - this usually resolves the problem.
