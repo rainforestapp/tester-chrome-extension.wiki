@@ -14,3 +14,7 @@ If you can't get a working terminal for any job, try the following, one at a tim
 
 - Remove any extensions (including adblock) that might interfere with the terminal loading.
 - Make sure Google Chrome is updated to the latest version.
+
+### You have requested this job too often. Please return the work.
+
+This message will appear if you have refreshed too many times - currently you can refresh a maximum of 4 times. If you request the job after that, you will see this message and have to close the tab and wait for a new job.
