@@ -22,3 +22,7 @@ This message will appear if you have refreshed too many times - currently you ca
 ### "Your job could not be completed" popup
 
 This is a rare error that can happen at the beginning of a job if there is a problem connecting with our Punchclock service. Please check your network connection, and reload the page. If it continues to happen, send us a screenshot with the javascript console open.
+
+### A security error occurred - popup inside terminal
+
+If you see this message inside the terminal, try refreshing the page to get a new one - this usually resolves the problem.
