@@ -8,7 +8,7 @@ If you receive a job and the terminal appears to load but remains black, try eac
 
 - Wait a few moments and click a few times in the terminal to make sure it's not just loading slowly due to connection, or inactive due to a screensaver.
 - Refresh the page to get a new VM.
-- If you can't get a working VM, please report it to us with a screenshot.
+- If you can't get a working VM, please report it to us with a screenshot. Check the javascript developer console for any errors that might help us debug.
 
 If you can't get a working terminal for any job, try the following, one at a time:
 
