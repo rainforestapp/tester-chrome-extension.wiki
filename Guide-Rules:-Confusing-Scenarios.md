@@ -39,6 +39,7 @@ Our test guide has some pretty strict rules! Here are a few scenarios you might 
   - If the question asks `Do you see a "Send" button?`, but there is only a “Submit” button, answer No.
   - If the question asks `Do you see a "Log In" button?`, but there is only a “login” button, it answer No.
   - If the question asks `Do you see a "Log In" button?` , but there is only a “Log In!” button, answer No.
+* If the question asks `Type Halloween into the search box. Did you find "Halloween"?` but on the page it says #345 Halloween, answer No. The author should either mention #345 inside the quotes, write the instructions as "_ Halloween", or not use quotes around Halloween. 
 - There is one exception to the text-in-quotes rule: if you see `_` inside quotes, that means that any text is allowed. For example:
   - If the instructions ask `Do you see a "Results (_)" button?` and there is a “Results (15)” button, answer Yes.
 - If the instructions are intentionally vague and general, follow them as closely as you can. You should report any errors that show up and anything that prevents you from completing the task.
