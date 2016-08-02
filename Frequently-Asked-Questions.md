@@ -4,15 +4,27 @@ We block testers for failing to follow instructions during jobs or violating our
 
 **How do I start testing for Rainforest?**
 
-You must register with a CrowdFlower channel or Amazon Turk and find our task “Test A Web Application.” Once you add your email address during a job, you can register for a Portal account and install our Chrome extension to get notified of new work. (This is currently difficult due to https://github.com/rainforestapp/tester-chrome-extension/issues/24)
+As of July 2016, we've stopped accepting new testers until the need comes up again in the future. We hope this will allow us to focus on providing better quality results to our customers, along with a better quality testing environment for all of you.
+
+That being said, welcome to all the new testers that have joined us recently! We're excited to have you! Keep up the good work, everyone!
 
 **I don’t see jobs on CrowdFlower.**
 
-This is due to all the work being taken by testers using the Chrome extension. If you already have an account that has been paid by us in the last several months, you can sign into your Portal account and install the extension to get jobs. Otherwise, you must get a job on CrowdFlower directly (currently difficult due to https://github.com/rainforestapp/tester-chrome-extension/issues/24).
+This is due to all the work being taken by testers using the Chrome extension. If you already have an account that has been paid by us in the last several months, you can sign into your Portal account and install the extension to get jobs. 
+
+If you want to become a new tester, this currently isn't possible. We are not accepting new testers through CrowdFlower at this time. 
 
 **I haven’t received a job in X months.**
 
-This is likely because you haven’t completed a CrowdFlower job recently enough for us to be able to pay you. You must get a new Rainforest job on CrowdFlower to refresh your payment info, and then you can begin using the Chrome extension.
+This is likely because you haven’t completed a CrowdFlower job recently enough for us to be able to pay you. You must get a new Rainforest job on CrowdFlower to refresh your payment info, and then you can begin using the Chrome extension. It is currently impossible to do this since we aren't publishing jobs directly on CrowdFlower. 
+
+**I receive less jobs than I used to. Can you fix this?**
+
+The amount of jobs available to our testers depends on the amount of jobs our customers release. As we grow and add more customers, there will be more jobs available for everyone.
+
+**Why am I getting training jobs if I’ve been a tester for a long time?**
+
+If we create new training jobs, we release them to all testers, included testers who have been with us a while. This gives older testers a chance to refresh their memories, and gives us a chance to retrain testers on any updated testing rules we might have. 
 
 **I can’t sign into the correct portal profile.**
 
@@ -20,7 +32,7 @@ Each account on CrowdFlower is tied to one Rainforest Portal account. You may ha
 
 **Can I change my CrowdFlower ID used for payment?**
 
-Each CrowdFlower account has a different Rainforest Portal account associated with it. If you have done tests and gotten paid using your new ID, you can use it by logging into its portal account and reinstalling the Chrome extension. Otherwise, it is currently very difficult to start working on a new account due to this issue: https://github.com/rainforestapp/tester-chrome-extension/issues/24. You can check that page to see when there is an update and fix for this. 
+Not at this time, unless you already more than one Rainforest profile. Each CrowdFlower account has a different Rainforest Portal account associated with it. If you have done tests and gotten paid using your new ID, you can use it by logging into its portal account and reinstalling the Chrome extension. Otherwise, it is currently impossible to create a new account through CrowdFlower since we aren't currently accepting new testers/new accounts. 
 
 **When will you create an extension for Firefox?**
 
