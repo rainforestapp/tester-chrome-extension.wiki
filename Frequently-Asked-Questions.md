@@ -2,6 +2,11 @@
 
 We block testers for failing to follow instructions during jobs or violating our policies in this Wiki or the guide (seen during tests). Blocks are permanent for everyone and mean you cannot do tasks with Rainforest in the future on the blocked account or any other account you create. You can read our [Blocking Policy](https://github.com/rainforestapp/tester-chrome-extension/wiki/Blocking-Policy) for more information.
 
+**How many rejections can I receive before I'm blocked?**
+
+A tester will be blocked after receiving 20 rejections within 30 days, or 10 training jobs rejections in a row. Rejections aren't the only thing that can result in a block, however. You can read our [Blocking Policy](https://github.com/rainforestapp/tester-chrome-extension/wiki/Blocking-Policy) for more information.
+
+
 **How do I start testing for Rainforest?**
 
 As of July 2016, we've stopped accepting new testers until the need comes up again in the future. We hope this will allow us to focus on providing better quality results to our customers, along with a better quality testing environment for all of you.
@@ -21,6 +26,10 @@ This is likely because you haven’t completed a CrowdFlower job recently enough
 **I receive less jobs than I used to. Can you fix this?**
 
 The amount of jobs available to our testers depends on the amount of jobs our customers release. As we grow and add more customers, there will be more jobs available for everyone.
+
+**Do rejections affect the amount or type of jobs I get ?**
+
+No. Rejections will not affect the number of jobs you receive or the amount of steps, unless an author has banned you from receiving their tests.  This will not happen if you follow instructions.
 
 **Why am I getting training jobs if I’ve been a tester for a long time?**
 
@@ -46,7 +55,10 @@ This is by design and expected.  The extension polls for work available to assig
 
 The payment you are receiving is correct.  Since this is an externally managed task, it does not automatically deduct the commission to the channel you are working from. So for instance, if you have earned $1.00 (100c) from a job and the channel you get paid to takes 30 %, you will receive $0.70.  Other tasks on CrowdFlower interface directly with their API, therefore the value you see there is automatically adjusted to the channel's commission.
 
-**Do rejections affect the amount or type of jobs I get ?**
+**What are the testing rules?**
 
-No. Rejections will not affect the number of jobs you receive or the amount of steps, unless an author has banned you from receiving their tests.  This will not happen if you follow instructions.
+You can find our [testing rules here!](https://github.com/rainforestapp/tester-chrome-extension/wiki/Guide-Rules-&-Tester-Role) 
 
+**Do you have any examples of test scenarios I might find myself in?**
+ 
+Yes, you can see visit this page to see various [test situations](https://github.com/rainforestapp/tester-chrome-extension/wiki/Guide-Rules:-Confusing-Scenarios) you might run into!
