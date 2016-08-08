@@ -1,6 +1,7 @@
 - If you lie or cheat during tests, you will be permanently blocked from doing Rainforest tasks.
 - Your block may be automated after a certain number of failures, or you may be blocked at any time at an admin's discretion.
 - You will not be blocked for reporting a bug. If you are not confident the answer is "Yes," it is safer to report.
+- You can be blocked by a Rainforest admin for being rude to a customer or admin
 - Once blocked, you are prohibited from doing work on any other account you may have or create.
 
 Examples of bad behavior that will result in a block:
