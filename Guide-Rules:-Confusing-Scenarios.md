@@ -18,6 +18,7 @@ Our test guide has some pretty strict rules! Here are a few scenarios you might 
   - If the instructions ask `Click on the "Log In" button`, but there is only a “LOG IN” button, answer Yes.
 - There is one exception to the text-in-quote rule. If you see _ in the instructions, it is meant to be a placeholder for what you will see on the test. Do not report this. 
   - If the instructions ask `Do you see a message that says "_ Users Online"`   and you see `37 Users Online` , answer Yes
+- If the question asks `Are you brought to a new test page with the title "Unnamed Test"?` but the page says #47211 Unnamed Test, answer Yes. `Unnamed Test` is clearly the title and #47211 is separate.
 - When asked to `Click on the edit button` and there is a button with a pencil icon, that is OK. Answer Yes.
 - If the page looks wrong (e.g. styling is weird), but you can follow the instructions exactly and the question does not ask about the overall look of the page, answer Yes. If the test allows leaving subjective comments, write a note about the possible issue there.
 - If there are multiple questions asked and ALL of them are true, answer Yes.
@@ -40,7 +41,6 @@ Our test guide has some pretty strict rules! Here are a few scenarios you might 
   - If the question asks `Do you see a "Log In" button?`, but there is only a “login” button, it answer No.
   - If the question asks `Do you see a "Log In" button?` , but there is only a “Log In!” button, answer No.
   - If the instruction says`Click on the button which says something like "Run tests"` and the website says "Run test", answer No. The test author is using quotes inappropriately. If they didn't want you to worry about looking for the exact phrase, they should not have used quotes around "Run tests".Them saying something like beforehand doesn't change the rule.
-* If the question asks `Type Halloween into the search box. Did you find "Halloween"?` but on the page it says #345 Halloween, answer No. The author should either mention #345 inside the quotes, write the instructions as "_ Halloween", or not use quotes around Halloween. 
 - There is one exception to the text-in-quotes rule: if you see `_` inside quotes, that means that any text is allowed. For example:
   - If the instructions ask `Do you see a "Results (_)" button?` and there is a “Results (15)” button, answer Yes.
 - If the instructions are intentionally vague and general, follow them as closely as you can. You should report any errors that show up and anything that prevents you from completing the task.
