@@ -39,7 +39,6 @@ Our test guide has some pretty strict rules! Here are a few scenarios you might 
   - If the question asks `Do you see a "Log In" button?`, but there is only a “Sign In” button, answer No.
   - If the question asks `Do you see a "Send" button?`, but there is only a “Submit” button, answer No.
   - If the question asks `Do you see a "Log In" button?`, but there is only a “login” button, it answer No.
-  - If the question asks `Do you see a "Log In" button?` , but there is only a “Log In!” button, answer No.
   - If the instruction says`Click on the button which says something like "Run tests"` and the website says "Run test", answer No. The test author is using quotes inappropriately. If they didn't want you to worry about looking for the exact phrase, they should not have used quotes around "Run tests".Them saying something like beforehand doesn't change the rule.
 - There is one exception to the text-in-quotes rule: if you see `_` inside quotes, that means that any text is allowed. For example:
   - If the instructions ask `Do you see a "Results (_)" button?` and there is a “Results (15)” button, answer Yes.
