@@ -13,6 +13,7 @@ Our test guide has some pretty strict rules! Here are a few scenarios you might 
   - If the instructions ask `Click the button to send a message` and there is a “Submit” button that looks like it will send a message, answer Yes.
   - If the instructions ask `Click on the login button` and there is a “Log In!” button, answer Yes.
   - If the instructions ask  `Click on the login button` and there is a “Click here to log in” button, answer Yes.
+ - If the instructions ask `Does the page say “Google”?` and you can see “Google” as a title and other words below or after it, answer “Yes”. The page does say “Google”, even though it also contains other things.
 - You must match quotes exactly, except in the case of capitalization differences.
   - If the instructions ask `Click on the "Log In" button`, but there is only a “log in” button, answer Yes.
   - If the instructions ask `Click on the "Log In" button`, but there is only a “LOG IN” button, answer Yes.
@@ -22,7 +23,7 @@ Our test guide has some pretty strict rules! Here are a few scenarios you might 
 - When asked to `Click on the edit button` and there is a button with a pencil icon, that is OK. Answer Yes.
 - If the page looks wrong (e.g. styling is weird), but you can follow the instructions exactly and the question does not ask about the overall look of the page, answer Yes. If the test allows leaving subjective comments, write a note about the possible issue there.
 - If there are multiple questions asked and ALL of them are true, answer Yes.
-
+- If the instructions ask `Click the "Create" button` but you see a button that has Create with a symbol next to it (e.g. `+Create`), answer Yes. Most symbols can't be "typed out" so it is acceptable for the author not to include the symbol in the quotes. 
 
 ## **Examples of when to report “No”**
 
@@ -43,9 +44,11 @@ Our test guide has some pretty strict rules! Here are a few scenarios you might 
 - There is one exception to the text-in-quotes rule: if you see `_` inside quotes, that means that any text is allowed. For example:
   - If the instructions ask `Do you see a "Results (_)" button?` and there is a “Results (15)” button, answer Yes.
 - If the instructions are intentionally vague and general, follow them as closely as you can. You should report any errors that show up and anything that prevents you from completing the task.
+  - If the instructions ask 
   - If the page looks wrong and the question asks whether the page looks OK, answer No.
   - If the instructions ask  `Click on the login button` , but there is only a “login” link, answer No.
-  - Report obvious spelling errors in items you are asked to test. If the instructions ask  `Click on the login button` , but there is only a “loginn” button, answer No.
+  -  You should report obvious typos in specific things you are being asked to test, and always report a typo if it involves quoted instructions. If you see a typo in something you aren’t asked to test, you should mention it in the test notes if they are enabled for that specific job. If the instructions ask  `Click on the login 
+button` , but there is only a “loginn” button, answer No.
   - E.g. when asked to `Go through the signup flow` do all the things you would normally do to sign up to a website. If you see an error or are unable to actually sign up, answer No.
 - If the question asks `Do you see a blue "Continue" button?`, but there is only a green “Continue” button, answer No.
 - Do not perform any actions that are not specified.
@@ -58,8 +61,8 @@ Our test guide has some pretty strict rules! Here are a few scenarios you might 
 - If the question asks `Do you see the number 20 in the last row of the table?` but you see the number 20.5 in the last row, answer No.
 - If the instructions say `Click on the button` but there are 3 different buttons, answer No since you have no way of knowing which button to click.
 - If you see any pop-up or notification that is not mentioned in the instructions, answer No.
-  
-## **Miscellaneous Questions**
+* If the instructions ask `Do you see a message that says something to the effect of "Looks like there aren't any strength numbers in the system for" followed by the name of the athlete?` - where the author did not put the whole sentence inside the quote, instead, he mentioned after the quote that the message is followed by a name. You should report this as no. If a test author uses quotes, it’s okay to quote only part of the message, but they can’t use terms like “something like, something to the effect of, etc.” They need to specifically say what you were are looking for if they are using quotes. 
+**Miscellaneous Questions**
 - Are these strict rules useful to the test authors?
   - Yes! Following these rules will 1) Give them the feedback they need to improve their product 2) Help them write more accurate test instructions 3) Give them the confidence to rely on testers to catch subtle mistakes
 
