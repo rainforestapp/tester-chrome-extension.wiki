@@ -13,17 +13,19 @@ Our test guide has some pretty strict rules! Here are a few scenarios you might 
   - If the instructions ask `Click the button to send a message` and there is a “Submit” button that looks like it will send a message, answer Yes.
   - If the instructions ask `Click on the login button` and there is a “Log In!” button, answer Yes.
   - If the instructions ask  `Click on the login button` and there is a “Click here to log in” button, answer Yes.
- - If the instructions ask `Does the page say “Google”?` and you can see “Google” as a title and other words below or after it, answer “Yes”. The page does say “Google”, even though it also contains other things.
 - You must match quotes exactly, except in the case of capitalization differences.
   - If the instructions ask `Click on the "Log In" button`, but there is only a “log in” button, answer Yes.
   - If the instructions ask `Click on the "Log In" button`, but there is only a “LOG IN” button, answer Yes.
 - There is one exception to the text-in-quote rule. If you see _ in the instructions, it is meant to be a placeholder for what you will see on the test. Do not report this. 
   - If the instructions ask `Do you see a message that says "_ Users Online"`   and you see `37 Users Online` , answer Yes
 - If the question asks `Are you brought to a new test page with the title "Unnamed Test"?` but the page says #47211 Unnamed Test, answer Yes. `Unnamed Test` is clearly the title and #47211 is separate.
+- If the instructions ask `Does the page say “Search Engine”?` and you can see `Search Engine` as a title and other words below or after it, answer Yes. The page does say `Search Engine`, even though it also contains other things.
+* If the instructions say `Click on the first property. Do the headers say "Example Header 1" and "Example Header 2"?` and the headers do say that, but a comma separates them, answer Yes. The headers are both displayed exactly how you see them in the quoted instructions. The comma is not part of either header, it is just separating the two. 
 - When asked to `Click on the edit button` and there is a button with a pencil icon, that is OK. Answer Yes.
 - If the page looks wrong (e.g. styling is weird), but you can follow the instructions exactly and the question does not ask about the overall look of the page, answer Yes. If the test allows leaving subjective comments, write a note about the possible issue there.
 - If there are multiple questions asked and ALL of them are true, answer Yes.
 - If the instructions ask `Click the "Create" button` but you see a button that has Create with a symbol next to it (e.g. `+Create`), answer Yes. Most symbols can't be "typed out" so it is acceptable for the author not to include the symbol in the quotes. 
+* If the instructions asks `Do you see a message that starts with "This is the beginning of a"?` and you see a message that says `This is the beginning of a very long message`, answer Yes. The instruction asked you to look for specific words within the message, and the beginning of the message quoted in the instructions is exactly how you see the beginning of the message displayed on the page. (Note: see "No" section on when to report these types of partial-quote questions)
 
 ## **Examples of when to report “No”**
 
