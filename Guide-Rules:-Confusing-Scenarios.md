@@ -30,6 +30,7 @@ Our test guide has some pretty strict rules! Here are a few scenarios you might 
 ## **Examples of when to report “No”**
 
 - The answer to the question is No.
+* If a test author includes an instruction like this, ignore it `Note: Please complete all steps -- even if a step fails. ` You must **always** report a step as No if it fails. 
 - You could not follow the instructions, or the instructions were not clear enough to follow.
 - There was an unexpected error (one that is not mentioned in the instructions), answer No
   - If the page does not load, answer No.
