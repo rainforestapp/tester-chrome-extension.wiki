@@ -19,18 +19,13 @@ Our test guide has some pretty strict rules! Here are a few scenarios you might 
 - There is one exception to the text-in-quote rule. If you see _ in the instructions, it is meant to be a placeholder for what you will see on the test. Do not report this. 
   - If the instructions ask `Do you see a message that says "_ Users Online"`   and you see `37 Users Online` , answer Yes
 - If the question asks `Are you brought to a new test page with the title "Unnamed Test"?` but the page says #47211 Unnamed Test, answer Yes. `Unnamed Test` is clearly the title and #47211 is separate.
-- If the instructions ask `Does the page say “Search Engine”?` and you can see `Search Engine` as a title and other words below or after it, answer Yes. The page does say `Search Engine`, even though it also contains other things.
-* If the instructions say `Click on the first property. Do the headers say "Example Header 1" and "Example Header 2"?` and the headers do say that, but a comma separates them, answer Yes. The headers are both displayed exactly how you see them in the quoted instructions. The comma is not part of either header, it is just separating the two. 
 - When asked to `Click on the edit button` and there is a button with a pencil icon, that is OK. Answer Yes.
 - If the page looks wrong (e.g. styling is weird), but you can follow the instructions exactly and the question does not ask about the overall look of the page, answer Yes. If the test allows leaving subjective comments, write a note about the possible issue there.
 - If there are multiple questions asked and ALL of them are true, answer Yes.
-- If the instructions ask `Click the "Create" button` but you see a button that has Create with a symbol next to it (e.g. `+Create`), answer Yes. Most symbols can't be "typed out" so it is acceptable for the author not to include the symbol in the quotes. 
-* If the instructions asks `Do you see a message that starts with "This is the beginning of a"?` and you see a message that says `This is the beginning of a very long message`, answer Yes. The instruction asked you to look for specific words within the message, and the beginning of the message quoted in the instructions is exactly how you see the beginning of the message displayed on the page. (Note: see "No" section on when to report these types of partial-quote questions)
 
 ## **Examples of when to report “No”**
 
 - The answer to the question is No.
-* If a test author includes an instruction like this, ignore it `Note: Please complete all steps -- even if a step fails. ` You must **always** report a step as No if it fails. 
 - You could not follow the instructions, or the instructions were not clear enough to follow.
 - There was an unexpected error (one that is not mentioned in the instructions), answer No
   - If the page does not load, answer No.
@@ -43,16 +38,11 @@ Our test guide has some pretty strict rules! Here are a few scenarios you might 
   - If the question asks `Do you see a "Log In" button?`, but there is only a “Sign In” button, answer No.
   - If the question asks `Do you see a "Send" button?`, but there is only a “Submit” button, answer No.
   - If the question asks `Do you see a "Log In" button?`, but there is only a “login” button, it answer No.
-  - If the instruction says`Click on the button which says something like "Run tests"` and the website says "Run test", answer No. The test author is using quotes inappropriately. If they didn't want you to worry about looking for the exact phrase, they should not have used quotes around "Run tests".Them saying something like beforehand doesn't change the rule.
 - There is one exception to the text-in-quotes rule: if you see `_` inside quotes, that means that any text is allowed. For example:
   - If the instructions ask `Do you see a "Results (_)" button?` and there is a “Results (15)” button, answer Yes.
 - If the instructions are intentionally vague and general, follow them as closely as you can. You should report any errors that show up and anything that prevents you from completing the task.
-  - If the instructions ask 
   - If the page looks wrong and the question asks whether the page looks OK, answer No.
   - If the instructions ask  `Click on the login button` , but there is only a “login” link, answer No.
-  -  You should report obvious typos in specific things you are being asked to test, and always report a typo if it involves quoted instructions. If you see a typo in something you aren’t asked to test, you should mention it in the test notes if they are enabled for that specific job. If the instructions ask  `Click on the login 
-button` , but there is only a “loginn” button, answer No.
-  - E.g. when asked to `Go through the signup flow` do all the things you would normally do to sign up to a website. If you see an error or are unable to actually sign up, answer No.
 - If the question asks `Do you see a blue "Continue" button?`, but there is only a green “Continue” button, answer No.
 - Do not perform any actions that are not specified.
   - If the question is `Do you see "Thank you" on the page?`  and you have to dismiss a pop-up that’s not mentioned to reveal the text, answer No.
@@ -64,8 +54,31 @@ button` , but there is only a “loginn” button, answer No.
 - If the question asks `Do you see the number 20 in the last row of the table?` but you see the number 20.5 in the last row, answer No.
 - If the instructions say `Click on the button` but there are 3 different buttons, answer No since you have no way of knowing which button to click.
 - If you see any pop-up or notification that is not mentioned in the instructions, answer No.
-* If the instructions ask `Do you see a message that says something to the effect of "Looks like there aren't any strength numbers in the system for" followed by the name of the athlete?` - where the author did not put the whole sentence inside the quote, instead, he mentioned after the quote that the message is followed by a name. You should report this as no. If a test author uses quotes, it’s okay to quote only part of the message, but they can’t use terms like “something like, something to the effect of, etc.” They need to specifically say what you were are looking for if they are using quotes. 
+
 **Miscellaneous Questions**
 - Are these strict rules useful to the test authors?
   - Yes! Following these rules will 1) Give them the feedback they need to improve their product 2) Help them write more accurate test instructions 3) Give them the confidence to rely on testers to catch subtle mistakes
 
+# September Additions!
+## When to say "No"
+- If the instructions say `Go to the page "www.test.com/help.rl/". Are you redirected to "/help/"?` answer No. If the instructions asked it in a more specific way it would be acceptable (e.g. Are you redirected to a URL that ends with '/help/'), but it's not specific enough to be clear.
+- You should report obvious typos in specific things you are being asked to test, and always report a typo if it involves quoted instructions. If you see a typo in something you aren’t asked to test, you should mention it in the test notes if they are enabled for that specific job.
+  -  If the instructions ask `Click on the login button` , but there is only a “loginn” button, answer No.
+- If the instructions ask `Do you see a message that says something to the effect of "Looks like there aren't any strength numbers in the system for" followed by the name of the athlete?` - where the author did not put the whole sentence inside the quote, instead, he mentioned after the quote that the message is followed by a name. You should report this as no. If a test author uses quotes, it’s okay to quote only part of the message, but they can’t use terms like “something like, something to the effect of, etc.” They need to specifically say what you are looking for if they are using quotes.
+* If the instruction says`Click on the button which says something like "Run tests"` and the website says "Run test", answer No. The test author is using quotes inappropriately. If they didn't want you to worry about looking for the exact phrase, they should not have used quotes around "Run tests". Them saying something like beforehand doesn't change the rule.
+
+## When to say "Yes"
+- If the instructions say `Click on the first property. Do the headers say "Example Header 1" and "Example Header 2"?` and the headers do say that, but a comma separates them, answer Yes. The headers are both displayed exactly how you see them in the quoted instructions. The comma is not part of either header, it is just separating the two.
+- If a test author includes an instruction like this, ignore it `Note: Please complete all steps -- even if a step fails.` You must **always** report a step as No if it fails. 
+- If the instructions say `Fill out the "name" field with "Jazmin"` but the form has two `name` fields, answer No. It’s impossible for you to know which `name` field they want you to use. 
+- If the instructions say `Select the following state from the dropdown menu: Alabama` but the dropdown shows `AL` (the abbreviation for Alabama), answer Yes. There were no quotes around `Alabama` in the instructions, so the abbreviation `AL` is acceptable. 
+- If the instructions ask `Does the page say “Search Engine”?` and you can see `Search Engine` as a title and other words below or after it, answer Yes. The page does say`Search Engine`, even though it also contains other things.
+- If the instructions ask `Click the "Create" button` but you see a button that has Create with a symbol next to it (e.g. `+Create`), answer Yes. Most symbols can't be "typed out" so it is acceptable for the author not to include the symbol in the quotes.
+- If the instructions asks `Do you see a message that starts with "This is the beginning of a"?` and you see a message that says `This is the beginning of a very long message`, answer Yes. The instruction asked you to look for specific words within the message, and the beginning of the message quoted in the instructions is exactly how you see the beginning of the message displayed on the page. (Note: see "No" section on when to report these types of partial-quote questions)
+- Instructions say `Enter the email address "nobody@there.com" and password "123456". Are you able to log in?` The instructions don’t specifically tell me to log in through. Two subtle things:
+  1. If it asked  `are you able to log in?` (like above), this implies you must do something after typing in the username and password. You have to try logging in order to answer the question, so you should do whatever is reasonable to log in. In this case you should answer Yes, unless you try and you’re actually unable to log in.
+  2. However, if the question ended with `are you logged in?`  (not `are you able to login?` ) you should answer "No" without trying to log in. In this case the question doesn’t ask if you can try to sign, just if you are signed in,  and you shouldn't do something you were not asked to.
+
+**Important Note:** You must always report a bug, even if you don’t always see your bug count go up. There are two reasons why you might not see your bug count go up — either people experienced the bug and didn’t report it (which is bad testing behavior), or people didn’t experience the same bug as you. 
+* Example question: The instructions ask `Do you see a dropdown from  0 - 20?` but the dropdown is from 1 - 20. I reported this several times, but I never see my bug count go up. Should I continue to report this?
+ - Answer: Yes, you are correct to report this. Please continue to do so. 
