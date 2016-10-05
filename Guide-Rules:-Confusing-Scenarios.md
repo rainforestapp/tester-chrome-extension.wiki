@@ -3,7 +3,7 @@ Our test guide has some pretty strict rules! Here are a few scenarios you might 
 
 ## **Examples of when your work will be rejected**
 * You answered a question with "yes" that should have been answered with "No"
-* You answered a question with "no" that should have been answered with "Yes"
+* You answered a question with "No" that should have been answered with "Yes"
 * You don't follow test instructions. (e.g. you were asked to try to click on a disabled icon, but you only hovered over the disabled icon)
   
 ## Examples of when to answer "Yes"
@@ -64,7 +64,7 @@ Our test guide has some pretty strict rules! Here are a few scenarios you might 
 - If the instructions say `Go to the page "www.test.com/help.rl/". Are you redirected to "/help/"?` answer No. If the instructions asked it in a more specific way it would be acceptable (e.g. Are you redirected to a URL that ends with '/help/'), but it's not specific enough to be clear.
 - You should report obvious typos in specific things you are being asked to test, and always report a typo if it involves quoted instructions. If you see a typo in something you aren’t asked to test, you should mention it in the test notes if they are enabled for that specific job.
   -  If the instructions ask `Click on the login button` , but there is only a “loginn” button, answer No.
-- If the instructions ask `Do you see a message that says something to the effect of "Looks like there aren't any strength numbers in the system for" followed by the name of the athlete?` - where the author did not put the whole sentence inside the quote, instead, he mentioned after the quote that the message is followed by a name. You should report this as no. If a test author uses quotes, it’s okay to quote only part of the message, but they can’t use terms like “something like, something to the effect of, etc.” They need to specifically say what you are looking for if they are using quotes.
+- If the instructions ask `Do you see a message that says something to the effect of "Looks like there aren't any strength numbers in the system for" followed by the name of the athlete?` - where the author did not put the whole sentence inside the quote, instead, he mentioned after the quote that the message is followed by a name. You should report this as No. If a test author uses quotes, it’s okay to quote only part of the message, but they can’t use terms like “something like, something to the effect of, etc.” They need to specifically say what you are looking for if they are using quotes.
 * If the instruction says`Click on the button which says something like "Run tests"` and the website says "Run test", answer No. The test author is using quotes inappropriately. If they didn't want you to worry about looking for the exact phrase, they should not have used quotes around "Run tests". Them saying something like beforehand doesn't change the rule.
 
 ## When to say "Yes"
