@@ -42,6 +42,7 @@ Our test guide has some pretty strict rules! Here are a few scenarios you might 
   - If the instructions ask `Do you see a "Results (_)" button?` and there is a “Results (15)” button, answer Yes.
 - If the instructions are intentionally vague and general, follow them as closely as you can. You should report any errors that show up and anything that prevents you from completing the task.
   - If the page looks wrong and the question asks whether the page looks OK, answer No.
+  - If the instructions ask  `Click on the login button` , but there is only a “login” link, answer No.
 - If the question asks `Do you see a blue "Continue" button?`, but there is only a green “Continue” button, answer No.
 - Do not perform any actions that are not specified.
   - If the question is `Do you see "Thank you" on the page?`  and you have to dismiss a pop-up that’s not mentioned to reveal the text, answer No.
@@ -81,8 +82,3 @@ Our test guide has some pretty strict rules! Here are a few scenarios you might 
 **Important Note:** You must always report a bug, even if you don’t always see your bug count go up. There are two reasons why you might not see your bug count go up — either people experienced the bug and didn’t report it (which is bad testing behavior), or people didn’t experience the same bug as you. 
 * Example question: The instructions ask `Do you see a dropdown from  0 - 20?` but the dropdown is from 1 - 20. I reported this several times, but I never see my bug count go up. Should I continue to report this?
  - Answer: Yes, you are correct to report this. Please continue to do so. 
-
-## Links/Buttons/Icons 
-A link is something that takes you to another location whether it be a new page, new tab, new window, etc. The only difference between a button and a link is that a button is a GUI element (e.g. is enclosed in a border, unlike a hyperlink.) For testing purposes, treat buttons and links the same — if you click on it and it takes you to a new location, it is a link. If someone tells you to click on the button, but it looks like an icon to you, click it. If it takes you somewhere it's a button, and therefore a link.
-
-So just to emphasize it further, for testing purposes button=link=icon as long as it's clickable and takes you to a new location. If an instruction tells you to click on the "Go" link and you only see a "Go" button, do NOT report it unless there is an actual problem that needs to be reported (e.g. the link/button/icon doesn't take you anywhere, you get an error message, etc.) 
