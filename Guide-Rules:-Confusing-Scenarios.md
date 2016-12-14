@@ -32,8 +32,6 @@ Our test guide has some pretty strict rules! Here are a few scenarios you might 
   - If you you experience browser errors (e.g. browser crash),  website errors (e.g. red boxes showing up) or any other unexpected errors (e.g. alerts), answer No.
 - If your actions do not have expected consequences, answer No.
   - E.g. if the instructions say `Click the "Continue" button to go the confirmation page`, but clicking the “Continue” button does nothing, answer No.
-- If you have to click on a button or dismiss a pop-up that’s not mentioned in the instructions to perform some specified action, answer No. Our team has worked to disable non-test related popups like “save password” and “browser update” popups.
-  - E.g. If the instructions ask `Does clicking "checkout now" bring you to your shopping cart?` but clicking  `checkout now` results in a pop up saying `"Are you sure you want to quit shopping?"` , answer No.
 - Report any mismatched text in quotes, including differences in spelling, spaces and punctuation (disregard capitalization).
   - If the question asks `Do you see a "Log In" button?`, but there is only a “Sign In” button, answer No.
   - If the question asks `Do you see a "Send" button?`, but there is only a “Submit” button, answer No.
@@ -42,10 +40,8 @@ Our test guide has some pretty strict rules! Here are a few scenarios you might 
   - If the instructions ask `Do you see a "Results (_)" button?` and there is a “Results (15)” button, answer Yes.
 - If the instructions are intentionally vague and general, follow them as closely as you can. You should report any errors that show up and anything that prevents you from completing the task.
   - If the page looks wrong and the question asks whether the page looks OK, answer No.
-  - If the instructions ask  `Click on the login button` , but there is only a “login” link, answer No.
 - If the question asks `Do you see a blue "Continue" button?`, but there is only a green “Continue” button, answer No.
 - Do not perform any actions that are not specified.
-  - If the question is `Do you see "Thank you" on the page?`  and you have to dismiss a pop-up that’s not mentioned to reveal the text, answer No.
   - If the question asks `Do you see the title "hats"?`, but to see that you first have to expand the “clothes” menu, which is not mentioned, answer No.
 - If the question asks `Did you receive a notification?`, but there was no notification shown, answer No.
 - If there are multiple questions asked and ANY of them is false, answer No.
@@ -53,7 +49,6 @@ Our test guide has some pretty strict rules! Here are a few scenarios you might 
 - If the question asks `Do you see a page with 4 images?` but there are only 3 images, answer No
 - If the question asks `Do you see the number 20 in the last row of the table?` but you see the number 20.5 in the last row, answer No.
 - If the instructions say `Click on the button` but there are 3 different buttons, answer No since you have no way of knowing which button to click.
-- If you see any pop-up or notification that is not mentioned in the instructions, answer No.
 
 **Miscellaneous Questions**
 - Are these strict rules useful to the test authors?
@@ -78,6 +73,22 @@ Our test guide has some pretty strict rules! Here are a few scenarios you might 
 - Instructions say `Enter the email address "nobody@there.com" and password "123456". Are you able to log in?` The instructions don’t specifically tell me to log in through. Two subtle things:
   1. If it asked  `are you able to log in?` (like above), this implies you must do something after typing in the username and password. You have to try logging in order to answer the question, so you should do whatever is reasonable to log in. In this case you should answer Yes, unless you try and you’re actually unable to log in.
   2. However, if the question ended with `are you logged in?`  (not `are you able to login?` ) you should answer "No" without trying to log in. In this case the question doesn’t ask if you can try to sign, just if you are signed in,  and you shouldn't do something you were not asked to.
+
+### Links/Buttons/Icons
+A link is something that takes you to another location whether it be a new page, new tab, new window, etc. The only difference between a button and a link is that a button is a GUI element (e.g. is enclosed in a border, unlike a hyperlink.) For testing purposes, treat buttons and links the same — if you click on it and it takes you to a new location, it is a link. If someone tells you to click on the button, but it looks like an icon to you, click it. If it takes you somewhere it's a button, and therefore a link. So just to emphasize it further, for testing purposes button=link=icon as long as it's clickable and takes you to a new location. If an instruction tells you to click on the "Go" link and you only see a "Go" button, do NOT report it unless there is an actual problem that needs to be reported (e.g. the link/button/icon doesn't take you anywhere, you get an error message, etc.) Hopefully this clears up further confusion when testing!
+
+### Pop-ups
+* Only report a pop-up if it is a pop-up produced by the customer’s website that the test author didn’t warn you about. 
+* Do NOT report pop-ups that are related to browsers, networks, hardware etc.
+
+Here are a couple examples of the distinction we’re drawing:
+
+- If you log into a customer’s website and you get a pop up asking if you want Chrome to save your password, do NOT report this.
+- If you are testing for Best Company Ever and encounter a pop-up asking, “Do you want to subscribe to weekly email updates from Best Company Ever?”, but the test author never mentioned encountering this pop-up in the instructions, you need to report it.
+
+**Other pop up notes:**
+* If a test author instructs you at the beginning of the test to close any pop-ups you might encounter and continue testing, this counts as them mentioning any pop-up you might encounter. Do NOT report pop-ups you encounter after a test author says this.
+* You still need to report error messages you receive. So if you encounter an error message in pop-up format, you need to report this.
 
 **Important Note:** You must always report a bug, even if you don’t always see your bug count go up. There are two reasons why you might not see your bug count go up — either people experienced the bug and didn’t report it (which is bad testing behavior), or people didn’t experience the same bug as you. 
 * Example question: The instructions ask `Do you see a dropdown from  0 - 20?` but the dropdown is from 1 - 20. I reported this several times, but I never see my bug count go up. Should I continue to report this?
