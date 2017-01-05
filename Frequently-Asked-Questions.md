@@ -1,3 +1,6 @@
+### How many Rainforest profiles can I actively work from?
+You are only allowed to worked from one Rainforest profile. If you are working from two profiles at once for any reason (e.g. to make more money), you are breaking the rules and are at risk of being blocked.
+
 ### Why have I been blocked? How long am I blocked for?
 
 We block testers for failing to follow instructions during jobs or violating our policies in this Wiki or the guide (seen during tests). Blocks are permanent for everyone and mean you cannot do tasks with Rainforest in the future on the blocked account or any other account you create. You can read our [Blocking Policy](https://github.com/rainforestapp/tester-chrome-extension/wiki/Blocking-Policy) for more information.
