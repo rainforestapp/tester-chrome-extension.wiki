@@ -89,10 +89,5 @@ Here are a couple examples of the distinction we’re drawing:
 - If you are testing for Best Company Ever and encounter a pop-up asking, “Do you want to subscribe to weekly email updates from Best Company Ever?”, but the test author never mentioned encountering this pop-up in the instructions, you need to report it.
 
 **Other pop up notes:**
-* If a test author instructs you at the beginning of the test to close any pop-ups you might encounter and continue testing, this counts as them mentioning any pop-up you might encounter. Do NOT report pop-ups you encounter after a test author says this.
-* You still need to report error messages you receive. So if you encounter an error message in pop-up format, you need to report this.
+* If a test author instructs you at the beginning of the test to close any pop-ups you might encounter and continue testing, this counts as them mentioning any pop-up you might encounter. Do NOT report pop-ups you encounter after a test author says this. However, you still need to report error messages you receive. So if you encounter an error message in pop-up format, you need to report this no matter what.
 
-### Bug Count
-You must always report a bug, even if you don’t always see your bug count go up. There are two reasons why you might not see your bug count go up — either people experienced the bug and didn’t report it (which is bad testing behavior), or people didn’t experience the same bug as you. 
-* Example question: The instructions ask `Do you see a dropdown from  0 - 20?` but the dropdown is from 1 - 20. I reported this several times, but I never see my bug count go up. Should I continue to report this?
- - Answer: Yes, you are correct to report this. Please continue to do so. 
