@@ -18,18 +18,18 @@ Our test guide has some pretty strict rules! Here are a few scenarios you might 
   - If the instructions ask `Click on the "Log In" button`, but there is only a “LOG IN” button, answer Yes.
 - There is one exception to the text-in-quote rule. If you see _ in the instructions, it is meant to be a placeholder for what you will see on the test. Do not report this. 
   - If the instructions ask `Do you see a message that says "_ Users Online"`   and you see `37 Users Online` , answer Yes
-- If the question asks `Are you brought to a new test page with the title "Unnamed Test"?` but the page says #47211 Unnamed Test, answer Yes. `Unnamed Test` is clearly the title and #47211 is separate.
+- If the question asks `Are you brought to a new test page with the title "Unnamed Test"?` but the page says #47211 Unnamed Test, answer Yes. `Unnamed Test` matches what you see in quotes.
 - When asked to `Click on the edit button` and there is a button with a pencil icon, that is OK. Answer Yes.
 - If the page looks wrong (e.g. styling is weird), but you can follow the instructions exactly and the question does not ask about the overall look of the page, answer Yes. If the test allows leaving subjective comments, write a note about the possible issue there.
-- If there are multiple questions asked and ALL of them are true, answer Yes.
+- If there are multiple questions asked and ALL of them are true, answer Yes. If the test allows leaving subjective comments, write a note about the possible issue there because customers should only use one question per step. Be sure to be polite and courteous, however. 
 
 ## **Examples of when to report “No”**
 
 - The answer to the question is No.
 - You could not follow the instructions, or the instructions were not clear enough to follow.
-- There was an unexpected error (one that is not mentioned in the instructions), answer No
+- If you encounter an error, answer No
   - If the page does not load, answer No.
-  - If you you experience browser errors (e.g. browser crash),  website errors (e.g. red boxes showing up) or any other unexpected errors (e.g. alerts), answer No.
+  - If you experience browser errors (e.g. browser crash),  website errors (e.g. red boxes showing up) or any other errors, answer No.
 - If your actions do not have expected consequences, answer No.
   - E.g. if the instructions say `Click the "Continue" button to go the confirmation page`, but clicking the “Continue” button does nothing, answer No.
 - Report any mismatched text in quotes, including differences in spelling, spaces and punctuation (disregard capitalization).
@@ -56,7 +56,7 @@ Our test guide has some pretty strict rules! Here are a few scenarios you might 
 
 # September Additions!
 ## When to say "No"
-- If the instructions say `Go to the page "www.test.com/help.rl/". Are you redirected to "/help/"?` answer No. If the instructions asked it in a more specific way it would be acceptable (e.g. Are you redirected to a URL that ends with '/help/'), but it's not specific enough to be clear.
+- If the instructions say `Go to the page "www.test.com/help.rl/". Are you redirected to "/help/"?` answer No. It doesn't match what's in quotes.
 - You should report obvious typos in specific things you are being asked to test, and always report a typo if it involves quoted instructions. If you see a typo in something you aren’t asked to test, you should mention it in the test notes if they are enabled for that specific job.
   -  If the instructions ask `Click on the login button` , but there is only a “loginn” button, answer No.
 - If the instructions ask `Do you see a message that says something to the effect of "Looks like there aren't any strength numbers in the system for" followed by the name of the athlete?` - where the author did not put the whole sentence inside the quote, instead, he mentioned after the quote that the message is followed by a name. You should report this as No. If a test author uses quotes, it’s okay to quote only part of the message, but they can’t use terms like “something like, something to the effect of, etc.” They need to specifically say what you are looking for if they are using quotes.
@@ -67,8 +67,8 @@ Our test guide has some pretty strict rules! Here are a few scenarios you might 
 ## When to say "Yes"
 - If the instructions say `Click on the first property. Do the headers say "Example Header 1" and "Example Header 2"?` and the headers do say that, but a comma separates them, answer Yes. The headers are both displayed exactly how you see them in the quoted instructions. The comma is not part of either header, it is just separating the two.
 - If the instructions say `Select the following state from the dropdown menu: Alabama` but the dropdown shows `AL` (the abbreviation for Alabama), answer Yes. There were no quotes around `Alabama` in the instructions, so the abbreviation `AL` is acceptable. 
-- If the instructions ask `Does the page say “Search Engine”?` and you can see `Search Engine` as a title and other words below or after it, answer Yes. The page does say`Search Engine`, even though it also contains other things.
-- If the instructions ask `Click the "Create" button` but you see a button that has Create with a symbol next to it (e.g. `+Create`), answer Yes. Most symbols can't be "typed out" so it is acceptable for the author not to include the symbol in the quotes.
+- If the instructions ask `Does the page say “Search Engine”?` and you can see `Search Engine` as a title and other words below or after it, answer Yes.  Search Engine matches the quotes text.
+- If the instructions ask `Click the "Create" button` but you see a button that has Create with a symbol next to it (e.g. `+Create`), answer Yes.  Create matches the quoted text.
 - If the instructions asks `Do you see a message that starts with "This is the beginning of a"?` and you see a message that says `This is the beginning of a very long message`, answer Yes. The instruction asked you to look for specific words within the message, and the beginning of the message quoted in the instructions is exactly how you see the beginning of the message displayed on the page. (Note: see "No" section on when to report these types of partial-quote questions)
 - Instructions say `Enter the email address "nobody@there.com" and password "123456". Are you able to log in?` The instructions don’t specifically tell me to log in through. Two subtle things:
   1. If it asked  `are you able to log in?` (like above), this implies you must do something after typing in the username and password. You have to try logging in order to answer the question, so you should do whatever is reasonable to log in. In this case you should answer Yes, unless you try and you’re actually unable to log in.
