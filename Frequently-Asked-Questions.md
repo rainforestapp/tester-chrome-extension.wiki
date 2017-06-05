@@ -1,3 +1,6 @@
+### Why do I sometimes get VM errors like `Could not get a chrome_1440_900 machine`?
+The machines we have available depend on how many customers are requesting or using specific machines at certain times, and it’s currently impossible for us to predict these trends accurately from day to day. So if you think about it that way, distributing machines is kind of like playing Tetris — sometimes we have all the pieces necessary for things to advance smoothly, but sometimes we don’t get the piece (or machine) we need at that specific moment. This means machine distribution will always be a challenge, but we hope to improve the situation to the best of our ability. We apologize for the inconvenience this causes.
+
 ### How many Rainforest profiles can I actively work from?
 You are only allowed to worked from one Rainforest profile. If you are working from two profiles at once for any reason (e.g. to make more money), you are breaking the rules and are at risk of being blocked.
 
