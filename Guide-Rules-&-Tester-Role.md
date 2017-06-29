@@ -6,4 +6,4 @@ During each job, you will use our terminal to test a website. For each step, you
 
 We're under construction! New rules are on the way 🚧  
 
-The updated wiki pages will be published June 28th in the afternoon (pacific time). 
+The updated wiki pages will be published in the next couple days! 
