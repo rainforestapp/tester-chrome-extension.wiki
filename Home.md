@@ -1,1 +1,1 @@
-Welcome to the Tester wiki! You'll find our guides, rules and frequently asked questions here.
+Welcome to the Tester wiki! Here you'll find our rules, example testing scenarios, FAQ, and more!
