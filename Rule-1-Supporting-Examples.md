@@ -70,3 +70,8 @@ Details: Some testers might not know what a ‘hamburger menu’ is. You might w
 - Instructions say `Enter the email address "nobody@there.com" and password "123456". Are you` `logged in``?` The instructions don’t specifically tell me to log in through. 
   - The question asks `are you logged in?` (not `are you able to login?` ) you should answer "No" without trying to log in. In this case the question doesn’t ask if you can try to sign, just if you are signed in, and you shouldn't do something you were not asked to.
 
+### **Additional Info**
+
+**Links/Buttons/Icons**
+A link is something that takes you to another location whether it be a new page, new tab, new window, etc. The only difference between a button and a link is that a button is a GUI element (e.g. is enclosed in a border, unlike a hyperlink.) For testing purposes, treat buttons and links the same — if you click on it and it takes you to a new location, it is a link. If someone tells you to click on the button, but it looks like an icon to you, click it. If it takes you somewhere it's a button, and therefore a link.
+So just to emphasize it further, for testing purposes button=link=icon as long as it's clickable and takes you to a new location. If an instruction tells you to click on the "Go" link and you only see a "Go" button, do NOT report it unless there is an actual problem that needs to be reported (e.g. the link/button/icon doesn't take you anywhere, you get an error message, etc.) Hopefully this clears up further confusion when testing!
