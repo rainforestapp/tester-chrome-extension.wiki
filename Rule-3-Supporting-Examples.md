@@ -53,3 +53,8 @@
 10. Sometimes test authors ask us to ignore specific error pop-ups. For instance, on a login step where login works even though an error popup is briefly shown. Do we report this error popup even though the TA explicitly asks us to ignore it?
 
     a. You must ALWAYS report an error popup as “No.” The rules reigns supreme. 
+11. What counts as a pop up? What doesn’t?
+
+    a. A pop up is usually an offer or some kind of information from the site that usually displays as a modal, covering some part of the screen. It may or may not block the view you need to continue testing, but it usually blocks something. If you are not told about these pop ups, you should report them.
+
+    In-app confirmation messages that appear to confirm that a process worked successfully, do not count as popups. You may see these messages after you save something, enter data, etc. You do not have to fail the test if a confirmation message appears.
