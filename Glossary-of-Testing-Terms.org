@@ -2,7 +2,7 @@
 
 This glossary instructs customers on what terms are appropriate to use when asking testers to do or look for certain things. We are sharing it with testers so you can easily understand terms that customers use in step instructions!
 
-There are three sections broken up by the type of terms: Elements & Objects, Actions, and Web to Mobile Translations. Each section has a list of terms, explanations, and examples. If you prefer to read the glossary in table format, you can do so here: [link to come]
+There are three sections broken up by the type of terms: Elements & Objects, Actions, and Web to Mobile Translations. Each section has a list of terms, explanations, and examples. If you prefer to read the glossary in table format, you can do so here: [[https://paper.dropbox.com/doc/Glossary-Tables-Tester-Copy-6z0dBfOu662dLQTOOY27q][Glossary Table]]
 
 *** Section 1: Elements & Objects
 [list to come]
@@ -11,4 +11,31 @@ There are three sections broken up by the type of terms: Elements & Objects, Act
 [list to come]
 
 *** Section 3: Web to Mobile Translations
-[list to come]
+
+*Tap/Double Tap:*
+
+In terms of mobile testing “Tap” and/or “Double Tap” should be translated as the mobile equivalent of the action “Click in”.  Instructions that contain ‘tap’ should be interpreted as a direction to click on an object using a cursor.
+
+Example Step:
+
+Action: Double tap on the hamburger button in the top left side of the screen.
+
+Question: Did a menu appear from the left side of the screen?
+
+
+*Swipe (Right/Left/Up/Down)*
+
+In mobile testing, “Swipe” translates to a click and dragging of some element in the UI from it’s original position in some direction. The most common directs are right/left/up/down. Generally, the object that is meant to be swiped will be designated and/or identified before the actual instruction to ‘swipe’.
+
+Example Step: 
+
+Action: On the page, locate some empty space. Click on that empty space and swipe to the left.
+
+Question: Did a new page appear after you swiped left?
+
+*Mobile Scroll*  
+
+Scrolling on a desktop browser differs from scrolling on a mobile browser. On a desktop browser, scrolling works in the VM just as it does outside - by using the mouse scrolling function. On a mobile VM, scrolling works by clicking a point on the UI and then dragging the page up and down depending on the requirement of the step. This is to simulate how an end user would actually scroll if they were using a mobile app. For this reason, we advise to keep tests run on desktop vs. mobile VMs be kept separate from each other.
+Example Step:
+Action: Scroll to the middle of the page
+Question: Do you see a piechart that has been divided into several segments called "Spent", "Saved" and "Undisturbed"?
