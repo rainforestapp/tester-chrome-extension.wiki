@@ -1,1 +1,14 @@
-Coming Soon! 🚧 
+*Under Construction* 🚧 
+
+This glossary instructs customers on what terms are appropriate to use when asking testers to do or look for certain things. We are sharing it with testers so you can easily understand terms that customers use in step instructions!
+
+There are three sections broken up by the type of terms: Elements & Objects, Actions, and Web to Mobile Translations. Each section has a list of terms, explanations, and examples. If you prefer to read the glossary in table format, you can do so here: [link to come]
+
+*** Section 1: Elements & Objects
+[list to come]
+
+*** Section 2: Actions
+[list to come]
+
+*** Section 3: Web to Mobile Translations
+[list to come]
