@@ -1,4 +1,4 @@
-*Under Construction* 🚧 
+
 
 This glossary instructs customers on what terms are appropriate to use when asking testers to do or look for certain things. We are sharing it with testers so you can easily understand terms that customers use in step instructions!
 
@@ -6,14 +6,14 @@ There are three sections broken up by the type of terms: Elements & Objects, Act
 
 *** Section 1: Elements & Objects
 
-*Address bar/ Navigation bar/ URL bar*
+*1. Address bar/ Navigation bar/ URL bar*
 
 The location of the browser interface that displays the current URL, and where testers can view, modify the URL, or enter a new URL that will navigate the tester to a different site.
 
 The navigation bar or navigation system also refers to the graphical interface designed to help access information. A common example is a file browser, as they provide paths and bread crumbs and other information. For more refer to this resource. 
 
 
-*Browser Window / Tab / Window*
+*2. Browser Window / Tab / Window*
 
 Although in conversation the terms 'browser' and 'tab' are commonly used interchangeably, they do not mean the same thing in Rainforest testing. 
 To testers, a ‘browser’ or ‘window’ is shorthand for a single ‘browser window.’ While the two terms are interchangeable, we recommend choosing one term throughout test instructions to avoid any unnecessary confusion. 
@@ -26,7 +26,7 @@ Action: Enter “www.example.com” in your window’s URL field and navigate to
 
 Action: Open a new tab in the same browser window and navigate to “www.example.com/bestexampleever”?
 
-*Menu /Sidebar Menu button/ Hamburger button*
+*3. Menu /Sidebar Menu button/ Hamburger button*
 
 [[https://uploads.intercomcdn.com/i/o/19369210/7be638cd4c3275c825a2948d/hamburgermenu.png][Hamburger Button]]
 
@@ -35,7 +35,7 @@ The menu button has many different names, but typically results in displaying ot
 It is a best practice to indicate to testers where to find the button, however, due to non-standardization, testers should do their best to locate the button in the given platform being tested even if instructions are not specific. 
 
 
-*Textbox/Text Field:*
+*4. Textbox/Text Field:*
 
 ‘Text box’ and ‘Text field’ are elements that enable testers to input a certain amount of text. They can be of any size and usually cause the mouse cursor to change when hovering over it, or display a vertical line when selected. 
 The terms are interchangeable terms and like browser vs window, we highly suggest maintaining a consistent use of one term throughout your tests, unless there is a reason that the two designate very different elements in an application.
@@ -52,7 +52,7 @@ Action: In the text field next to “Shifts”, enter “{{random.first_name}}�
 Question: Did a drop-down appear with “{{random.first_name}} {{random.last_name}}” as the first row?
 
 
-*Breadcrumb:*
+*5. Breadcrumb:*
 
 A breadcrumb is an element in the user interface that users use to keep track of their locations within programs, documents, or websites. Usually, a breadcrumb element will display in the navigational order of how testers arrived a location on a webpage. Breadcrumbs typically follow a format similar to:
 
@@ -68,7 +68,7 @@ Question: Were you brought back to the Homepage?
 
 
 
-*Radio/Option Button:*
+*6. Radio/Option Button:*
 
 A Radio button, or option button, is an element in a user interface that allows the user to choose only one of a predefined set of options. That is, when one option is clicked from the list of options, clicking another option from the same list will override the selection of the previously submitted option. Visually, most radio buttons look similar to: 
 [[https://d2mxuefqeaa7sj.cloudfront.net/s_FFE360EF3D143070C3B1D205DF6D6D8338F0776F3138C578290704D47101A133_1498843646561_image.png][radio button]]
@@ -81,7 +81,7 @@ Action: Click on the radio button next to the first option in the list and then 
 Question: When you clicked on the radio button next to the third option, was radio button from the first option deselected?
 
 
-*Navigation Bar*
+*7. Navigation Bar*
 
 A navigation bar is an element of a user interface the serves as the main hub from which a user can navigate to different locations in the web UI. Typically, navigation bars will lead users to the primary functionalities of the application they’re using and such functionalities are indicated by text or icons. Below is the navigation bar of Rainforest’s main website: 
 
@@ -95,7 +95,7 @@ Question: Were you brought to a page with a list of case studies?
 
 
 
-8. Toggle button 
+*8. Toggle button *
 
 A toggle button or toggle switch is a UI element that allows the end user to switch between two different states of a function or feature. Typically this button can be clicked and will change between two polar states like “On/Off”. 
 
@@ -110,7 +110,7 @@ Question: Did the button move and change from “off” to “on”?
 
 
 
-*Checkbox*
+*9. Checkbox*
 
 A checkbox is a small box on a form into which a check or other mark is entered as the response to a question. In a customer’s UI, how many checkboxes can be selected at once can vary from form to form; it is possible to have forms where only one checkbox can be checked at a time (similar to a radio button in function) and it is equally possible to check multiple or even all checkboxes.
 
@@ -123,7 +123,7 @@ Question: Was the checkbox filled in with a white checkmark against a blue backg
 
 
 
-*Dropdown/Dropdown Menu*
+*10. Dropdown/Dropdown Menu*
 
 A dropdown menu - also called a drop-down list, drop-down menu, drop menu or pull-down list or simply a drop down - is an UI element that allows the user to choose one value from a list of values. Typically, they can be accessed by clicking on a downward facing triangle or arrow, which reveals the menu from a search-bar-like field. 
 
@@ -135,7 +135,7 @@ Action: Access the dropdown menu under the “Timezone preferences” and select
 Question: Did the field populate with the option you selected? 
 
 
-*Funnel Icon*
+*11. Funnel Icon*
 
 A funnel icon is a button that allows a user to filter options to locate an object matching the filter’s criteria. Generally they look like a downward point triangular or cone-shaped top half and a narrow rectangular stem piece attached to what the point of the triangular/cone would be. 
 
@@ -148,7 +148,7 @@ Action: Click on the funnel icon above the matrix.
 Question: Did a modal appear with different dropdown menus?
 
 
-*Tooltip*
+*12. Tooltip*
 
 The tooltip or infotip or a hint is UI element used in conjunction with a cursor, usually a pointer. The user hovers the pointer over an item, without clicking it, and a tooltip may appear—a small "hover box" with information about the item being hovered over.
 
@@ -164,7 +164,7 @@ Question: Does a modal appear when you hover over this question icon?
 pill-button (allegedly seen in Quid jobs)*
 
 
-*Folder/File tree*
+*13. Folder/File tree*
 
 Folder tree or File tree is how an operating system organizes folders and files. Generally there is a hierarchical structure of which folders and files live, and how that hierarchical structure is usually displayed is the tree structure.
 [[  https://www.dmxzone.com/downloads/images/Folder_View_Categories.jpg][Folder/File Tree]]
@@ -177,7 +177,7 @@ Action: In the left navigation, click on “Help”
 Question: were you redirected to a new page with a folder tree on the left where the left navigation used to be?
 
 
-*Return vs. Enter key*
+*14. Return vs. Enter key*
 
 The “return” or “enter” key refers to the key on a computer keyboard that allows users to end an ‘entry’ in a command line, form, or dialogue. Functionally there is no difference between a return and enter key; the only difference is that the former is the name of the key on Macintosh (Mac) and the latter is the Windows name. 
 
@@ -191,7 +191,7 @@ Question: Did your cursor move to the field under “Name”?
 
 *** Section 2: Actions
 
-*Click in/ Click into/ Click on*
+*1. Click in/ Click into/ Click on*
 
 “Click in” is a more specific instruction which testers will generally associate with clicking a text field to enter some text or value. We distinguish this from a more general instruction to “Click” or “Click on” to imply that testers will be interacting with an UI element other than a text field such as a tab or a button.
 
@@ -202,7 +202,7 @@ Action: Click in the field next to the bolded text “Email” and enter: “Rai
 Question: Did you successfully enter “Rainforest_user1@example.com” in this field?
 
 
-*Login/Sign-in*
+*2. Login/Sign-in*
 
 When testers are instructed to Login or Sign-in, they will search the step for provided credentials they can enter into the corresponding fields on the webpage. Additionally, they will expect to be navigated to a seeded account of some sort when they complete a login/sign-in process.
 
@@ -215,7 +215,7 @@ Action: In the email field enter “{{rainforest.tester_email}}” and in the pa
 Question: Were you navigated to a dashboard with a welcome message reading “Welcome Back, {{rainforest.test_email}}”?
 
 
-*Copy/Paste*
+*3. Copy/Paste*
 
 When testers are instructed to copy and paste something, they will use their cursor to highlight the designated text and either use `cmd+c` /`cntrl+c`  or a right click >’Copy’ to copy the text. To paste, they will use either `cmd+v` /`cntrl+v` or right click > ‘paste’ to input text. If you would like for testers to use one method over the other, it is best to do so by specifying this in the step instruction
 
@@ -232,7 +232,7 @@ Action: Copy “{{field1_random.text}}” and paste it into the “Summary” fi
 Question: Did “{{field1_random.text}}" populate the “Summary” field?
 
 
-*Enter / Fill in*
+*4. Enter / Fill in*
 
 When testers are instructed to ‘enter’ something, they will default to copying and pasting the value into an input field specified in the instructions. This also applies to fields that have placeholder text or previously entered text. 
 
@@ -245,7 +245,7 @@ Action: Into the “Reminder” field, enter “Do not leave toast in the toaste
 Question: Did the field populate with the text “Do not leave toast in the toaster unattended’?
 
 
-*Type in:*
+*5. Type in:*
 
 When testers are instructed to type in text, this translates as instructions to manually enter text rather than copying and pasting from the instructions into a field in the app. 
 
@@ -256,7 +256,7 @@ Action: Type in “This is a test.” into the field underneath the “Category�
 Question: Was “This is a test” successfully entered in to the field?
 
 
-*Download*
+*6. Download*
 
 In Rainforest there are several ways to ‘download’ a file so that it can be used by a tester in the course of a test.
 
@@ -325,7 +325,7 @@ Action: Click the icon next to this `file` and in a new tab and paste the value 
 
 Question: Was a file downloaded in the new tab you just opened?”
 
-*Upload*
+*7. Upload*
 
 
 When instructed to “Upload” a file, testers will expect several things to have been completed beforehand.
@@ -345,7 +345,7 @@ Action: Locate the orange “UPLOAD” button and click it once. In the modal th
 Question: Do you see a progress bar in the middle of the Upload field that is slowly filling up?
 
 
-*Look For:* 
+*8. Look For:* 
 
 “Look for” instructs tester to visually look for something specific 
 
@@ -356,7 +356,7 @@ Action: Look for “Test321” in the last column in the table
 Question: Do you see “Test321” in the last column in the table?
 
 
-*Search For:*
+*9. Search For:*
 
 “Search for” in Rainforest tests could hold several meanings to Rainforest testers. It could mean:
 
@@ -382,7 +382,7 @@ Action: Use the search text field on the right-hand side to search for “Test32
 Question: Does “Test321” appear in the results?
 
 
-*Scroll*
+*10. Scroll*
 
 When instructing testers to scroll up and/or down a page, one should keep in mind several things.
 
@@ -403,7 +403,7 @@ Question: As you were scrolling down the page, did you see advertisements appear
 
 *** Section 3: Web to Mobile Translations
 
-*Tap/Double Tap:*
+*1. Tap/Double Tap:*
 
 In terms of mobile testing “Tap” and/or “Double Tap” should be translated as the mobile equivalent of the action “Click in”.  Instructions that contain ‘tap’ should be interpreted as a direction to click on an object using a cursor.
 
@@ -414,7 +414,7 @@ Action: Double tap on the hamburger button in the top left side of the screen.
 Question: Did a menu appear from the left side of the screen?
 
 
-*Swipe (Right/Left/Up/Down)*
+*2. Swipe (Right/Left/Up/Down)*
 
 In mobile testing, “Swipe” translates to a click and dragging of some element in the UI from it’s original position in some direction. The most common directs are right/left/up/down. Generally, the object that is meant to be swiped will be designated and/or identified before the actual instruction to ‘swipe’.
 
@@ -424,7 +424,7 @@ Action: On the page, locate some empty space. Click on that empty space and swip
 
 Question: Did a new page appear after you swiped left?
 
-*Mobile Scroll*  
+*3. Mobile Scroll*  
 
 Scrolling on a desktop browser differs from scrolling on a mobile browser. On a desktop browser, scrolling works in the VM just as it does outside - by using the mouse scrolling function. On a mobile VM, scrolling works by clicking a point on the UI and then dragging the page up and down depending on the requirement of the step. This is to simulate how an end user would actually scroll if they were using a mobile app. For this reason, we advise to keep tests run on desktop vs. mobile VMs be kept separate from each other.
 Example Step:
