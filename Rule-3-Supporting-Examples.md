@@ -8,6 +8,9 @@
 
 - You are testing for Best Company Ever and the test step tells you to ignore all ad popups that you see. You encounter a pop-up asking, “Do you want to subscribe to weekly email updates from Best Company Ever?”. The test author told you to expect random popups so you must click YES and proceed.
 
+
+* If you encounter a chat pop-up or window, don't report this as "No" unless the chat box interferes with the test. 
+
 ## Examples of when to report “No”
 - If a test author includes an instruction at the beginning to close any pop-ups you encounter during testing, this counts as them mentioning any pop-up you might encounter. If you encounter an error message in pop-up format, you need to report this no matter what. It does not matter if you were asked to report popups. You must report all errors. 
 
