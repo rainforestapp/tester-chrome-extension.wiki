@@ -2,30 +2,50 @@
 
 
 Examples for group 1: Pop-ups which indicate there is a bug 
-    -  https://www.dropbox.com/s/mlp8jlgavjeq7a2/script%20causing%20browser%20to%20run%20slowly.PNG?dl=0 
-    - https://www.dropbox.com/s/673jj2wazh1cosv/warning%20message.png?dl=0 
-    - https://www.dropbox.com/s/376vuwkk4ios5gl/page%20unresponsive.jpg?dl=0 
-    - https://www.dropbox.com/s/lm5dvv7bc6d5xd7/messages%20in%20red%20font.png?dl=0 
-    - https://www.dropbox.com/s/4v97hz3ginq9ur0/failed%20error.JPG?dl=0 
-    - https://www.dropbox.com/s/eyh375g7od942xf/invalid%20login%20error.JPG?dl=0 
-    - https://www.dropbox.com/s/zmg5661qlsmz3ol/server%20error.png?dl=0 
-    - https://www.dropbox.com/s/erb0b386lnz1tjy/error%20message.JPG?dl=0 
-    - https://www.dropbox.com/s/lceqodz1716x31d/browser%20crashed.jpg?dl=0 
-    - https://www.dropbox.com/s/cxcd424572fwnpj/excel%20error.png?dl=0 
-    -  https://www.dropbox.com/s/frvweu5qw0t83j3/powerpoint%20temporary%20server%20issue.jpg?dl=0
+    
+-  https://www.dropbox.com/s/mlp8jlgavjeq7a2/script%20causing%20browser%20to%20run%20slowly.PNG?dl=0 
+   
+ - https://www.dropbox.com/s/673jj2wazh1cosv/warning%20message.png?dl=0 
+   
+ - https://www.dropbox.com/s/376vuwkk4ios5gl/page%20unresponsive.jpg?dl=0 
+   
+ - https://www.dropbox.com/s/lm5dvv7bc6d5xd7/messages%20in%20red%20font.png?dl=0 
+   
+ - https://www.dropbox.com/s/4v97hz3ginq9ur0/failed%20error.JPG?dl=0 
+   
+ - https://www.dropbox.com/s/eyh375g7od942xf/invalid%20login%20error.JPG?dl=0 
+   
+ - https://www.dropbox.com/s/zmg5661qlsmz3ol/server%20error.png?dl=0 
+   
+ - https://www.dropbox.com/s/erb0b386lnz1tjy/error%20message.JPG?dl=0 
+  
+  - https://www.dropbox.com/s/lceqodz1716x31d/browser%20crashed.jpg?dl=0 
+  
+  - https://www.dropbox.com/s/cxcd424572fwnpj/excel%20error.png?dl=0 
+   
+ -  https://www.dropbox.com/s/frvweu5qw0t83j3/powerpoint%20temporary%20server%20issue.jpg?dl=0
 
 Examples for group 2: Pop-ups which don’t indicate a bug 
-     - https://www.dropbox.com/s/1eyiayc810rbkc2/chat%20message.png?dl=0
-    - https://www.dropbox.com/s/2k0d9y6tekj5ekh/loading%20popup1.png?dl=0
-    - https://www.dropbox.com/s/y4twbktjy92u5lx/loading%20popup2.jpg?dl=0
-    - https://www.dropbox.com/s/areqyeow3bjxce4/save-password.png?dl=0
-    - https://www.dropbox.com/s/wlvzg8h3su6c316/save-credit-card.png?dl=0
+     
+- https://www.dropbox.com/s/1eyiayc810rbkc2/chat%20message.png?dl=0
+    
+- https://www.dropbox.com/s/2k0d9y6tekj5ekh/loading%20popup1.png?dl=0
+   
+ - https://www.dropbox.com/s/y4twbktjy92u5lx/loading%20popup2.jpg?dl=0
+   
+ - https://www.dropbox.com/s/areqyeow3bjxce4/save-password.png?dl=0
+    
+- https://www.dropbox.com/s/wlvzg8h3su6c316/save-credit-card.png?dl=0
 
 Examples for group 3: Pop-ups which may indicate a bug, but you aren't sure if this is the case
-    - https://www.dropbox.com/s/z7ocwo5tnn7fqwt/plugin.png?dl=0 
-    - https://www.dropbox.com/s/5ymwgfbq2xr33fn/confirmation%20popup-leaving%20site.png?dl=0 
-    - https://www.dropbox.com/s/bheqw9bnqi5w0d6/poup%20chat%20window.JPG?dl=0
-    - https://www.dropbox.com/s/b8naamlprhoyake/notification-computer%20name%20changed.png?dl=0 
+    
+- https://www.dropbox.com/s/z7ocwo5tnn7fqwt/plugin.png?dl=0 
+    
+- https://www.dropbox.com/s/5ymwgfbq2xr33fn/confirmation%20popup-leaving%20site.png?dl=0 
+    
+- https://www.dropbox.com/s/bheqw9bnqi5w0d6/poup%20chat%20window.JPG?dl=0
+    
+- https://www.dropbox.com/s/b8naamlprhoyake/notification-computer%20name%20changed.png?dl=0 
 
 
 Additional examples:
