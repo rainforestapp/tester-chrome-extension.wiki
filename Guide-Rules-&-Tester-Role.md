@@ -91,6 +91,6 @@ Example 1:
 Example 2:
 - One of the steps in the instruction includes a screenshot of an error pop-up that might show up and the test author asks you to close this pop-up if you see this pop-up shows up during the test -> If you see this pop-up you should follow the test author’s instructions - close the pop-up (even though it includes an error message), and move on with your test.
 
-For additional examples click HERE 
 
-(And use this link: https://github.com/rainforestapp/tester-chrome-extension/wiki/Rule-3-Supporting-Examples)
+
+
