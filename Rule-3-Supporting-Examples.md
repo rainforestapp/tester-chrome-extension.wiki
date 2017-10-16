@@ -1,63 +1,47 @@
-# Rule 3 of 3: Rules for Pop-Ups:
-## Examples of when to answer "Yes"
-- If you log into a customer’s website and you get a pop up asking if you want Chrome to save your password, do NOT report this.
+🚧 These examples will go into effect once the new tester contract is released the evening of October, 16th 🚧 
 
 
-- If a test author includes an instruction at the beginning to close any pop-ups you encounter during testing, this counts as them mentioning any pop-up you might encounter. Do NOT report pop-ups you encounter after a test author says this, UNLESS it is an error message. If you encounter an error message in pop-up format, you need to report this no matter what. 
+Examples for group 1: Pop-ups which indicate there is a bug 
+    -  https://www.dropbox.com/s/mlp8jlgavjeq7a2/script%20causing%20browser%20to%20run%20slowly.PNG?dl=0 
+    - https://www.dropbox.com/s/673jj2wazh1cosv/warning%20message.png?dl=0 
+    - https://www.dropbox.com/s/376vuwkk4ios5gl/page%20unresponsive.jpg?dl=0 
+    - https://www.dropbox.com/s/lm5dvv7bc6d5xd7/messages%20in%20red%20font.png?dl=0 
+    - https://www.dropbox.com/s/4v97hz3ginq9ur0/failed%20error.JPG?dl=0 
+    - https://www.dropbox.com/s/eyh375g7od942xf/invalid%20login%20error.JPG?dl=0 
+    - https://www.dropbox.com/s/zmg5661qlsmz3ol/server%20error.png?dl=0 
+    - https://www.dropbox.com/s/erb0b386lnz1tjy/error%20message.JPG?dl=0 
+    - https://www.dropbox.com/s/lceqodz1716x31d/browser%20crashed.jpg?dl=0 
+    - https://www.dropbox.com/s/cxcd424572fwnpj/excel%20error.png?dl=0 
+    -  https://www.dropbox.com/s/frvweu5qw0t83j3/powerpoint%20temporary%20server%20issue.jpg?dl=0
+
+Examples for group 2: Pop-ups which don’t indicate a bug 
+     - https://www.dropbox.com/s/1eyiayc810rbkc2/chat%20message.png?dl=0
+    - https://www.dropbox.com/s/2k0d9y6tekj5ekh/loading%20popup1.png?dl=0
+    - https://www.dropbox.com/s/y4twbktjy92u5lx/loading%20popup2.jpg?dl=0
+    - https://www.dropbox.com/s/areqyeow3bjxce4/save-password.png?dl=0
+    - https://www.dropbox.com/s/wlvzg8h3su6c316/save-credit-card.png?dl=0
+
+Examples for group 3: Pop-ups which may indicate a bug, but you aren't sure if this is the case
+    - https://www.dropbox.com/s/z7ocwo5tnn7fqwt/plugin.png?dl=0 
+    - https://www.dropbox.com/s/5ymwgfbq2xr33fn/confirmation%20popup-leaving%20site.png?dl=0 
+    - https://www.dropbox.com/s/bheqw9bnqi5w0d6/poup%20chat%20window.JPG?dl=0
+    - https://www.dropbox.com/s/b8naamlprhoyake/notification-computer%20name%20changed.png?dl=0 
 
 
-- You are testing for Best Company Ever and the test step tells you to ignore all ad popups that you see. You encounter a pop-up asking, “Do you want to subscribe to weekly email updates from Best Company Ever?”. The test author told you to expect random popups so you must click YES and proceed.
+Additional examples:
+Example 1:
+- If you are testing and you see a pop up asking if you want Chrome to save your password -> ignore it, and move on with your test
+Example 2:
+- If the first step includes instructions to close any pop-ups that you see during testing, then follow the instructions and close any pop-up that you see during testing. RF will recommend customers not to use this language since it’s very generic and prevents you from reporting error messages 
+Example 3:
+- You are testing and you see a pop-up asking, “Do you want to subscribe to weekly email updates?”. There are no instructions to ignore pop-ups. You should ignore the pop-up and move on with your test. If needed, close it, and move on with your test.
+Example 4:
+- As you test you see a pop-up with a warning message (not an error message) and there were no instructions to ignore this pop-up -> fail the test by reporting No (as it's a warning message)
+Example 5:
+- As you test you see a pop-up that looks like an error message but doesn’t contain the word “error” in it (for example: “Uh oh. Something went wrong on our end. Don’t worry, it’s not you, it’s us. Sorry about that). Consider it as a pop-up containing an error message and report it. 
+Example 6:
+- One of the steps in the instruction includes a screenshot of an error pop-up that might show up and the test author asks you to close this pop-up if you see this pop-up shows up during the test -> If you see this pop-up you should follow the test author’s instructions - close the pop-up (even though it includes an error message), and move on with your test.
 
 
-* If you encounter a chat pop-up or window, don't report this as "No" unless the chat box interferes with the test. 
-
-## Examples of when to report “No”
-- If a test author includes an instruction at the beginning to close any pop-ups you encounter during testing, this counts as them mentioning any pop-up you might encounter. If you encounter an error message in pop-up format, you need to report this no matter what. It does not matter if you were asked to report popups. You must report all errors. 
-
-
-- You are testing for Best Company Ever and the test step tells you to ignore all ad popups that you see. You encounter a pop-up that says, “ERROR: low short term memory”. The test author told you to expect random popups, but this is an error message. You must ALWAYS report errors no matter what you are asked to do by the user. You must click NO.
-
-
-- If you are testing for Best Company Ever and encounter a pop-up asking, “Do you want to subscribe to weekly email updates from Best Company Ever?”. The test author never mentioned encountering this pop-up in the instructions, you need to report it.
-
-### Additional Info
-
-**Links/Buttons/Icons** A link is something that takes you to another location whether it be a new page, new tab, new window, etc. The only difference between a button and a link is that a button is a GUI element (e.g. is enclosed in a border, unlike a hyperlink.) For testing purposes, treat buttons and links the same — if you click on it and it takes you to a new location, it is a link. If someone tells you to click on the button, but it looks like an icon to you, click it. If it takes you somewhere it's a button, and therefore a link. So just to emphasize it further, for testing purposes button=link=icon as long as it's clickable and takes you to a new location. If an instruction tells you to click on the "Go" link and you only see a "Go" button, do NOT report it unless there is an actual problem that needs to be reported (e.g. the link/button/icon doesn't take you anywhere, you get an error message, etc.) Hopefully this clears up further confusion when testing!
-
-### Rule 3 Questions 
-
-1. "Ignore Browser update pop up , it has nothing to do with the website testing"
-
-    a. You should follow this instruction as clearly stated in the rules. Pop-ups related to things like browser updates should be ignored. 
-2. When a pop up appears at the beginning of the test, or something that affects the operation but that is something simple, that if we close it we can advance, we could leave a note and close the pop up and continue, thus we could continue our work and you see the cause
-  
-    a. If the user doesn’t say to ignore the popups, they should be reported. If the user says to ignore it, you can close and move ahead.
-3. 1) When we are questioned about whether there is a notification addressing a process, but sometimes the notification appears in a very short time so we do not have time to see the contents of the text contained in the notification, while the instructions are not explained that the notification will appear in the reply Quite short. Do we have to answer NO because we are not sure whether the notification that appears in such a short time is the intended.
-
-    a.  If you are told to look for a notification and then see one, say YES, even if you didn’t have time to read the text. This is a great time to use comments to let the user know that the notification flashes by quickly, and it’s hard to read the full content.
-4. What should we do if we encountered App update like in Android or farm device while no info to warn about it in the instruction?
-
-    a. Do NOT report popups related system, software, hardware, browser updates, etc.
-5. the only question is if the pop ups sometimes need a long time to appears and there is no mention to wait for it, some testers may fail the test because of it, and then what should we do? I used to wait every pop ups until it appears (no matter it mentioned to wait or not)
-
-    a. If the mentioned pop up doesn’t appear, you should report “No.”
-6. Sometimes browser gives warnings about "A web page is slowing down the browser" in yellow (FireFox, but similar for other browsers). It usually goes away when waiting long enough. Should it to be treated as a browser Warning popup to ignore or a browser Error popup to be reported?
-
-    a. This counts as a system popup meant to give information, not an error report exactly. It should be ignored.
-7. Should we report Pop-Ups that are not browser related but are not related to the client's app/website as well such as Adobe Reader, Powerpoint, Word pop-ups?
-
-    a. No. Only report pop ups related to the customer’s app or error pop ups 
-8. What if the step says to ignore an error popup? Does the step override the rule?
-
-    a. You must ALWAYS report an error popup as “No.” The rules reigns supreme. 
-9. There are pop-ups that don't prevent a tester from performing the instruction such as a pop-up that disappears by itself or a pop-up that appears at the bottom right of the page such as newsletter and chat pop-up window. Can this be clarified?
-
-    a. If you’re not told to expect a popup, you should report it.
-10. Sometimes test authors ask us to ignore specific error pop-ups. For instance, on a login step where login works even though an error popup is briefly shown. Do we report this error popup even though the TA explicitly asks us to ignore it?
-
-    a. You must ALWAYS report an error popup as “No.” The rules reigns supreme. 
-11. What counts as a pop up? What doesn’t?
-
-    a. A pop up is usually an offer or some kind of information from the site that usually displays as a modal, covering some part of the screen. It may or may not block the view you need to continue testing, but it usually blocks something. If you are not told about these pop ups, you should report them.
-
-    In-app confirmation messages that appear to confirm that a process worked successfully, do not count as popups. You may see these messages after you save something, enter data, etc. You do not have to fail the test if a confirmation message appears.
+Example 7:
+- You see a pop-up that doesn’t contain an error or warning message, but it seems like it shouldn’t be part of the normal test flow (the instructions don’t include anything related to this unexpected pop-up) -> If you are not sure whether this is a bug or not - close it, use the "suggest improvement" to mention that you closed it (choose “There was an unexpected popup in this step" category), and move on with your test.
