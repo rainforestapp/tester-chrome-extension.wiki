@@ -63,18 +63,34 @@ Example 3:
 * You see "Congratulations, You have won a trip to Hawaii". You do not see an !. You must click NO. ! is inside the quotes and the page text does not match exactly.
 
 ## Rule 3 of 3: Rules for Pop-Ups
-* ALWAYS report _error notifications_ that appear in a pop-up, no matter what
-* Do NOT report pop-ups that are related to browsers, networks, hardware etc. _UNLESS it is an error. If it is an error notification you MUST report._
-* Do NOT report pop-ups if the instructions say to ignore all pop-ups you see during a test, _UNLESS it is an error popup. If it is an error notification, you must report._
+Pop-up definition: anything that suddenly appears (text and/or window) and you don’t need to hover over it in order to see it.
 
-For non-error popups:
-**Only** report a pop-up if it is comes from the customer’s website and there are no instructions to ignore pop-ups. Customers know that you must report pop-ups from their site UNLESS they tell you to ignore them.
+You should classify each pop-up you see into one of the 3 groups below and follow the instructions based on the relevant group that the pop-up belongs to:
+
+1. Pop-ups which indicate there is a bug 
+2. Pop-ups which don’t indicate a bug
+3. Pop-ups which may indicate a bug, but you aren't sure if this is the case 
+
+Here is what you should do in each situation:
+
+**1. Pop-up which indicates a Bug** - This is a pop-up that includes an ERROR/ WARNING/ CRASH notification. Basically, it indicates that something went wrong or something is about to go wrong. 
+  - Always fail a test by reporting No when you encounter an ERROR/ WARNING/ CRASH notification. 
+  - If the test author instructed you to ignore a specific type of ERROR/ WARNING/ CRASH pop-up, then you should follow the test author’s instructions and ignore only this specific pop-up. That being said, make sure to report all other ERROR/ WARNING/ CRASH pop-ups that weren’t mentioned by the test author.
+
+**2. Pop-up which doesn't indicate a bug** - this pop-up indicates an expected system/browser/application behavior. for example - a side chat-box, marketing ad, standard browser question such as “do you want to save this password?”, “do you want to run this file?”, etc.
+  - Ignore these pop-ups. If they don't disappear and interfere with the flow of the test - take the necessary action to close them and move on with your test.
+
+**3. Pop-ups which may indicate a bug, but you aren't sure if this is the case** - 
+  - If the pop-up doesn’t fall into one of the two other categories (i.e. it’s not an ERROR/ WARNING/ CRASH pop-up, and it’s not an expected behavior by the system/browser/application), and you think that there is a slight chance that this pop-up may indicate a bug - then take the most reasonable action to close it, notify the user that you closed it via the “Suggest Improvement” option (click "Suggest Improvement" and choose "There was an unexpected popup in this step" category) and move on with your test.
+  - If the test author instructed you to ignore/close a specific type of pop-up, then you should follow the instructions and ignore/close it without mentioning it in the "Suggest Improvement”. 
+
 
 Example 1:
-* If you are testing and you see a pop up asking if you want Chrome to save your password, do NOT report this
+- You are testing and you see a pop-up asking, “Do you want to subscribe to weekly email updates?”. There are no instructions to ignore pop-ups. You should ignore the pop-up and move on with your test. If needed, close it, and move on with your test.
 
 Example 2:
-* If the first step includes instructions to close any pop-ups that you see during testing, do NOT report the pop-ups during the test, unless it is an error message.
+- One of the steps in the instruction includes a screenshot of an error pop-up that might show up and the test author asks you to close this pop-up if you see this pop-up shows up during the test -> If you see this pop-up you should follow the test author’s instructions - close the pop-up (even though it includes an error message), and move on with your test.
 
-Example 3:
-* You are testing and you see a pop-up asking, “Do you want to subscribe to weekly email updates?”. There were no instructions to ignore pop-ups. You must report this pop-up.
+For additional examples click HERE 
+
+(And use this link: https://github.com/rainforestapp/tester-chrome-extension/wiki/Rule-3-Supporting-Examples)
