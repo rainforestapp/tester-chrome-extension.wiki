@@ -29,16 +29,22 @@ Examples for group 3: Pop-ups which may indicate a bug, but you aren't sure if t
 
 
 Additional examples:
+
 Example 1:
 - If you are testing and you see a pop up asking if you want Chrome to save your password -> ignore it, and move on with your test
+
 Example 2:
 - If the first step includes instructions to close any pop-ups that you see during testing, then follow the instructions and close any pop-up that you see during testing. RF will recommend customers not to use this language since it’s very generic and prevents you from reporting error messages 
+
 Example 3:
 - You are testing and you see a pop-up asking, “Do you want to subscribe to weekly email updates?”. There are no instructions to ignore pop-ups. You should ignore the pop-up and move on with your test. If needed, close it, and move on with your test.
+
 Example 4:
 - As you test you see a pop-up with a warning message (not an error message) and there were no instructions to ignore this pop-up -> fail the test by reporting No (as it's a warning message)
+
 Example 5:
 - As you test you see a pop-up that looks like an error message but doesn’t contain the word “error” in it (for example: “Uh oh. Something went wrong on our end. Don’t worry, it’s not you, it’s us. Sorry about that). Consider it as a pop-up containing an error message and report it. 
+
 Example 6:
 - One of the steps in the instruction includes a screenshot of an error pop-up that might show up and the test author asks you to close this pop-up if you see this pop-up shows up during the test -> If you see this pop-up you should follow the test author’s instructions - close the pop-up (even though it includes an error message), and move on with your test.
 
