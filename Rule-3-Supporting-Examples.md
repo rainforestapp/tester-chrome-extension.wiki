@@ -1,9 +1,8 @@
-🚧 These examples will go into effect once the new tester contract is released the evening of October, 16th 🚧 
+
 
 
 Examples for group 1: Pop-ups which indicate there is a bug 
     
--  https://www.dropbox.com/s/mlp8jlgavjeq7a2/script%20causing%20browser%20to%20run%20slowly.PNG?dl=0 
    
  - https://www.dropbox.com/s/673jj2wazh1cosv/warning%20message.png?dl=0 
    
@@ -47,6 +46,7 @@ Examples for group 3: Pop-ups which may indicate a bug, but you aren't sure if t
     
 - https://www.dropbox.com/s/b8naamlprhoyake/notification-computer%20name%20changed.png?dl=0 
 
+- https://www.dropbox.com/s/mlp8jlgavjeq7a2/script%20causing%20browser%20to%20run%20slowly.PNG?dl=0 
 
 Additional examples:
 
