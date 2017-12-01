@@ -49,4 +49,4 @@ Example 5:
 Example 6:
 - You see a pop-up that doesn’t contain an error message, but it seems like it shouldn’t be part of the normal test flow (the instructions don’t include anything related to this unexpected pop-up) -> If you are not sure whether this is a bug or not - close it, use the "suggest improvement" to mention that you closed it (choose “There was an unexpected popup in this step" category), and move on with your test.
 
-Click [here](https://docs.google.com/document/d/17PXKJm8isyGSnDbLLIB9mfAp5pq7lNt2WAgNz5f8qqE/edit?usp=sharing) to see answers to additional scenarios submitted by testers!
+**New:** Click [here](https://docs.google.com/document/d/17PXKJm8isyGSnDbLLIB9mfAp5pq7lNt2WAgNz5f8qqE/edit?usp=sharing) to see answers to additional scenarios submitted by testers!
