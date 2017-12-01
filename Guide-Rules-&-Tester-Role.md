@@ -73,15 +73,15 @@ You should classify each pop-up you see into one of the 3 groups below and follo
 
 Here is what you should do in each situation:
 
-**1. Pop-up which indicates a Bug** - This is a pop-up that includes an ERROR/ WARNING/ CRASH notification. Basically, it indicates that something went wrong or something is about to go wrong. 
-  - Always fail a test by reporting No when you encounter an ERROR/ WARNING/ CRASH notification. 
-  - If the test author instructed you to ignore a specific type of ERROR/ WARNING/ CRASH pop-up, then you should follow the test author’s instructions and ignore only this specific pop-up. That being said, make sure to report all other ERROR/ WARNING/ CRASH pop-ups that weren’t mentioned by the test author.
+**1. Pop-up which indicates a Bug** - This is a pop-up that includes an ERROR/CRASH notification. Basically, it indicates that something went wrong.
+  - Always fail a test by reporting No when you encounter an ERROR/CRASH notification. 
+  - If the test author instructed you to ignore a specific type of ERROR/CRASH pop-up, then you should follow the test author’s instructions and ignore only this specific pop-up. That being said, make sure to report all other ERROR/CRASH pop-ups that weren’t mentioned by the test author.
 
 **2. Pop-up which doesn't indicate a bug** - this pop-up indicates an expected system/browser/application behavior. for example - a side chat-box, marketing ad, standard browser question such as “do you want to save this password?”, “do you want to run this file?”, etc.
   - Ignore these pop-ups. If they don't disappear and interfere with the flow of the test - take the necessary action to close them and move on with your test.
 
 **3. Pop-ups which may indicate a bug, but you aren't sure if this is the case** - 
-  - If the pop-up doesn’t fall into one of the two other categories (i.e. it’s not an ERROR/ WARNING/ CRASH pop-up, and it’s not an expected behavior by the system/browser/application), and you think that there is a slight chance that this pop-up may indicate a bug - then take the most reasonable action to close it, notify the user that you closed it via the “Suggest Improvement” option (click "Suggest Improvement" and choose "There was an unexpected popup in this step" category) and move on with your test.
+  - If the pop-up doesn’t fall into one of the two other categories (i.e. it’s not an ERROR/CRASH pop-up, and it’s not an expected behavior by the system/browser/application), and you think that there is a slight chance that this pop-up may indicate a bug - then take the most reasonable action to close it, notify the user that you closed it via the “Suggest Improvement” option (click "Suggest Improvement" and choose "There was an unexpected popup in this step" category) and move on with your test.
   - If the test author instructed you to ignore/close a specific type of pop-up, then you should follow the instructions and ignore/close it without mentioning it in the "Suggest Improvement”. 
 
 
