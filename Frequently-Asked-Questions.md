@@ -6,7 +6,7 @@ You are only allowed to worked from one Rainforest profile. If you are working f
 
 ### Why have I been blocked? How long am I blocked for?
 
-We block testers for failing to follow instructions during jobs or violating our policies in this Wiki or the guide (seen during tests). Blocks are permanent for everyone and mean you cannot do tasks with Rainforest in the future on the blocked account or any other account you create. You can read our [Blocking Policy](https://github.com/rainforestapp/tester-chrome-extension/wiki/Blocking-Policy) for more information.
+We block testers for failing to follow instructions during jobs or violating our policies in this Wiki or the rule guide (seen during tests). Blocks are permanent for everyone and mean you cannot do tasks with Rainforest in the future on the blocked account or any other account you create. You can read our [Blocking Policy](https://github.com/rainforestapp/tester-chrome-extension/wiki/Blocking-Policy) for more information.
 
 ### How many rejections can I receive before I'm blocked?
 
@@ -17,17 +17,13 @@ A tester will be blocked after receiving 20 rejections within 30 days, or 10 tra
 
 As of July 2016, we've stopped accepting new testers until the need comes up again in the future. We hope this will allow us to focus on providing better quality results to our customers, along with a better quality testing environment for all of you.
 
-That being said, welcome to all the new testers that have joined us recently! We're excited to have you! Keep up the good work, everyone!
-
 ### I don’t see jobs on CrowdFlower.
 
-This is due to all the work being taken by testers using the Chrome extension. If you already have an account that has been paid by us in the last several months, you can sign into your Portal account and install the extension to get jobs. 
-
-If you want to become a new tester, this currently isn't possible. We are not accepting new testers through CrowdFlower at this time. 
+We release customer jobs via the Chrome Extension.
 
 ### I haven’t received a job in X months.
 
-This is likely because you haven’t completed a CrowdFlower job recently enough for us to be able to pay you. You must get a new Rainforest job on CrowdFlower to refresh your payment info, and then you can begin using the Chrome extension. It is currently impossible to do this since we aren't publishing jobs directly on CrowdFlower. 
+Your account could be inactive, or jobs might not be available when you're online due to your timezone or the number of testers available at that time. Please file a support ticket through your portal profile Help Desk tab if you are concerned about an issue with your account. 
 
 ### I receive less jobs than I used to. Can you fix this?
 
@@ -47,7 +43,7 @@ Each account on CrowdFlower is tied to one Rainforest Portal account. You may ha
 
 ### Can I change my CrowdFlower ID used for payment?
 
-Not at this time, unless you already have more than one Rainforest profile. Each CrowdFlower account has a different Rainforest Portal account associated with it. If you have done tests and gotten paid using your new ID, you can use it by logging into its portal account and reinstalling the Chrome extension. Otherwise, it is currently impossible to create a new account through CrowdFlower since we aren't currently accepting new testers/new accounts. 
+Unfortunately, no. We apologize  for this inconvenience <3 
 
 ### When will you create an extension for Firefox?
 
@@ -67,4 +63,8 @@ You can find our [testing rules here!](https://github.com/rainforestapp/tester-c
 
 ### Do you have any examples of test scenarios I might find myself in?
  
-Yes, you can see visit this page to see various [test situations](https://github.com/rainforestapp/tester-chrome-extension/wiki/Guide-Rules:-Confusing-Scenarios) you might run into!
+Yes, you can see visit this page to see various examples for reach rule:
+* [Rule 1 Supporting Examples](https://github.com/rainforestapp/tester-chrome-extension/wiki/Rule-1-Supporting-Examples)
+* [Rule 2 Supporting Examples](https://github.com/rainforestapp/tester-chrome-extension/wiki/Rule-2-Supporting-Examples)
+* [Rule 3 Supporting Examples](https://github.com/rainforestapp/tester-chrome-extension/wiki/Rule-3-Supporting-Examples)
+* [Suggest Improvements Examples](https://github.com/rainforestapp/tester-chrome-extension/wiki/Suggest-Improvement---Examples)
