@@ -5,7 +5,7 @@ The machines we have available depend on how many customers are requesting or us
 You are only allowed to worked from one Rainforest profile. If you are working from two profiles at once for any reason (e.g. to make more money), you are breaking the rules and are at risk of being blocked.
 
 **Why have I been blocked? How long am I blocked for?**
-We block testers for failing to follow instructions during jobs or violating our policies in this Wiki or the rule guide (seen during tests). Blocks are permanent for everyone and mean you cannot do tasks with Rainforest in the future on the blocked account or any other account you create. You can read our [Blocking Policy](https://github.com/rainforestapp/tester-chrome-extension/wiki/Blocking-Policy)for more information.
+We block testers for failing to follow instructions during jobs or violating our policies in this Wiki or the rule guide (seen during tests). Blocks are permanent for everyone and mean you cannot do tasks with Rainforest in the future on the blocked account or any other account you create. You can read our [Blocking Policy](https://github.com/rainforestapp/tester-chrome-extension/wiki/Blocking-Policy) for more information.
 
 **How many rejections can I receive before I'm blocked?**
 A tester will be blocked after receiving 20 rejections within 30 days, or 10 training jobs rejections in a row. Rejections aren't the only thing that can result in a block, however. You can read our [Blocking Policy](https://github.com/rainforestapp/tester-chrome-extension/wiki/Blocking-Policy) for more information.
