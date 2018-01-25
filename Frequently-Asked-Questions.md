@@ -48,19 +48,15 @@ No, unfortunately it is not possible for us to change your Rainforest ID or the 
 
 At this time we don't have plans for a Firefox version of the extension, as we already have a high volume of Chrome extension users who want more work from us.
 
-**13. I am getting a lot of "Another worker accepted the job before you....", what's wrong?**
-
-This is by design and expected. The extension polls for work available to assign to you. Once it finds a job, it will pass along the assignment link to your browser in a new tab and open it, and only then, work is reserved to you. At any time during the process of checking, assigning, passing URL and opening, another person may have gotten the job before you, as everyone is competing for work from a common pool. If there is another job available to assign, you will receive it, otherwise you will get this message, which simply means that there is no work AVAILABLE to assign to you at the moment.
-
-**14. Why am I getting paid less than what is shown under 'bonus paid' in my history?**
+**13. Why am I getting paid less than what is shown under 'bonus paid' in my history?**
 
 The payment you are receiving is correct. Since this is an externally managed task, it does not automatically deduct the commission to the channel you are working from. So for instance, if you have earned $1.00 (100c) from a job and the channel you get paid to takes 30 %, you will receive $0.70. Other tasks on CrowdFlower interface directly with their API, therefore the value you see there is automatically adjusted to the channel's commission.
 
-**15. What are the testing rules?**
+**14. What are the testing rules?**
 
 You can find our testing rules [here](https://github.com/rainforestapp/tester-chrome-extension/wiki/Guide-Rules-&-Tester-Role)!
 
-**16. Do you have any examples of test scenarios I might find myself in?**
+**15. Do you have any examples of test scenarios I might find myself in?**
 
 Yes, you can see visit this page to see various examples for reach rule:
 
@@ -69,19 +65,19 @@ Yes, you can see visit this page to see various examples for reach rule:
 - [Rule 3 Supporting Examples](https://github.com/rainforestapp/tester-chrome-extension/wiki/Rule-3-Supporting-Examples)
 - [Suggest Improvements Examples](https://github.com/rainforestapp/tester-chrome-extension/wiki/Suggest-Improvement---Examples)
 
-**17. How do I change my portal password?**
+**16. How do I change my portal password?**
 
 There are two ways to change your password. You can change it by logging into your Portal and selecting to Edit Profile. There you’ll see the option to update your password. Make sure you click Save to update! 
 
 The second way is to select “Forgot your Password?”. You’ll be sent an email that includes a link to update your password. 
 
-**18. How can I change my forum username?**
+**17. How can I change my forum username?**
 
 You should be able to change your username through the forum directly. Once logged in to the forum homepage, you'll see your avatar in the right hand corner. Click the avatar and a drop down menu appears with a setting gear. 
 
 Select the setting gear, and the first option that should show up will be your username. In order to change your username, please click the pencil next to your current username and enter what you'd like that to be updated to. 
 
-**19. What if my question isn’t listed here?**
+**18. What if my question isn’t listed here?**
 
 If you’re an active tester with Rainforest you can search through our forum, chances are someone has had your question before! You’ll see a magnifying glass in the top right of the forum that will allow you to enter a phrase or keywords. It’s always best to search for a topic first before starting a new thread :)
 
