@@ -4,7 +4,7 @@ This page is correct as of 09 February 2018, but is subject to change.
 * We are rolling out PayPal as an additional payment method over the course of Feb-Mar 2018
 * You will receive an update from the community manager when PayPal is available on your account
 * Rainforest funds withdrawn via PayPal are subject to fees. For non-U.S. accounts the fee is 2%. For U.S. accounts there is a flat fee of $0.25. 
-* In the future, we will offer a performance-based incentive that will allow well-performing testers to avoid PayPal pees. More details will be provided in coming months. 
+* In the future, we will offer a performance-based incentive that will allow well-performing testers to avoid PayPal fees. More details will be provided in coming months. 
 
 **Payment Info**
 * You will receive 4c for each complete step (see note below)
