@@ -13,5 +13,5 @@ This page is correct as of 09 February 2018, but is subject to change.
 
 **Notes:** 
 * If you test with us through CrowdFlower, c = credit. If you test with us through Amazon Mechanical Turk, c = cents. These are the policies of CrowdFlower and Amazon Mechanical Turk -- they cannot be changed by Rainforest.
-* There is currently no way for a tester to see what time we created a job. We are going to add this information to the portal soon.
+* There is currently no way for a tester to see what time we created a job. 
 
