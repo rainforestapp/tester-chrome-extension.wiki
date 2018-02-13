@@ -1,0 +1,1 @@
+This page will be updated with FAQ regarding PayPal 🚧 
