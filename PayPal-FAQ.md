@@ -42,38 +42,38 @@ You’ll receive two emails to the address entered in the pop-up.
   Yes. If you switch to PayPal and then decide you want to switch back to your previous payment method, you can do so via the “Edit Profile” tab of your portal profile. 
 
 
-## 4. **Do you plan on adding any other payment methods?**
+## 5. **Do you plan on adding any other payment methods?**
 
   Yes. We are currently testing Payza and plan to make that available to testers in a few weeks. Once PayPal and Payza are implemented, we will consider adding other payment method. 
 
 
-## 5. **How do I know if PayPal is available in my country?**
+## 6. **How do I know if PayPal is available in my country?**
 
   The following resources can help you determine if you are able to use PayPal in your country. Use the first link to see a list of countries where PayPal is available.  Use the second link to see if you can receive AND withdraw funds using PayPal in your country :
   - https://www.paypal.com/us/webapps/mpp/country-worldwide
   - https://www.paypal.com/us/cgi-bin/webscr?cmd=_display-country-functionality-outside&dispatch=5885d80a13c0db1f8e263663d3faee8dc3f308debf7330dd8d0b0a9f21afd7d3
   
-## 6.**Does my profile email need to be the same as my PayPal email address?**
+## 7.**Does my profile email need to be the same as my PayPal email address?**
 
   No. It’s okay if the email address associated with your PayPal account is different from the email address associated with your Rainforest profile. You can change the email address associated with your PayPal account at any time without affecting your Rainforest profile (and vice versa).
   
-## 7. **Do I need a verified PayPal account?**
+## 8. **Do I need a verified PayPal account?**
 
   No, you should not need to be verified with PayPal in order to receive funds from Rainforest. However, we do recommend going through this process, as it may be needed to withdraw funds from PayPal. For more information on verified PayPal accounts visit their website: https://www.paypal.com/us/selfhelp/article/what-does-a-verified-account-status-mean-faq1014
    
-## 8. **I signed my legal name on the PayPal documents — will this change the name displayed on my Rainforest profile?**
+## 9. **I signed my legal name on the PayPal documents — will this change the name displayed on my Rainforest profile?**
 
   No. Signing the PayPal documents with your legal name (as you are required to do) will not change the name displayed on your Rainforest profile. Changing your Rainforest profile name via “Edit Profile” will not change the legal name you provided on your PayPal documents.  
   
-## 9. **Does the Paypal account need to be in my name? Can I use my Brother’s/Sister’s/Friend’s Paypal Account?**
+## 10. **Does the Paypal account need to be in my name? Can I use my Brother’s/Sister’s/Friend’s Paypal Account?**
 
   The PayPal account you use to receive & withdraw Rainforest payments must belong to you and be in your legal name.  You cannot use your brother’s/sister’s/friend’s or any one else’s PayPal account.
   
-## 10. **If my RF account is blocked because my CrowdFlower or MTurk account was suspended, can I be unblocked if I change my payment method to PayPal?**
+## 11. **If my RF account is blocked because my CrowdFlower or MTurk account was suspended, can I be unblocked if I change my payment method to PayPal?**
 
   Yes, your Rainforest profile can be unblocked, but it won’t be an automatic process. If you have been blocked by a previous payment channel and would like to get paid for Rainforest tasks via PayPal, you will need to submit a support ticket via the “Help” tab of your portal profile and request we review your account. 
   
-## 11. **Will the contracts I signed legally bind me, Rainforest and PayPal forever? Is there an option to terminate the contracts?**
+## 12. **Will the contracts I signed legally bind me, Rainforest and PayPal forever? Is there an option to terminate the contracts?**
 
   The agreement you signed is between Rainforest and you. It doesn’t include PayPal. Either party (Rainforest or you) may terminate the agreement at any time upon notice to the other party.
   If you would like to terminate the contract, please submit a support ticket via the “Help” tab of your Rainforest profile and we will cancel the contract. Keep in mind that Rainforest will not be able to pay you via PayPal (nor Payza, in the near future) without having a signed contract in place. 
@@ -87,7 +87,7 @@ You’ll receive two emails to the address entered in the pop-up.
   This information can also be found here:  https://github.com/rainforestapp/tester-chrome-extension/wiki/Payment-Details.
   Note - PayPal will not charge more than $20 per transaction.
   
-## 3. **How do I cash out my available Rainforest balance from my portal profile to my PayPal account?**
+## 2. **How do I cash out my available Rainforest balance from my portal profile to my PayPal account?**
 
   1. Log into your portal profile 
   2. Scroll down - you’ll see your available balance (labeled `Available`) alongside your other stats such as Total Completed Jobs and Total Found Bug
@@ -98,7 +98,7 @@ You’ll receive two emails to the address entered in the pop-up.
   5. Funds should cash out to your PayPal account immediately
     1. Contact Rainforest support if your funds don’t cash out to PayPal within 24 hours. 
   
-## 4. **How do I withdraw funds from PayPal?**
+## 3. **How do I withdraw funds from PayPal?**
 
   1. Log in to your PayPal account.
   2. Click Withdraw money under "PayPal balance" on the left of the page.
@@ -108,30 +108,30 @@ You’ll receive two emails to the address entered in the pop-up.
     
   For more information visit: https://www.paypal.com/bz/selfhelp/article/how-do-i-withdraw-funds-from-my-paypal-account-faq1737
   
-## 5. **Can I choose the amount I want to cash out to PayPal from my Rainforest balance?**
+## 4. **Can I choose the amount I want to cash out to PayPal from my Rainforest balance?**
 
   No, you don’t have the option to choose the amount. Your entire balance will be cashed out to PayPal. 
   
-## 6. **Is there a minimum $ amount required for cashing out to PayPal?**
+## 5. **Is there a minimum $ amount required for cashing out to PayPal?**
 
   Yes, you must have an available balance of at least $0.25 in order to cash out funds from your RF profile to PayPal. 
   
-## 7. **Is there a maximum limit to how much $ I can cash out to PayPal at once?**
+## 6. **Is there a maximum limit to how much $ I can cash out to PayPal at once?**
 
   No, there isn’t a maximum.
   
-## 8. **Is there a limit to how often I can cash out? Can I cash out several times a week, for example?**
+## 7. **Is there a limit to how often I can cash out? Can I cash out several times a week, for example?**
 
   There is no limit to how often you can cash out, as long as your account contains the minimum amount required for cashing out to PayPal ($0.25).
   
-## 9. **CrowdFlower Elite doesn’t have fees. Can you eliminate the cash out fee associated with PayPal?**
+## 8. **CrowdFlower Elite doesn’t have fees. Can you eliminate the cash out fee associated with PayPal?**
 
   For now, any Rainforest tester using PayPal will be subject to the PayPal fees. However, in the next few weeks, we will implement a feature that will waive the PayPal fee for high-performing testers. We will share more details around this feature and what it means to be a high-performing tester in the near future. 
   
-## 10. **Do you plan to add Bitcoin withdrawals?**
+## 9. **Do you plan to add Bitcoin withdrawals?**
   We support whatever withdrawal method(s) the provider (in this case, PayPal) supports. 
   
-## 11. **How will switching to PayPal affect the funds I’ve earned with a previous payment method (e.g. CrowdFlower Elite)?**
+## 10. **How will switching to PayPal affect the funds I’ve earned with a previous payment method (e.g. CrowdFlower Elite)?**
 
   Switching your payment method to PayPal will not affect the funds you’ve already earned through your previous payment method. HOWEVER, if you have a balance and you switch payment methods, your balance will not transfer to the new payment method.
   
