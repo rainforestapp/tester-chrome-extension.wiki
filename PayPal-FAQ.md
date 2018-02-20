@@ -7,7 +7,7 @@ It hasn’t yet been made available on your account. You will receive an email u
 
 
   - 2/14 - Batch 1 (100 testers)
-  - 2/28 - Batch 2 (400 testers)
+  - 2/20 - Batch 2 (600 testers)
   - 3/14 - Available for all testers 
 
 
