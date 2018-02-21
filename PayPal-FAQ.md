@@ -44,7 +44,7 @@ You’ll receive two emails to the address entered in the pop-up.
 
 ## 5. **Do you plan on adding any other payment methods?**
 
-  Yes. We are currently testing Payza and plan to make that available to testers in a few weeks. Once PayPal and Payza are implemented, we will consider adding other payment method. 
+  Yes. We are currently testing Payza and plan to make that available to testers in a few weeks. Once PayPal and Payza are implemented, we will consider adding other payment method(s). 
 
 
 ## 6. **How do I know if PayPal is available in my country?**
