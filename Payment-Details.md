@@ -1,4 +1,4 @@
-This page is correct as of 09 February 2018, but is subject to change.
+This page is correct as of 26 February 2018, but is subject to change.
 
 **UPDATE - PayPal** 🚧 
 * We are rolling out PayPal as an additional payment method over the course of Feb-Mar 2018
