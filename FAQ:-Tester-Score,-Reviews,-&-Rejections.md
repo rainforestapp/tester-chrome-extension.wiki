@@ -7,7 +7,8 @@ The tester score affects the following:
 - The probability of receiving a job - higher score means higher probability of receiving an available job.
   - Note - the total number of jobs you receive would depend on multiple factors such as your score, the number of available testers and their scores, and the schedule in which the jobs are being initiated by our customers.     
 - The type of jobs tester receives - testers with higher score may be assigned with unique jobs that are paid more. 
-- Payment provider fee - when using one of Rainforest direct payment methods, Rainforest reduces or waives the payment provider fee for high score testers. 
+- Payment provider fee - Rainforest will waive your Paypal fee if your score level is 'A' during cashout.
+Note - the only score that matters for the decision whether to waive your Paypal fee or not is the score during cashout. Your score while performing the job/s doesn't influence the waiving decision.
    
 ## **2. What is the tester score level?**
 **The tester score is clustered into a score level as follows:**
