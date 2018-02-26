@@ -4,7 +4,8 @@ This page is correct as of 09 February 2018, but is subject to change.
 * We are rolling out PayPal as an additional payment method over the course of Feb-Mar 2018
 * You will receive an update from the community manager when PayPal is available on your account
 * Rainforest funds withdrawn via PayPal are subject to fees. For non-U.S. accounts the fee is 2%. For U.S. accounts there is a flat fee of $0.25. 
-* In the future, we will offer a performance-based incentive that will allow well-performing testers to avoid PayPal fees. More details will be provided in coming months. 
+* Rainforest will waive your Paypal fee if your score level is 'A' during cashout.
+Note - the only score that matters for the decision whether to waive your Paypal fee or not is the score during cashout. Your score while performing the job/s doesn't influence the waiving decision.
 
 **Payment Info**
 * You will receive 4c for each complete step (see note below)
