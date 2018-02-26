@@ -126,7 +126,8 @@ On March 14th, everyone will see the PayPal option on the "Edit Profile" page, b
   
 ## 8. **CrowdFlower Elite doesn’t have fees. Can you eliminate the cash out fee associated with PayPal?**
 
-  For now, any Rainforest tester using PayPal will be subject to the PayPal fees. However, in the next few weeks, we will implement a feature that will waive the PayPal fee for high-performing testers. We will share more details around this feature and what it means to be a high-performing tester in the near future. 
+  Rainforest will waive your Paypal fee if your score level is 'A' during cashout.
+Note - the only score that matters for the decision whether to waive your Paypal fee or not is the score during cashout. Your score while performing the job/s doesn't influence the waiving decision.
   
 ## 9. **Do you plan to add Bitcoin withdrawals?**
   We support whatever withdrawal method(s) the provider (in this case, PayPal) supports. 
