@@ -1,3 +1,4 @@
+# 📣  **Important Update: CrowdFlower Contract Expires on 3/31** 📣 
 
 # **Payment Options & Editing Payment Settings**
 
@@ -35,11 +36,15 @@ You’ll receive two emails to the address entered in the pop-up.
 
 ## 3. **I don’t want to use PayPal. Will I still be able to get paid for Rainforest tasks via MTurk or CrowdFlower?**
 
-  Yes. Current MTurk users will have the option between MTurk and PayPal (but not CrowdFlower). Current CrowdFlower users will have the option between PayPal and CrowdFlower (but not MTurk).
+Current MTurk users will have the option between MTurk and PayPal (but not CrowdFlower). Current CrowdFlower users do not have the option to switch to MTurk, but they must switch to PayPal (or Payza) by 3/31.
+
+Starting March 31, only testers with a valid payment method (i.e. PayPal, Payza, MTurk) will receive Rainforest jobs. If you are one of our CrowdFlower testers who does not have access to PayPal or Payza, your account will not be blocked. HOWEVER, you will no longer receive jobs. If we are able to implement a payment method that works in your country, you will be able to use that payment method and begin receiving jobs again. 
   
 ## 4. **If I change my mind after choosing PayPal as payment channel, can I go back to my old one?**
 
-  Yes. If you switch to PayPal and then decide you want to switch back to your previous payment method, you can do so via the “Edit Profile” tab of your portal profile. 
+You can switch payments methods as long as their is another valid payment method available to you.
+
+Starting March 31, only testers with a valid payment method (i.e. PayPal, Payza, MTurk) will receive Rainforest jobs. If you are one of our CrowdFlower testers who does not have access to PayPal or Payza, your account will not be blocked. HOWEVER, you will no longer receive jobs. If we are able to implement a payment method that works in your country, you will be able to use that payment method and begin receiving jobs again. 
 
 
 ## 5. **Do you plan on adding any other payment methods?**
