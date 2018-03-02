@@ -105,3 +105,8 @@ No. Please monitor your “Reviews” page at least once a week to make sure you
 
 If your dispute was accepted - we will consider this job as any other approved review (even though it was originally rejected).
 If your dispute was rejected - we will consider this job as any other rejected review.
+
+## **20. How do I dispute training job rejections?**
+Training job rejections can still be disputed by submitting a support ticket via the "Help" tab in your portal profile. 
+
+**Reminder: Regular job rejections **must** be disputed via the "Reviews" tab. If you dispute a regular job rejection via the "Help" tab or Rainforest forum, your ticket will be immediately closed without further review.** 
