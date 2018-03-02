@@ -103,6 +103,8 @@ On March 14th, everyone will see the PayPal option on the "Edit Profile" page, b
   5. Funds should cash out to your PayPal account immediately
     1. Contact Rainforest support if your funds don’t cash out to PayPal within 24 hours. 
   
+_Note: the available balance "cashout" feature is only available in the private view of your portal profile, not the public view. Please ensure you aren't in the public view before submitting a support ticket about it being missing._ 
+
 ## 3. **How do I withdraw funds from PayPal?**
 
   1. Log in to your PayPal account.
