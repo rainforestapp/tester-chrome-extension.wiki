@@ -1,6 +1,11 @@
-This page is correct as of 26 February 2018, but is subject to change.
+This page is correct as of 12 March 2018, but is subject to change.
 
-**PayPal and Fee Updates** 🚧
+🚧 **Payza and Fees** 🚧 
+* We are rolling out Payza as an additional payment method over the course of Mar 2018
+* You will receive an email from the community manager when Payza is available on your account
+* Fee information on the way!
+
+**PayPal and Fees** 
 * We are rolling out PayPal as an additional payment method over the course of Feb-Mar 2018
 * You will receive an update from the community manager when PayPal is available on your account
 * Rainforest funds withdrawn via PayPal are subject to fees. For non-U.S. accounts the fee is 2%. For U.S. accounts there is a flat fee of $0.25. 
