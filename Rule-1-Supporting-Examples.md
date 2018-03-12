@@ -31,8 +31,6 @@ Details: Some testers might not know what a ‘hamburger menu’ is. You might w
 - Instructions say `Enter the email address "nobody@there.com" and password "123456". Are you able to log in?` The instructions don’t specifically tell me to log in through. 
   - Because you are asked  `are you able to log in?` (like above), this implies you must do something after typing in the username and password. You have to try logging in order to answer the question, so you should do whatever is reasonable to log in. In this case you should answer Yes if the login works.
 
-- If the question asks `Is the home icon in the right hand corner?` but it's in the left hand corner, answer Yes and add a Suggest Improvement that the instructions should be updated to reflect the correct location of the icon. 
-
 ## Examples of when to report “No”
 - The answer to the question is No.
   
@@ -54,6 +52,7 @@ Details: Some testers might not know what a ‘hamburger menu’ is. You might w
 
 - If the question asks `Did you receive a notification?`, but there was no notification shown, answer No.
 
+- If the question asks `Is the home icon in the right hand corner?` but it's in the left hand corner, answer No.
 
 - If there are multiple questions asked and ANY of them is false, answer No and explain the issue. 
 
