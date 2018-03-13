@@ -31,7 +31,7 @@ It hasn’t yet been made available on your account. You will receive an email u
   - Navigate to “Edit Profile” 
     Under payment settings you’ll see the option “Rainforest-Payza (Edit)”. Click on the blue “Edit” text to open up a pop-up. Within the pop-up, please select “PayPal”, enter your PayPal email address, and save. 
 * You’re all done! You will not receive any emails containing the 
-    Tester Agreement contract with Rainforest or any tax forms to sign since you completed this process when you previously set up Payza as your payment method 
+    Tester Agreement contract with Rainforest or any tax forms to sign since you completed this process when you previously set up Payza as your payment method. 
 
 
 ## 3. **I don’t want to use PayPal. Will I still be able to get paid for Rainforest tasks via MTurk or CrowdFlower?**
