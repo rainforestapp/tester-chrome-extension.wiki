@@ -13,25 +13,25 @@ It hasn’t yet been made available on your account. You will receive an email u
 
 
 ## 2. **How do I edit my payment settings?**
-
-  Navigate to “Edit Profile”
-  You’ll see PayPal listed under “Payment Settings”. If you’d like to set PayPal as your payment channel, click the link (PayPal should be in blue, and open up a pop-up when you click it)
-  Within the pop-up, please select if you’re in the U.S or a non-U.S country and enter in your email address. 
-
-
- ### **For U.S. Testers:**
+### **If you are switching to PayPal from CrowdFlower or MTurk**:
+  - Navigate to “Edit Profile”
+    Under Payment Settings, you’ll see the option “Rainforest (PayPal/Payza)”. The radio button will still be disabled at this point, but click the blue text to open up a pop up. Within the pop-up, please select if you’re in the U.S or a non-U.S country and enter in your PayPal email address.
+    
+  - **For U.S. Testers**:
+    You’ll receive two emails to the address entered in the pop-up. 
+    One is your Tester Agreement contract with Rainforest, the other is a W-9 form that we are required to have on file in order to pay you for tests completed. 
+    
+  - **For Non-U.S. Testers**:
+    You’ll receive two emails to the address entered in the pop-up.
+    One is your Tester Agreement contract with Rainforest, the other is a W-8BEN form that we are required to have on file in order to pay you for tests completed. 
   
-You’ll receive two emails to the address entered in the pop-up. 
-  One is your Tester Agreement contract with Rainforest, the other is a W-9 form that we are required to have on file in order to pay you for tests completed. 
-
-
-  ### **For Non-U.S. Testers:**
-  
-You’ll receive two emails to the address entered in the pop-up.
-  One is your Tester Agreement contract with Rainforest, the other is a W-8BEN form that we are required to have on file in order to pay you for tests completed. 
-
-
-  Once your forms are filled out and signed successfully, you’ll be able to select the PayPal radio button under “Payment Settings”. In order to send your bonus payments to your PayPal account we require your PayPal ID (email address or phone number). 
+    Once your forms are filled out and signed successfully, you’ll be able to select the PayPal radio button under “Payment Settings”. In order to send your bonus payments to your PayPal account we require your PayPal ID (email address or phone number).
+    
+### **If you are switching to PayPal from Payza**:
+  - Navigate to “Edit Profile” 
+    Under payment settings you’ll see the option “Rainforest-Payza (Edit)”. Click on the blue “Edit” text to open up a pop-up. Within the pop-up, please select “PayPal”, enter your PayPal email address, and save. 
+* You’re all done! You will not receive any emails containing the 
+    Tester Agreement contract with Rainforest or any tax forms to sign since you completed this process when you previously set up Payza as your payment method 
 
 
 ## 3. **I don’t want to use PayPal. Will I still be able to get paid for Rainforest tasks via MTurk or CrowdFlower?**
