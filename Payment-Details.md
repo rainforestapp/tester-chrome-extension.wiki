@@ -1,4 +1,4 @@
-This page is correct as of 12 March 2018, but is subject to change.
+This page is correct as of 13 March 2018, but is subject to change.
 
 🚧 **Payza and Fees** 🚧 
 * We are rolling out Payza as an additional payment method over the course of Mar 2018
