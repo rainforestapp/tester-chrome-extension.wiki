@@ -1,4 +1,5 @@
 # 📣  **Important Update: CrowdFlower Contract Expires on 3/31** 📣 
+Check out [this forum thread](https://forum.rainforestqa.com/t/please-read-crowdflower-updates/8505?u=kristen) for more information. 
 
 # **Payment Options & Editing Payment Settings**
 
