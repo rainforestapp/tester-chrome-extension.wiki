@@ -1,5 +1,4 @@
-# 📣  **Important Update: CrowdFlower Contract expires **and** Payza is being removed on 3/31** 📣 
-Check out [this forum thread](https://forum.rainforestqa.com/t/please-read-crowdflower-updates/8505?u=kristen) for more information. 
+# 📣  **Important Update: This FAQ is under construction in order to remove references to Payza ** 📣 
 
 # **Payment Options & Editing Payment Settings**
 
