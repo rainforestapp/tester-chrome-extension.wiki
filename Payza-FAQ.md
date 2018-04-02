@@ -7,7 +7,7 @@
 After listening to feedback from the community and determining what is technically feasible on our end, we’ve decided to move forward with Skrill as a second payment method (in addition to PayPal). Based on the time it took us to integrate with other payment methods, we estimate that Skrill will be available to the community by May 1st. This date is subject to change, but we will do our best to deliver Skrill within that timeframe. 
 
 ## **If PayPal is your Preferred Payment Method**
-Please set PayPal as your Rainforest payment method ASAP in order to avoid last minute issues. If you have any questions about PayPal, please check out our FAQ before submitting a support ticket. Please note that references to Payza in our PayPal FAQ will be removed once Payza is removed as an option:  https://github.com/rainforestapp/tester-chrome-extension/wiki/PayPal-FAQ
+Please set PayPal as your Rainforest payment method ASAP. If you have any questions about PayPal, please check out our FAQ before submitting a support ticket: https://github.com/rainforestapp/tester-chrome-extension/wiki/PayPal-FAQ
 
 ## **If Skrill is your Preferred Payment Method**
 For those of you who prefer Skrill over PayPal, and would like to continue receiving jobs until we officially support Skrill, don’t worry! We’d like to offer a solution that will allow you to keep receiving jobs and accumulating a balance until Skrill is available.
