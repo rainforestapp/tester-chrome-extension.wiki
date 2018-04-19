@@ -73,7 +73,7 @@ The remaining disputes counter will also increase by one once 30 days have passe
 
 ## **12. What is the “Rejected training jobs” page?**
 
-The “Rejected training jobs” page is replacing the legacy “Rejections” page and it includes only rejections from your training jobs. The other types of rejections that Rainforest used to share with you (such as the simple calculation questions, and others) will no longer be available in an effort to reduce confusion and since these types of rejections will not affect your score.
+Training job rejections do not affect your tester score. The “Rejected training jobs” page is replacing the legacy “Rejections” page and it includes only rejections from your training jobs. The other types of rejections that Rainforest used to share with you (such as the simple calculation questions, and others) will no longer be available in an effort to reduce confusion and since these types of rejections will not affect your score.
 
 ## **13. Is there a limit to the number of jobs I can receive based on my score level?**
 
@@ -107,6 +107,6 @@ If your dispute was accepted - we will consider this job as any other approved r
 If your dispute was rejected - we will consider this job as any other rejected review.
 
 ## **20. How do I dispute training job rejections?**
-Training job rejections can still be disputed by submitting a support ticket via the "Help" tab in your portal profile. 
+Training job rejections can still be disputed by submitting a support ticket via the "Help" tab in your portal profile. Training job rejections do not affect your tester score. 
 
 **Reminder: Regular job rejections **must** be disputed via the "Reviews" tab. If you dispute a regular job rejection via the "Help" tab or Rainforest forum, your ticket will be immediately closed without further review.** 
