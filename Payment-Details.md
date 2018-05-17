@@ -1,7 +1,7 @@
 This page is correct as of 17 May 2018, but is subject to change.
 
 **Unique Jobs**
-"A" testers now how the opportunity to receive "unique" jobs, and will receive 5c per step for these specific jobs. If you are starting one of these jobs, we will notify you at the beginning of the test so that you’re aware. "A" testers will still receive 4c per step for jobs that aren't "unique" jobs. 
+"A" testers now have the opportunity to receive "unique" jobs, and will receive 5c per step for these specific jobs. If you are starting one of these jobs, we will notify you at the beginning of the test so that you’re aware. "A" testers will still receive 4c per step for jobs that aren't "unique" jobs. 
 
 **PayPal and Fees** 
 * We are rolling out PayPal as an additional payment method over the course of Feb-Mar 2018
