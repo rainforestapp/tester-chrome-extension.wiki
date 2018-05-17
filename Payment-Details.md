@@ -1,12 +1,7 @@
-This page is correct as of 13 March 2018, but is subject to change.
+This page is correct as of 17 May 2018, but is subject to change.
 
-🚧 **Payza and Fees** 🚧 
-* We are rolling out Payza as an additional payment method over the course of Mar 2018
-* You will receive an email from the community manager when Payza is available on your account
-* With Payza, Rainforest will not be able to provide the exact fee to be deducted by Payza (Payza determines it based on the receiver’s country). Therefore, Rainforest will provide an estimated fee that the tester will pay, but the exact fee will be determined by Payza as it performs the transaction. The fee is expected to be 2.9% + a fixed fee depending on the country of the account.
-* As a result, for testers with a score of “A”, Rainforest will increase the tester’s available balance by 3%. This will result in a reduced Payza fee for “A” testers as soon as Payza deducts its fee. 
-   - **_Note: this reduced-fee feature is not yet implemented. It’s expected to be released by March 31st._**
-* For more information on Payza fees, visit https://www.payza.com/fees (please remember to choose your country from the drop down located at the top)
+**Unique Jobs**
+"A" testers now how the opportunity to receive "unique" jobs, and will receive 5c per step for these specific jobs. If you are starting one of these jobs, we will notify you at the beginning of the test so that you’re aware. "A" testers will still receive 4c per step for jobs that aren't "unique" jobs. 
 
 **PayPal and Fees** 
 * We are rolling out PayPal as an additional payment method over the course of Feb-Mar 2018
