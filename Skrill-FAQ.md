@@ -62,10 +62,12 @@
     
 11. **Is Skrill available in my country?**
 
-   a. You can check what options are available for your country and currency here: https://www.skrill.com/en-us/siteinformation/fees/
+a. You can check what options are available for your country and currency here: https://www.skrill.com/en-us/siteinformation/fees/
   
+12. **I get paid via MTurk. Are MTurk testers required to switch to Skrill or PayPal?**
 
-              
+   a.   No - MTurk testers are welcome to continue using MTurk if they wish. They are not required to switch to 
+        Skrill or PayPal.        
 
 # Cashing out, Processing Payments, & Fees
 
