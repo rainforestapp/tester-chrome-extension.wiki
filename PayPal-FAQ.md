@@ -1,4 +1,4 @@
-# 📣  **Important Update: This FAQ is under construction in order to remove references to Payza ** 📣 
+# 📣  **Important Update: This FAQ is under construction in order to remove references to Payza and add references to Skrill ** 📣 
 
 # **Payment Options & Editing Payment Settings**
 
