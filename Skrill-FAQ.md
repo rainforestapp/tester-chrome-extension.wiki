@@ -3,68 +3,70 @@
 
 1. **How do I enable SKRILL as a payment method?**
 
-     a. On the EDIT YOUR PROFILE page, under PAYMENT SETTINGS, click on the "Edit" link next to your current payment method
+**Part 1 - Sign documents (If you’ve never set up a payment with Rainforest)**
+* Click the “Account & Profile” tab 
+* You’ll see the following messages displayed at the top of the screen, “You haven’t set up a payment method. Set up one of the available payment methods and start working with us today!”
+* Before beginning setup for your desired payment method, check out the FAQ for that payment method. Links to each FAQ are available on the “Account & Profile” page.
+* Once you’re ready to begin setting up your payment method, click the blue  “Set Up Payment Method” button. A modal will appear asking for your personal info. 
+* Let us know where you live, your legal name, and your email address. This is the email address we will send your Tester Agreement and tax forms to, so make sure it is valid. 
+* Once the above information is filled out, click Next. 
+* You’ll see a pop up letting you know that Hellosign documents have been sent to your email address. Click Okay.
+* Sign and submit the Hellosign documents sent to your email address.
+ * Testers located in the U.S. will receive a Tester Agreement and W-9 
+ * Testers located outside the U.S. will receive a Tester Agreement and W-8BEN
 
-     b. This will bring up the “Edit Cashout Details” pop up with list of direct payment methods
+**Part 2 - Setting up Skrill**
+* Once your Tester Agreement and tax form are signed, radio buttons will appear next to each payment method.
+* Select the radio button next to Skrill. 
+* Click the grey “Go to Setup page” button. This will open up a modal asking for your Skrill email address.
+* Enter your Skrill email address and click Save. Make sure the email address you enter in this modal is the same email address associated with your Skrill account. 
+* If you change the email address associated with your Skrill account in the future, please be sure you update it here as well. 
+* To do so, click “Edit” next to Skrill. A modal will appear.
+* Enter the new email address associated with your Skrill account and click Save. 
+* You’re all set up & can begin using Skrill as your Rainforest payment method!
 
-     c. Select the SKRILL radio button
-
-     d. Enter the email address associated with your Skrill account
-
-     e. Click blue Save button 
     
-2. **This is the first time I’ve set up a payment method other than CrowdFlower or MTurk — do I need to sign anything after clicking the blue Save button mentioned above?**
-
-    a. If Skrill is the first direct payment method you’ve set up (i.e. you never set up PayPal or Payza), you will need to do the following: 
-
-     **i. For U.S. Testers:**
-
-   You’ll receive two emails to the address entered in the pop-up. 
-      One is your Tester Agreement contract with Rainforest, the other is a W-9 form that we are required to have on file in order to pay you for tests completed.
-
-   **ii. For Non-U.S. Testers:**
-
-      You’ll receive two emails to the address entered in the pop-up.
-     One is your Tester Agreement contract with Rainforest, the other is a W-8BEN form that we are required to have on file in order to pay you for tests completed. 
-   Once your forms are filled out and signed successfully, you’ll be able to select the Skrill radio button under “Payment Settings”. In order to send your bonus payments to your Skrill account we require your Skrill email address. 
-      
-3. **I already signed the Tester Agreement and tax forms when I set up Paypal (or Payza) - do I need to do it again?**
-
-   a. Nope! If you signed the Tester Agreement contract and W-9 (or W-8BEN for non-U.S. testers) when you set up PayPal (or Payza), you do not need to go through this process again if you switch to Skrill.
-  b. Although Payza is no longer a valid payment option, the agreement and tax form you may have signed upon setting it up as a Rainforest payment method are still valid because they were between you and Rainforest, not you and Payza. 
+2. **What if I want to change my payment method?**
+* Once you’ve set up Skrill, you might decide you want to use PayPal instead. No problem! 
+* Select the radio button next to PayPal and click the blue Save button at the bottom of the screen. 
+* Clicking save will open a pop up asking you to confirm if you’d like to change your payment method.
+* After clicking  “Yes, change provider”, a modal will appear asking for the email address associated with your PayPal account.
+* Enter the correct email address and click Save.
+* Your payment method is now switched!
+ 
     
-4. **Does my portal profile email need to be the same as my Skrill email address?**
+3. **Does my portal profile email need to be the same as my Skrill email address?**
 
    a. No. It’s okay if the email address associated with your Skrill account is different from the email address associated with your Rainforest profile. You can change the email address associated with your Skrill account at any time without affecting your Rainforest profile (and vice versa).
     
-5. **What are the terms and conditions for using SKRILL**
+4. **What are the terms and conditions for using SKRILL**
 
    a. https://www.skrill.com/en/footer/terms-conditions/skrillaccounttermsofuse/
     
-6. **Once I receive my payment in my Skrill account, can I exchange money between Skrill <-> PayPal ?**
+5. **Once I receive my payment in my Skrill account, can I exchange money between Skrill <-> PayPal ?**
 
     a. No. Any personal or 3rd party exchanges between PayPal / Skrill is prohibited and may result in termination of your PayPal/Skrill account(s). You may switch between different payment methods from your Rainforest account, however, once payment is received to your PayPal / Skrill account, you cannot perform to/from exchange between Skrill ↔ PayPal.
     
-7. **Can I use multiple payment methods with Rainforest ?**
+6. **Can I use multiple payment methods with Rainforest ?**
 
     a. Yes - you may edit your payment method at any time. However, balances will not transfer between payment methods. But don’t worry - if you switch to Skrill, your PayPal funds will not be lost. You can still access your PayPal balance by switching your payment method back to PayPal and cashing out.
     
-8. **When switching between payment methods, my available balance changes, do I lose any amounts accumulated from other methods?**
+7. **When switching between payment methods, my available balance changes, do I lose any amounts accumulated from other methods?**
 
    a. No. Each payment method has its own separate balance.  You will not lose any accumulated balances when switching between payment methods.
     
-9. **Can I use another person’s account to cashout my earnings?**
+8. **Can I use another person’s account to cashout my earnings?**
 
     a. No. The Skrill account associated with your Rainforest account must be owned by you (tester) and in your legal name. The account should not belong to anyone else, including any family member or friend.
     
-10. **Do I need to verify my Skrill account in order to receive payment from Rainforest ?**
+9. **Do I need to verify my Skrill account in order to receive payment from Rainforest ?**
   a. No. Your Skrill account does not need to be verified to receive payment from Rainforest. Although in order to withdraw funds from Skrill, account verification is required. For more information please click here. 
     
-11. **Is Skrill available in my country?**
+10. **Is Skrill available in my country?**
 
 a. You can check what options are available for your country and currency here: https://www.skrill.com/en-us/siteinformation/fees/
   
-12. **I get paid via MTurk. Are MTurk testers required to switch to Skrill or PayPal?**
+11. **I get paid via MTurk. Are MTurk testers required to switch to Skrill or PayPal?**
 
    a.   No - MTurk testers are welcome to continue using MTurk if they wish. They are not required to switch to 
         Skrill or PayPal.        
