@@ -1,7 +1,7 @@
 
  # Payment Options & Editing Payment Preferences 
 
-1. **How do I enable SKRILL as a payment method?**
+## 1. **How do I enable SKRILL as a payment method?**
 
 **Part 1 - Sign documents (If you’ve never set up a payment with Rainforest)**
 * Click the “Account & Profile” tab 
@@ -26,7 +26,7 @@
 * You’re all set up & can begin using Skrill as your Rainforest payment method!
 
     
-2. **What if I want to change my payment method?**
+## 2. **What if I want to change my payment method?**
 * Once you’ve set up Skrill, you might decide you want to use PayPal instead. No problem! 
 * Select the radio button next to PayPal and click the blue Save button at the bottom of the screen. 
 * Clicking save will open a pop up asking you to confirm if you’d like to change your payment method.
@@ -35,45 +35,45 @@
 * Your payment method is now switched!
  
     
-3. **Does my portal profile email need to be the same as my Skrill email address?**
+## 3. **Does my portal profile email need to be the same as my Skrill email address?**
 
    a. No. It’s okay if the email address associated with your Skrill account is different from the email address associated with your Rainforest profile. You can change the email address associated with your Skrill account at any time without affecting your Rainforest profile (and vice versa).
     
-4. **What are the terms and conditions for using SKRILL**
+## 4. **What are the terms and conditions for using SKRILL**
 
    a. https://www.skrill.com/en/footer/terms-conditions/skrillaccounttermsofuse/
     
-5. **Once I receive my payment in my Skrill account, can I exchange money between Skrill <-> PayPal ?**
+## 5. **Once I receive my payment in my Skrill account, can I exchange money between Skrill <-> PayPal ?**
 
     a. No. Any personal or 3rd party exchanges between PayPal / Skrill is prohibited and may result in termination of your PayPal/Skrill account(s). You may switch between different payment methods from your Rainforest account, however, once payment is received to your PayPal / Skrill account, you cannot perform to/from exchange between Skrill ↔ PayPal.
     
-6. **Can I use multiple payment methods with Rainforest ?**
+## 6. **Can I use multiple payment methods with Rainforest ?**
 
     a. Yes - you may edit your payment method at any time. However, balances will not transfer between payment methods. But don’t worry - if you switch to Skrill, your PayPal funds will not be lost. You can still access your PayPal balance by switching your payment method back to PayPal and cashing out.
     
-7. **When switching between payment methods, my available balance changes, do I lose any amounts accumulated from other methods?**
+## 7. **When switching between payment methods, my available balance changes, do I lose any amounts accumulated from other methods?**
 
    a. No. Each payment method has its own separate balance.  You will not lose any accumulated balances when switching between payment methods.
     
-8. **Can I use another person’s account to cashout my earnings?**
+## 8. **Can I use another person’s account to cashout my earnings?**
 
     a. No. The Skrill account associated with your Rainforest account must be owned by you (tester) and in your legal name. The account should not belong to anyone else, including any family member or friend.
     
-9. **Do I need to verify my Skrill account in order to receive payment from Rainforest ?**
+## 9. **Do I need to verify my Skrill account in order to receive payment from Rainforest ?**
   a. No. Your Skrill account does not need to be verified to receive payment from Rainforest. Although in order to withdraw funds from Skrill, account verification is required. For more information please click here. 
     
-10. **Is Skrill available in my country?**
+## 10. **Is Skrill available in my country?**
 
 a. You can check what options are available for your country and currency here: https://www.skrill.com/en-us/siteinformation/fees/
   
-11. **I get paid via MTurk. Are MTurk testers required to switch to Skrill or PayPal?**
+## 11. **I get paid via MTurk. Are MTurk testers required to switch to Skrill or PayPal?**
 
    a.   No - MTurk testers are welcome to continue using MTurk if they wish. They are not required to switch to 
         Skrill or PayPal.        
 
 # Cashing out, Processing Payments, & Fees
 
-1. **How do I cash out my available Rainforest balance from my portal profile to my Skrill account?**
+## 1. **How do I cash out my available Rainforest balance from my portal profile to my Skrill account?**
 
    a. Log into your portal profile
 
@@ -93,38 +93,38 @@ a. You can check what options are available for your country and currency here: 
 
    i. Note: the available balance "cashout" feature is only available in the private view of your portal profile, not the public view. Please ensure you aren't in the public view before submitting a support ticket about it being missing.
     
-2. **Where can I find the fee structure for my country?**
+## 2. **Where can I find the fee structure for my country?**
 
    a. Through this link: https://www.skrill.com/en/siteinformation/fees/
 
    b. Please make sure to select your country and currency from the drop down fields.
     
-3. **Can I cash out partial amounts from my available balance?**
+## 3. **Can I cash out partial amounts from my available balance?**
 
    a. No. You can only cash out the full balance available.
     
-4. **Is there any fee deduction from when cashing out from Rainforest to Skrill?**
+## 4. **Is there any fee deduction from when cashing out from Rainforest to Skrill?**
 
    a. Similar to PayPal, there is no fee for testers with a score of “A”. 
    b. Testers without an “A” will be charged a 1% fee or 1 cent, depending on which value is higher. You will never be charged more than $10 in fees upon cashing out your Rainforest balance to Skrill.
     
-5. **Is there a minimum $ or maximum  amount required for cashing out to Skrill?**
+## 5. **Is there a minimum $ or maximum  amount required for cashing out to Skrill?**
 
    a. You must have a balance greater than $0.02 to cash out.
     
-6. **Is there a limit to how often I can cashout?**
+## 6. **Is there a limit to how often I can cashout?**
 
    a. While we don't limit how often you can cashout from Rainforest to Skrill, we advise you to take cashout fees and Skrill’s own withdrawal fees into consideration. In order to reduce the impact of fees, consider cashing-out from Rainforest to Skrill only when you reach a significant balance.  
     
-7. **I’m one of the testers who needs to have my PayPal balance transferred to Skrill because PayPal is not available in my country. Will I be able to transfer my PayPal balance over to Skrill once it is implemented?**
+## 7. **I’m one of the testers who needs to have my PayPal balance transferred to Skrill because PayPal is not available in my country. Will I be able to transfer my PayPal balance over to Skrill once it is implemented?**
 
    a. Once your Skrill account is set up, please send us a support ticket through the Help tab, using the category “Other” with the subject “Balance Transfer”. We’ll then transfer your PayPal balance over to your Skrill balance.
     
-8. **My Skrill account is in a different currency, can I still receive payments from Rainforest?**
+## 8. **My Skrill account is in a different currency, can I still receive payments from Rainforest?**
 
    a. Skrill should automatically convert the USD sent by Rainforest into your chosen currency using their chosen exchange rate.
     
-9. **Is Skrill free or is there any annual payment?**
+## 9. **Is Skrill free or is there any annual payment?**
 
    a. Opening and maintaining your Skrill account is free as long as your Skrill account isn’t dormant for a year or more. 
 
@@ -132,15 +132,15 @@ a. You can check what options are available for your country and currency here: 
         
 # Support & Miscellaneous
 
-1. **Who should I contact in case nothing was credited to my Skrill account after cashing out? How long do I have to wait before sending a support ticket?**
+## 1. **Who should I contact in case nothing was credited to my Skrill account after cashing out? How long do I have to wait before sending a support ticket?**
 
    a. Please contact Rainforest support via the Help tab if you do not see the payment credited to your Skrill account after 24 hours. Use the category “Other” and the subject “Skrill Payment”.
     
-2. **There is an investigating notification under my job id, what does that mean? **
+## 2. **There is an investigating notification under my job id, what does that mean? **
 
    a. This usually means that the balance you attempted to cash out is stuck in the processing phase and won’t post to Skrill due to a technical issue. If your balance is still stuck in “investigating” after 24h, please contact Rainforest support via the Help tab. Use the category “Other” and the subject “Skrill Payment”.
     
-3. **Where can I access some of Skrill’s own support documentation?**
+## 3. **Where can I access some of Skrill’s own support documentation?**
 
   a. [Account](https://www.skrill.com/en/support/#/path/ACCOUNT/)
 
