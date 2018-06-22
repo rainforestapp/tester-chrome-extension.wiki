@@ -1,4 +1,4 @@
-# 📣  **Important Update: This FAQ is under construction in order to remove references to Payza and add references to Skrill ** 📣 
+This FAQ is up to date as of June 22, 2018
 
 # **Payment Options & Editing Payment Settings**
 
@@ -39,11 +39,9 @@ Once you’ve set up PayPal, you might decide you want to switch to use Skrill i
 
 Current MTurk users will have the option between MTurk and PayPal (but not CrowdFlower). Crowdflower is no longer available as a Rainforest payment method, so CF users must set up PayPal and Skrill. 
 
-Starting March 31, only testers with a valid payment method (i.e. PayPal, Payza, MTurk) will receive Rainforest jobs. If you are one of our CrowdFlower testers who does not have access to PayPal or Payza, your account will not be blocked. HOWEVER, you will no longer receive jobs. If we are able to implement a payment method that works in your country, you will be able to use that payment method and begin receiving jobs again. 
-
 ## 4. **Do you plan on adding any other payment methods?**
 
-  We currently offer Skrill and PayPal. We may add a third option in the future. 
+  We currently offer Skrill and PayPal. We may add a third option in the future. Mturk is also available to people who were already using it to begin with. 
 
 
 ## 5. **How do I know if PayPal is available in my country?**
@@ -75,7 +73,7 @@ On March 14th, everyone will see the PayPal option on the "Edit Profile" page, b
 ## 11. **Will the contracts I signed legally bind me, Rainforest and PayPal forever? Is there an option to terminate the contracts?**
 
   The agreement you signed is between Rainforest and you. It doesn’t include PayPal. Either party (Rainforest or you) may terminate the agreement at any time upon notice to the other party.
-  If you would like to terminate the contract, please submit a support ticket via the “Help” tab of your Rainforest profile and we will cancel the contract. Keep in mind that Rainforest will not be able to pay you via PayPal (nor Payza, in the near future) without having a signed contract in place. 
+  If you would like to terminate the contract, please submit a support ticket via the “Help” tab of your Rainforest profile and we will cancel the contract. Keep in mind that Rainforest will not be able to pay you via PayPal (or Skrill) without having a signed contract in place. 
 
 
 # **Cashing out, Withdrawals & Fees**
