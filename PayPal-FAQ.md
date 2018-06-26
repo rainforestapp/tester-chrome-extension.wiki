@@ -68,7 +68,7 @@ The following resources can help you determine if you are able to use PayPal in 
   
 ## 10. **If my RF account is blocked because my CrowdFlower or MTurk account was suspended, can I be unblocked if I change my payment method to PayPal?**
 
-  Yes, your Rainforest profile can be unblocked, but it won’t be an automatic process. If you have been blocked by a previous payment channel and would like to get paid for Rainforest tasks via PayPal, you will need to submit a support ticket via the “Help” tab of your portal profile and request we review your account. **Please note that this option is not available until PayPal rolls out to everyone on March 14th.**
+  Yes, your Rainforest profile can be unblocked, but it won’t be an automatic process. If you have been blocked by a previous payment channel and would like to get paid for Rainforest tasks via PayPal, you will need to submit a support ticket via the “Help” tab of your portal profile and request we review your account. 
   
 ## 11. **Will the contracts I signed legally bind me, Rainforest and PayPal forever? Is there an option to terminate the contracts?**
 
