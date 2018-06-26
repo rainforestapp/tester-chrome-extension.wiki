@@ -46,7 +46,7 @@ Current MTurk users will have the option between MTurk and PayPal (but not Crowd
 
 ## 5. **How do I know if PayPal is available in my country?**
 
-On March 14th, everyone will see the PayPal option on the "Edit Profile" page, but it is up to the tester to determine if PayPal is actually available for receiving and withdrawing funds in their country. The following resources can help you determine if you are able to use PayPal in your country. Use the first link to see a list of countries where PayPal is available.  Use the second link to see if you can receive AND withdraw funds using PayPal in your country :
+The following resources can help you determine if you are able to use PayPal in your country. Use the first link to see a list of countries where PayPal is available.  Use the second link to see if you can receive AND withdraw funds using PayPal in your country :
   - https://www.paypal.com/us/webapps/mpp/country-worldwide
   - https://www.paypal.com/us/cgi-bin/webscr?cmd=_display-country-functionality-outside&dispatch=5885d80a13c0db1f8e263663d3faee8dc3f308debf7330dd8d0b0a9f21afd7d3
   
