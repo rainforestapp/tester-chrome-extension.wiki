@@ -37,7 +37,7 @@ This FAQ is up to date as of June 22, 2018
 
 **Part 4 - MTurk Users**
 
-If you get paid for Rainforest tasks via MTurk, you are also able to use change your payment method to Skrill (or PayPal) if you prefer.  
+If you get paid for Rainforest tasks via MTurk, you are also able to change your payment method to Skrill (or PayPal) if you prefer.  
 
 - To change your payment method from MTurk to Skrill, follow the instructions in Parts 1 & 2
 - To change your method from Skrill to PayPal, follow the instructions in Part 3
