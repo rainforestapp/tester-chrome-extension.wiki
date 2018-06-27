@@ -5,72 +5,89 @@ This FAQ is up to date as of June 22, 2018
 ## 1. **How do I set up a payment method?**
 
 **Part 1 - Sign documents (If you’ve never set up a payment with Rainforest)**
-* Click the “Account & Profile” tab 
-* You’ll see the following messages displayed at the top of the screen, “You haven’t set up a payment method. Set up one of the available payment methods and start working with us today!”
-* Before beginning setup for your desired payment method, check out the FAQ for that payment method. Links to each FAQ are available on the “Account & Profile” tab.
-* Once you’re ready to begin setting up your payment method, click the blue  “Set Up Payment Method”  button. A modal will appear asking for your personal info. 
-* Let us know where you live, your legal name, and your email address. This is the email address we will send your Tester Agreement and tax forms to, so make sure it is valid. 
-* Once the above information is filled out, click Next. 
-* You’ll see a pop up letting you know that Hellosign documents have been sent to your email address. Click okay.
-* Sign and submit the Hellosign documents sent to your email address.
- * Testers located in the U.S. will receive a Tester Agreement and W-9 
- * Testers located outside the U.S. will receive a Tester Agreement and W-8BEN
+
+- Click the “Account & Profile” tab 
+- You’ll see the following messages displayed at the top of the screen, “You haven’t set up a payment method. Set up one of the available payment methods and start working with us today!”
+- Before beginning setup for your desired payment method, check out the FAQ for that payment method. Links to each FAQ are available on the “Account & Profile” tab.
+- Once you’re ready to begin setting up your payment method, click the blue  “Set Up Payment Method”  button. A modal will appear asking for your personal info. 
+- Let us know where you live, your legal name, and your email address. This is the email address we will send your Tester Agreement and tax forms to, so make sure it is valid. 
+- Once the above information is filled out, click Next. 
+- You’ll see a pop up letting you know that Hellosign documents have been sent to your email address. Click okay.
+- Sign and submit the Hellosign documents sent to your email address.
+  - Testers located in the U.S. will receive a Tester Agreement and W-9 
+  - Testers located outside the U.S. will receive a Tester Agreement and W-8BEN
+    
 
 **Part 2 - Setting up PayPal**
-* Once your Tester Agreement and tax form are signed, radio buttons will appear next to each payment method.
-* Select the radio button next to PayPal. 
-* Click grey “Go to Setup page” button. This will open up a modal asking for your PayPal email address.
-* Enter your PayPal email address or phone number and click Save. Make sure the email address you enter in this modal is the same email address associated with your PayPal account. 
-* If you change the email address associated with your PayPal account in the future, please be sure you update it here as well. 
-* To do so, click “Edit” next to PayPal. A modal will appear.
-* Enter the new email address associated with your PayPal account and click Save. 
-* You’re all set up & can begin using PayPal  as your Rainforest payment method!
 
-## 2. **How do I switch payment methods?**
-Once you’ve set up PayPal, you might decide you want to switch to use Skrill instead. No problem! 
-* Select the radio button next to Skrill and click the blue Save button at the bottom of the screen. 
-* Clicking save will open a pop up asking you to confirm if you’d like to change your payment method.
-* After clicking  “Yes, change provider”, a modal will appear asking for the email address associated with your Skrill account.
-* Enter the correct email address and click Save.
-* Your payment method is now switched!
+- Once your Tester Agreement and tax form are signed, radio buttons will appear next to each payment method.
+- Select the radio button next to PayPal. 
+- Click grey “Go to Setup page” button. This will open up a modal asking for your PayPal email address.
+- Enter your PayPal email address or phone number and click Save. Make sure the email address you enter in this modal is the same email address associated with your PayPal account. 
+  - If you change the email address associated with your PayPal account in the future, please be sure you update it here as well. 
+  - To do so, click “Edit” next to PayPal. A modal will appear.
+  - Enter the new email address associated with your PayPal account and click Save. 
+- You’re all set up & can begin using PayPal  as your Rainforest payment method!
+  
+
+**Part 3 - Switching Payment Methods**
+
+- Once you’ve set up PayPal, you might decide you want to switch to use Skrill instead. No problem! 
+- Select the radio button next to Skrill and click the blue Save button at the bottom of the screen. 
+- Clicking save will open a pop up asking you to confirm if you’d like to change your payment method.
+- After clicking  “Yes, change provider”, a modal will appear asking for the email address associated with your Skrill account.
+- Enter the correct email address and click Save.
+- Your payment method is now switched!
+  
+
+**Part 4 - MTurk Users**
+If you get paid for Rainforest tasks via MTurk, you can also change your payment method to PayPal (or Skrill) if you prefer.  
+
+- To change your payment method from MTurk to PayPal, follow the instructions in Parts 1 & 2
+- To change your method from PayPal to Skrill, follow the instructions in Part 3
+- If you want to change your method from PayPal (or Skrill) back to MTurk, do the following:
+  - Click the blue Reactivate Old Payment Method link 
+  - A modal with a list of payment options will appear
+  - Select Mechanical Turk from the list of payment options 
+  - Click the blue Save button
 
 
-## 3. **I don’t want to use PayPal. Will I still be able to get paid for Rainforest tasks via MTurk or CrowdFlower?**
+## 2. **I don’t want to use PayPal. Will I still be able to get paid for Rainforest tasks via MTurk or CrowdFlower?**
 
 Current MTurk users will have the option between MTurk and PayPal (but not CrowdFlower). Crowdflower is no longer available as a Rainforest payment method, so CF users must set up PayPal and Skrill. 
 
-## 4. **Do you plan on adding any other payment methods?**
+## 3. **Do you plan on adding any other payment methods?**
 
   We currently offer Skrill and PayPal. We may add a third option in the future. Mturk is also available to people who were already using it to begin with. 
 
 
-## 5. **How do I know if PayPal is available in my country?**
+## 4. **How do I know if PayPal is available in my country?**
 
 The following resources can help you determine if you are able to use PayPal in your country. Use the first link to see a list of countries where PayPal is available.  Use the second link to see if you can receive AND withdraw funds using PayPal in your country :
   - https://www.paypal.com/us/webapps/mpp/country-worldwide
   - https://www.paypal.com/us/cgi-bin/webscr?cmd=_display-country-functionality-outside&dispatch=5885d80a13c0db1f8e263663d3faee8dc3f308debf7330dd8d0b0a9f21afd7d3
   
-## 6.**Does my profile email need to be the same as my PayPal email address?**
+## 5.**Does my profile email need to be the same as my PayPal email address?**
 
   No. It’s okay if the email address associated with your PayPal account is different from the email address associated with your Rainforest profile. You can change the email address associated with your PayPal account at any time without affecting your Rainforest profile (and vice versa).
   
-## 7. **Do I need a verified PayPal account?**
+## 6. **Do I need a verified PayPal account?**
 
   No, you should not need to be verified with PayPal in order to receive funds from Rainforest. However, we do recommend going through this process, as it may be needed to withdraw funds from PayPal. For more information on verified PayPal accounts visit their website: https://www.paypal.com/us/selfhelp/article/what-does-a-verified-account-status-mean-faq1014
    
-## 8. **I signed my legal name on the PayPal documents — will this change the name displayed on my Rainforest profile?**
+## 7. **I signed my legal name on the PayPal documents — will this change the name displayed on my Rainforest profile?**
 
   No. Signing the PayPal documents with your legal name (as you are required to do) will not change the name displayed on your Rainforest profile. Changing your Rainforest profile name via “Edit Profile” will not change the legal name you provided on your PayPal documents.  
   
-## 9. **Does the Paypal account need to be in my name? Can I use my Brother’s/Sister’s/Friend’s Paypal Account?**
+## 8. **Does the Paypal account need to be in my name? Can I use my Brother’s/Sister’s/Friend’s Paypal Account?**
 
   The PayPal account you use to receive & withdraw Rainforest payments must belong to you and be in your legal name.  You cannot use your brother’s/sister’s/friend’s or any one else’s PayPal account.
   
-## 10. **If my RF account is blocked because my CrowdFlower or MTurk account was suspended, can I be unblocked if I change my payment method to PayPal?**
+## 9. **If my RF account is blocked because my CrowdFlower or MTurk account was suspended, can I be unblocked if I change my payment method to PayPal?**
 
   Yes, your Rainforest profile can be unblocked, but it won’t be an automatic process. If you have been blocked by a previous payment channel and would like to get paid for Rainforest tasks via PayPal, you will need to submit a support ticket via the “Help” tab of your portal profile and request we review your account. 
   
-## 11. **Will the contracts I signed legally bind me, Rainforest and PayPal forever? Is there an option to terminate the contracts?**
+## 10. **Will the contracts I signed legally bind me, Rainforest and PayPal forever? Is there an option to terminate the contracts?**
 
   The agreement you signed is between Rainforest and you. It doesn’t include PayPal. Either party (Rainforest or you) may terminate the agreement at any time upon notice to the other party.
   If you would like to terminate the contract, please submit a support ticket via the “Help” tab of your Rainforest profile and we will cancel the contract. Keep in mind that Rainforest will not be able to pay you via PayPal (or Skrill) without having a signed contract in place. 
