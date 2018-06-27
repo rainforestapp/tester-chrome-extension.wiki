@@ -1,4 +1,4 @@
-This FAQ is up to date as of June 22, 2018
+This FAQ is up to date as of June 27, 2018
 
  # Payment Options & Editing Payment Preferences 
 
