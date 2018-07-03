@@ -31,12 +31,19 @@ We manually review your jobs to determine whether the jobs were performed correc
 The Reviews page includes a table in which each row represents a single manually reviewed job. 
 For each reviewed job you can see the decision that was made by the reviewer (approved or rejected), a comment from the reviewer (when applicable), a link to the reviewed job and the option to take action (explained below).
 
-## **5. How to view the details of a reviewed job?**
+## **5. What is the “remaining disputes” in the Reviews page?**
+
+Each tester has 3 disputes to use in a 30 days period. Every time you submit a dispute, your remaining disputes counter decreases by 1. 
+If you submitted a dispute and your dispute was accepted, your remaining disputes counter will increase by one. 
+If you submitted a dispute and your dispute was rejected, your remaining disputes counter won’t change.
+The remaining disputes counter will also increase by one once 30 days have passed since your dispute was rejected.
+
+## **6. How to view the details of a reviewed job?**
 
 If you want to view in detail a specific job that was reviewed by us, you can click on a job ID link from the reviewed jobs table. Once you click on one of the links, you’ll be sent to the tester jobs page which includes information about the job such as the step instructions, screenshots, video, and comments that were posted by you, and the reviewer (when applicable).  
 This will allow you to better understand how the reviewer reached the decision to approve or reject your job. 
 
-## **6. What are the different Action options in the job reviews table?**
+## **7. What are the different Action options in the job reviews table?**
 
 **The Action column from the job reviews table can contain one of the following:**
 
@@ -45,31 +52,24 @@ This will allow you to better understand how the reviewer reached the decision t
 - “Rejected” - your dispute was rejected
 - “Accepted” - your dispute was accepted 
 
-## **7. Can I dispute a reviewed job?**
+## **8. Can I dispute a reviewed job?**
 
 You can only dispute a job that was rejected and it has to be within 7 days of receiving the rejection. After 7 days, rejected jobs cannot be disputed anymore. 
 You should submit a dispute only if you are convinced that you received an unjustified rejection. 
 If your job was rejected for multiple reasons (multiple mistakes), and you agree with at least one of them (but disagree with the rest) you should NOT submit a dispute for this job (your dispute will be rejected if the job includes even a single mistake). 
 
-## **8. How can I dispute a job from the job reviews table?**
+## **9. How can I dispute a job from the job reviews table?**
 - Click on the “Dispute” button.
 - You’ll be prompted to add a comment - please explain in detail why you believe your dispute should be accepted.
 - Submit your dispute.
 
-## **9. Why can’t I dispute some of my rejected jobs?**
+## **10. Why can’t I dispute some of my rejected jobs?**
 
 Rejected jobs that were reviewed more than 7 days ago cannot be disputed anymore (they change from “Dispute” to “Not disputable” after 7 days from being reviewed). The date column in the job reviews table indicates when the job was reviewed.
 
-## **10. My dispute was rejected. Is there a way to dispute it again as I’m sure I did everything correctly?**
+## **11. My dispute was rejected. Is there a way to dispute it again as I’m sure I did everything correctly?**
 
 No. The dispute decision is final and you cannot dispute a review more than once.
-
-## **11. What is the “remaining disputes” in the Reviews page?**
-
-Each tester has 3 disputes to use in a 30 days period. Every time you submit a dispute, your remaining disputes counter decreases by 1. 
-If you submitted a dispute and your dispute was accepted, your remaining disputes counter will increase by one. 
-If you submitted a dispute and your dispute was rejected, your remaining disputes counter won’t change.
-The remaining disputes counter will also increase by one once 30 days have passed since your dispute was rejected.
 
 ## **12. What is the “Rejected training jobs” page?**
 
