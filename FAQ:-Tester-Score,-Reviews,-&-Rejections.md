@@ -33,10 +33,14 @@ For each reviewed job you can see the decision that was made by the reviewer (ap
 
 ## **5. What is the “remaining disputes” in the Reviews page?**
 
-Each tester has 3 disputes to use in a 30 days period. Every time you submit a dispute, your remaining disputes counter decreases by 1. 
-If you submitted a dispute and your dispute was accepted, your remaining disputes counter will increase by one. 
-If you submitted a dispute and your dispute was rejected, your remaining disputes counter won’t change.
-The remaining disputes counter will also increase by one once 30 days have passed since your dispute was rejected.
+**How it works:**
+- You start out with 3 disputes at the beginning of each calendar month 
+- A review is “disputable” if the review was `rejected` AND it was created within the past 7 days AND if you have disputes left you can use.
+- Once you dispute a job review, you have 2 remaining disputes to use and 1 pending.
+  - If the pending dispute is approved (i.e. you are right), you get one dispute back, and will see 3 remaining disputes.
+  - If the dispute is rejected (i.e. your 2nd reviewer disagrees with your provided reason), you lose 1 dispute, and are left with 2 remaining disputes to use.
+    
+**Note:**  Only disputes from the current calendar month count towards your remaining disputes for that month (e.g. if you disputed a job in June, but a decision wasn’t made until July, your July dispute count won’t be affected). However, your tester score will still be positively impacted if your dispute is approved, even if it’s from a previous month. 
 
 ## **6. How to view the details of a reviewed job?**
 
