@@ -114,3 +114,9 @@ If your dispute was rejected - we will consider this job as any other rejected r
 Training job rejections can still be disputed by submitting a support ticket via the "Help" tab in your portal profile. Training job rejections do not affect your tester score. 
 
 **Reminder: Regular job rejections **must** be disputed via the "Reviews" tab. If you dispute a regular job rejection via the "Help" tab or Rainforest forum, your ticket will be immediately closed without further review.** 
+
+## **21. Will I receive any additional feedback after submitting a dispute?
+
+Yes! You’ll now receive comments from the 2nd reviewer to explain why your dispute was accepted or rejected. You’ll find that listed in the “Comment” column to the right of the “2nd reviewer’s decision” column.  The decision made by the 2nd reviewer is considered final and you will not be able to dispute their decision through the portal or help desk ticket, should they reject your dispute. 
+
+We are rolling this feature out to testers in small batches, so you may not see this just yet on your Reviews page, but it will arrive soon! 
