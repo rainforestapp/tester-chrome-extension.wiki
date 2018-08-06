@@ -81,4 +81,9 @@ Select the setting gear, and the first option that should show up will be your u
 
 If you’re an active tester with Rainforest you can search through our forum, chances are someone has had your question before! You’ll see a magnifying glass in the top right of the forum that will allow you to enter a phrase or keywords. It’s always best to search for a topic first before starting a new thread :)
 
-***
+
+**19. Am I able to work from another location or computer while on vacation?**
+
+
+  Yes! We don’t mind if you work from another location or computer, even if you’re not on vacation. Just be sure that you’re only using your account, and that you log out when you’re done if the computer is not your own. And in general, If you are using a computer in a public space, make sure to never leave it unattended. 
+
