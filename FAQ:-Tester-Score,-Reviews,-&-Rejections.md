@@ -120,3 +120,8 @@ Training job rejections can still be disputed by submitting a support ticket via
 Yes! You’ll now receive comments from the 2nd reviewer to explain why your dispute was accepted or rejected. You’ll find that listed in the “Comment” column to the right of the “2nd reviewer’s decision” column.  The decision made by the 2nd reviewer is considered final and you will not be able to dispute their decision through the portal or help desk ticket, should they reject your dispute. 
 
 We are rolling this feature out to testers in small batches, so you may not see this just yet on your Reviews page, but it will arrive soon! 
+
+## 22. Am I allowed to click on links Reviewers provide in their comments?
+Yes. Reviewers may leave links to helpful resources in their review comments from time to time. It is okay for you to open these links with caution - reviewers are required to ensure the website they are linking to is safe before sharing it. However, you should always take the appropriate measures to make sure the website you are visiting is safe.
+
+If you ever encounter a suspicious website when clicking on a link provided in a review comment (e.g. you are brought to a page that asks for personal information or login credentials), please exit the website immediately and report the comment to Rainforest Support via the “Help” tab. Please use the category “Other” and let us know that you encountered a suspicious website when opening a link provided in your review comment. For some general tips on website safety, you can check out this website https://www.avg.com/en/signal/website-safety 
