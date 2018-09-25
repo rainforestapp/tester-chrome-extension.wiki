@@ -14,7 +14,7 @@ We block testers for failing to follow instructions during jobs or violating our
 
 **4. How many rejections can I receive before I'm blocked?**
 
-A tester will be blocked after receiving 20 rejections within 30 days, or 10 training jobs rejections in a row. Rejections aren't the only thing that can result in a block, however. You can read our [Blocking Policy](https://github.com/rainforestapp/tester-chrome-extension/wiki/Blocking-Policy) for more information.
+A tester will be blocked after receiving 50 rejections within 30 days, or 10 training jobs rejections in a row. Rejections aren't the only thing that can result in a block, however. You can read our [Blocking Policy](https://github.com/rainforestapp/tester-chrome-extension/wiki/Blocking-Policy) for more information.
 
 **5. How do I start testing for Rainforest?**
 
