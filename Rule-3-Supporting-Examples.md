@@ -5,8 +5,6 @@
 * 404 error: https://www.dropbox.com/s/erb0b386lnz1tjy/error%20message.JPG?dl=0
 * Chrome crashed: https://www.dropbox.com/s/lceqodz1716x31d/browser%20crashed.jpg?dl=0
 * Microsoft Excel external error: https://www.dropbox.com/s/cxcd424572fwnpj/excel%20error.png?dl=0
-* Warning popups that don’t indicate a bug: [link broken - new one coming soon!]
-
 
 **Examples for group 2: Pop-ups which don’t indicate a bug**
      
@@ -15,6 +13,7 @@
 * Loading: https://www.dropbox.com/s/y4twbktjy92u5lx/loading%20popup2.jpg?dl=0
 * Prompt to save password: https://www.dropbox.com/s/areqyeow3bjxce4/save-password.png?dl=0
 * Prompt to save credit card: https://www.dropbox.com/s/wlvzg8h3su6c316/save-credit-card.png?dl=0
+* Warning popups that don’t indicate a bug: [link broken - new one coming soon!]
 
 
 
