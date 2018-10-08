@@ -13,8 +13,7 @@
 * Loading: https://www.dropbox.com/s/y4twbktjy92u5lx/loading%20popup2.jpg?dl=0
 * Prompt to save password: https://www.dropbox.com/s/areqyeow3bjxce4/save-password.png?dl=0
 * Prompt to save credit card: https://www.dropbox.com/s/wlvzg8h3su6c316/save-credit-card.png?dl=0
-* A warning popup which doesn’t indicate a bug: https://www.dropbox.com/s/pb24idu2ezedric/A%20valid%20warning%20popup.JPG?dl=0A
-* Another warning popup which doesn’t indicate a bug: https://www.dropbox.com/s/uhyu9ssysc0s3zp/A%20valid%20warning%20message.png?dl=0
+
 
 
 **Examples for group 3: Pop-ups which may indicate a bug, but you aren't sure if this is the case**
