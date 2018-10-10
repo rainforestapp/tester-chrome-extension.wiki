@@ -1,4 +1,4 @@
-We’ve compiled a list of each state and it’s abbreviation in case this is needed in a job. You’ll also find some information on zip codes and their formatting as well.
+We’ve compiled a list of each state and its abbreviation in case this is needed in a job. You’ll also find some information on zip codes and their formatting as well.
 
 ### List of states and their abbreviations
 | State          | Abbreviation |
@@ -79,4 +79,4 @@ Mr. John Smith
 N1 4BC, London
 United Kingdom
 
-Addresses in the U.K. include a post code (rather than calling it a zip code). The format is usually in letters and numbers, with the first part of the postcode (the prefix) is indicative of the area or city the location finds itself in (e.g. M2 will be in Manchester, L12 in Liverpool, IP12 in Ipswich, etc.). You are not expected to know all these areas, but you are expected to know the difference between a U.S. zip code and a U.K. post code. 
+Addresses in the U.K. include a postcode (rather than calling it a zip code). The format is usually in letters and numbers, with the first part of the postcode (the prefix) is indicative of the area or city the location finds itself in (e.g. M2 will be in Manchester, L12 in Liverpool, IP12 in Ipswich, etc.). You are not expected to know all these areas, but you are expected to know the difference between a U.S. zip code and a U.K. postcode.
