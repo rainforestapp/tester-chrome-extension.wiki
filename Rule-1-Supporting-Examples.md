@@ -1,124 +1,50 @@
+# Rule 1: Pay Close Attention to the Whole Step 
+## Specific supporting examples to help you further 
+### Examples of when to say YES:
+Please keep in mind that the examples and instructions included here are guidelines. It is impossible for us to include every single case that you’ll come across while working. You should answer Yes in cases like the following: 
 
-Our test guide has some pretty strict rules! Here are a few scenarios you might find yourself in, along with what you should do. Of course this doesn't cover everything you may encounter, but hopefully these examples provide enough information that you can apply these concepts next time you're confused about what to do.
+* **Answer yes if the expected outcome(s) of the question are met, and you see no other issue.**
 
-### Examples of when your work will be rejected
-- You answered a question with "yes" that should have been answered with "No"
-- You answered a question with "No" that should have been answered with "Yes"
-- You don't follow test instructions. (e.g. you were asked to try to click on a disabled icon, but you only hovered over the disabled icon)
+* **Answer yes if the instructions ask you to perform an action and you can confirm an outcome,  after taking small, reasonable steps to move forward even if the action isn't fully described.** 
+Sometimes test authors may not fully describe the steps needed, if the steps are obvious in the context of the test case. If some small actions leading up to the desired outcome are not fully spelled out but it’s clear what you need to do in order to proceed based on the situation you’re in, then go ahead and take small, reasonable steps to move forward and answer YES if expected outcomes are met. Some cases you may encounter: 
+* * _Go to new tab, open image URL and save the image._ The next step does not ask you to return to the original tab, but gives you instructions that you have to perform in original tab. **→ It is clear that you should continue in the original tab and you must know how to open windows in a new tab in any browser.**
+* * _Navigate to the “Dinner” menu. Were you able to download the “Dinner” menu?_ **→ It is clear that you are supposed to find and click a link or button to download the menu.**
+* * _Enter the provided email and password. Are you taken to your dashboard showing recently viewed articles?_ **→ It is clear that the next step is to log in using that email and password in order to see the dashboard and articles.**
+* * _Instructions say to enter provided email and password, and the question asks if you’re able to log in. The instructions don’t specifically tell you to click the log in button though._ **→ It is clear that you should log in using the email and password.**
+* * _Instructions tell you to search for a name (e.g. a patient record) in a table, and the table spans a few pages._ → **It is clear that it’s your responsibility to browse and search the entire table, meaning all the pages it spans. In this case, you may also want to leave an optional SI under the category “The action you want me to do is not fully described” and ask the author to provide a clarification that there are several pages testers shouldn’t miss. Please reference the educational ‘Tester Basics’ article if you’re still unclear.**
 
+* **Answer yes if you personally understand the instructions, even if you may be worried other testers will be confused.** You must click YES if expected outcomes are met (i.e. you can answer the question), but you may click “Suggest Improvement”, select _“These instructions are hard to understand”_ and leave a thoughtful comment explaining that some testers may not understand the instruction, and explain why (or even suggest an alternative). Be sure to be polite and courteous.
 
-### Examples of when you will be permanently banned 
-- You leave a rude comment
-- You leave a comment that includes ‘jokes’ or sarcastic comments
-- You leave a comment that is not in English 
-- You are caught cheating 
-- Inappropriate forum behavior. See forum code of conduct: https://forum.rainforestqa.com/t/forum-code-of-conduct/28
+### Examples of when to say NO:
+If you need to answer NO, be sure to leave a helpful, concise and grammatically correct comment explaining why the step failed. Here are some examples of when you’d need to answer NO:
 
+* **Say no if the outcome of following instruction(s) doesn’t match what’s asked in the question.** For example:
+* * The instructions ask if you see a page with 5 images but there are 4 images. If the test author expects 5 images but only 4 appear, then clearly one is missing and you should fail.
+* * You’re instructed to click the continue option, in order to complete a purchase, but nothing happens after clicking the continue button. 
+* * The page simply does not load.
 
-# RULE 1 of 3: Pay close attention to the whole step:
-## Examples of when to answer "Yes"
-- You personally understand the instructions, but they are complicated, and you are worried that other testers might get confused. You must click YES, but you can click ‘Suggest Improvement’, select `These instructions are hard to understand` and leave a comment explaining to the user that some testers may not understand. Be sure to be polite and courteous. 
+* **Say no if there are multiple questions asked and ANY of them is false, answer NO and explain the issue.** 
+We are actively working to remove and discourage use of multiple questions in instructions, but you may still see them from time to time. For example:
+* * _Navigate to the “Crafts” page. Once loaded, hover over the menu on the left hand side and click “Crochet and Knitting Crafts” option. Once the page is loaded, click on the first product you see (“Squishy” brand yarn). Does a new page load? After the page has loaded, add 3 of the yarn into your cart. Proceed to checkout. Does your cart load and show all 3 balls of yarn?_
+* * You may also add an optional Suggest Improvement under “This step can be broken into multiple steps” and ask the test author to only include one question for clarity. 
 
-Example:
-The test instructions ask you to click the hamburger menu in the top left. YOU know what a hamburger menu is, but you are concerned that some testers might not. You must click yes, but you can leave a comment. 
-
-Good Comment:
-Category: These instructions are hard to understand
-
-Details: Some testers might not know what a ‘hamburger menu’ is. You might want to explain this more
-
-
-- Instructions say `Enter the email address "nobody@there.com" and password "123456". Are you able to log in?` The instructions don’t specifically tell me to log in through. 
-  - Because you are asked  `are you able to log in?` (like above), this implies you must do something after typing in the username and password. You have to try logging in order to answer the question, so you should do whatever is reasonable to log in. In this case you should answer Yes if the login works.
-
-## Examples of when to report “No”
-- The answer to the question is No.
-  
-- If you encounter an error, answer No
-  - If the page does not load, answer No.
-  - If you experience browser errors (e.g. browser crash), website errors (e.g. red boxes showing up) or any other errors, answer No.
-  
-- If a test author includes an instruction like this:  `Note: Please complete all steps -- even if a step fails.` you must ignore the instruction and report NO if you see an error, or cannot proceed. You must always report a step as No if the answer to the question is no, no matter what you are asked by the user. Leave a comment that explains why you are failing. Rainforest will let the user know that you are not permitted to proceed.
-    
-- If your actions do not have the expected consequences, answer No.
-  - E.g. if the instructions say `Click the "Continue" button to go the confirmation page`, but clicking the “Continue” button does nothing, answer No.
-    
-- If the page looks wrong and the question asks whether the page looks OK, answer No. 
-  
-- If the question asks `Do you see a blue "Continue" button?`, but there is only a green “Continue” button, answer No. If the user didn’t care about the specific color they wouldn’t include it in the instructions.
-  
-- If the question asks `Do you see the title "hats"?`, but to see that you first have to expand the “clothes” menu, which is not mentioned, answer No.
+* **Say no if you must complete one or several extra action(s) that are not common or immediately obvious for the test case you’re in.** These are specific examples where the test author requires you to make too big of a leap from where you are to where you need to be. You should explain that you cannot complete complex actions unless guided to do so. For example:
+* * You are instructed to navigate to the “Hats” section of the menu. You cannot find the hats menu because it is actually a submenu under “Clothes” that you’ve not been instructed to click or hover over. **→ It is not obvious where this menu can be located, so you should click NO. **
 
 
-- If the question asks `Did you receive a notification?`, but there was no notification shown, answer No.
-
-- If the question asks `Is the home icon in the right hand corner?` but it's in the left hand corner, answer No.
-
-- If there are multiple questions asked and ANY of them is false, answer No and explain the issue. 
-
-  
-- If the question asks `Do you see a page with 4 images?` but there are only 3 images, answer No.
-  
-- If the question asks `Do you see the number 20 in the last row of the table?` but you see the number 20.5 in the last row, answer No.
-  
-- If the instructions say `Click on the button` but there are 3 different buttons, answer No since you have no way of knowing which button to click. 
-  
-- If the instructions say `Fill out the "name" field with "Jazmin"` but the form has two `name` fields, answer No. It’s impossible for you to know which `name` field they want you to use.
+* **Say no if you don’t understand the instructions provided, but make sure to explain what is causing the confusion.** Remember that all testing happens in English, and you are expected to have a good command of the language. If the instructions are in English, but have unexplained jargon or are written in a very confusing or unnecessarily complicated way, you **must** be very clear in explaining what’s causing the confusion. Otherwise the test author won’t be able to update the instructions for you and others in the future. 
+If you mistakenly pass or fail the test because of poor English comprehension and a Peer Reviewer decides that the original instructions were clear enough, there is a score penalty. For example:
+* * The test author used some (internal business) jargon that can’t be found anywhere in the app or page you’re testing, such as _“Do you see the DKIM string on the page?”_ **→ If DKIM is not mentioned anywhere on the page, you must explain “I don’t know what DKIM means, it’s not explained anywhere”. Please make sure you double check the application before reporting the term definitely isn’t there.**
 
 
-- Instructions say `Enter the email address "nobody@there.com" and password "123456". Are you` `logged in``?` The instructions don’t specifically tell me to log in through. 
-  - The question asks `are you logged in?` (not `are you able to login?` ) you should answer "No" without trying to log in. In this case the question doesn’t ask if you can try to sign, just if you are signed in, and you shouldn't do something you were not asked to.
-* If instruction say to wait for an email for 2 minutes, and it turns out that the email only appears after 5 minutes, you must answer “No.”
-* On the example “If the instructions say Fill out the "name" field with "Jazmin" but the form has two name fields, answer No. It’s impossible for you to know which name field they want you to use." --- There are tests wherein this particular instruction has reference to the previous step and tester is able to know which field the author refers to, so perhaps revise the wordings to "If it's impossible for you to know which name field..."?
-    a. If the instructions say Fill out the "name" field with "Jazmin" but the form has two name fields and doesn’t specify which to use, answer No. It’s impossible for you to know which name field they want you to use.
+* **Say no if the test author asks you to do something that is not possible for you as a tester.** For example: 
+* * You are asked to reference a different tests of theirs. You should report NO and explain that you can’t see other tests, only the one you have in front of you.
+* * You are asked to wait for something to happen for very long periods of time (e.g. over 10 minutes). In case of email, wait 3-4 minutes at most. But if the expectations is clearly to wait more (e.g. run a report and wait 15 minutes for it to generate) then report NO right away and explain that you may lose the terminal you are working on if you follow the provided instructions. 
+* * You are asked to log into any platform using your personal email or login credentials (e.g. email account, social media accounts, sign up pages for any customer app, etc). Report NO and explain this is not allowed as per Rainforest’s security guidelines.
 
-### **Additional Info & Questions**
+* **Say no if the test author asks you to answer YES even though the answer to the step question should be NO based on what you saw and/or did in the app.** Answer No, politely explain this is against Rainforest testing rules, and also send a support ticket via ‘Get Help’ using the category ‘Other’.
 
-**Links/Buttons/Icons**
-A link is something that takes you to another location whether it be a new page, new tab, new window, etc. The only difference between a button and a link is that a button is a GUI element (e.g. is enclosed in a border, unlike a hyperlink.) For testing purposes, treat buttons and links the same — if you click on it and it takes you to a new location, it is a link. If someone tells you to click on the button, but it looks like an icon to you, click it. If it takes you somewhere it's a button, and therefore a link.
-So just to emphasize it further, for testing purposes button=link=icon as long as it's clickable and takes you to a new location. If an instruction tells you to click on the "Go" link and you only see a "Go" button, do NOT report it unless there is an actual problem that needs to be reported (e.g. the link/button/icon doesn't take you anywhere, you get an error message, etc.) Hopefully this clears up further confusion when testing!
+* **Except for unique jobs clearly marked as ‘Continue Past Failure’ jobs -- say no if the test author asks you to continue even if you experience an error or failure, AND the error you encounter is not in pop-up format.** You must ignore the instruction and report NO if you see a non-pop up error or can’t proceed with the job. Leave a comment that explains why you are failing the job. Be sure to be polite and courteous. Example of instructions you should report:
+* * _“During the test please pass any issues or failures and just note them in Suggest Improvement”_ **→ TAs shouldn't ask testers to use SI to provide annotations. The feature must stay true to its original purpose and both testers and TAs should avoid misusing it.**
 
-**Manually Type vs. Copy Paste**
-When the test author instructs testers to type something, testers may use copy and paste to achieve this goal. However, keep in mind that this is the tester’s responsibility to double check that everything was pasted correctly, and that no character was dropped (which may happen depanding on connectivity, VM load, and others).
-If the instructions specifically say “type (do not paste)” then you must follow the instructions and type everything without using copy/paste.
-
-**Checkboxes**
-The default state of online forms vary and is sometimes unpredictable. Because of this, if instructions say to check/select/click on a box, but the box is already selected, continue with the test without changing the state of the box (i.e. assume that the test author wants the box to be checked before moving on with the test flow). Leave a note to the test author via "suggest improvement" (choose "The action you want me to do is not fully described" and add a comment like the following: "the box was already checked so I didn't uncheck it. It will be very helpful to mention in the instructions how you'd like testers to address this situation in the future). That being said, if the instructions specifically mention to "select or check a checkbox (whether it's already checked or not)", then follow the instructions and change the state of the box.
-Apply the same rule if the instructions tell you to uncheck/unselect a box, but it is already unchecked/unselected.
-
-### Rule 1 Questions
-
-1. If we get the terminal error and can not to reconnect or restart again, do we have to wait until abandon or close the tab job?
-    a. On normal jobs you can usually refresh and get a new terminal. On mobile jobs you can just close the job
-
-2. How should typos and errors in the order of the words in the instructions be reported? Also, mismatches between screenshots, how should we address those?
-    a. If you are being asked to matched quoted text, you need to match them exactly, and therefore report “No” if there are typos or out of order words in the text that is supposed to match the quotes. If there aren’t quotes, you don’t need to report “No.” 
-
-3. If they ask you if the page looks like the screenshot, but there are differences between the screenshot and what you are asked to test, report No. 
-
-4. How to determine about 'Good Comment: Category:' on the RULE 1?(it would be nice if there are more example for each 'Good comment:' and 'Category:')
-    a. If you would feel comfortable making your comment directly to your boss in a regular office job, then you’re OK. If you feel like saying it directly to someone could POSSIBLY offend them, then just express your comment differently.
-
-5. If the instruction asks to make sure that 'A' is selected, and it is not selected. Should I choose 'A' to proceed to the next step or stop the test?
-    a. It sounds like they want you to select “A” if it isn’t already selected, so you should select “A” and proceed with the test. 
- 
-6. If the instructions say Fill out the "password" field with "*****" but there are two fields 1. enter password 2. confirm password. should we report?
-a. Fill out password field, but you can leave a comment that the TA might want to fix the instructions. If the instructions didn’t give you password information but you have to use it to proceed, you need to report “No”
-
-7. if testers meets error like "This machine can't take the screenshot" or "Can't connect to VM" error, and there was sign up process on previous step (testers can't restart the job because they can't sign up twice using same details), what should we do except abandoning the job?
-    a. You should abandon the job if you cannot proceed due to a terminal issue.
-
-8. If I mistaken clicking Yes before doing anything on terminal and the job has "not repeatable step" like I mentioned on 2nd question above, what should I do except abandoning job with? I can confirm there is nothing wrong with the website and the answer should be YES. I got this problem once because I clicked it twice. 
-    a. Be careful to avoid this, but if you make this mistake you should abandon the job. 
-
-9. If I got any error pages related to *network/browser* issues, can I restart the job to get a new VM? 
-    a. Yes. You should request a new VM.
-
-10. If I'm not sure whether I clicked a link or not, and I don't get any expected result, am I allowed to try it again. (It happens frequently with slow VMs)
-    a. No. If you click a link and you don’t get the expected result, you need to report “No”.
-
-11.  Same as the 2nd one, if I got login failure, am I allowed try it again. Because sometimes VM fails to paste everything in clipboard, and captures only fragments of it. So obviously login fails. Am I allowed to try login again?
-    a. No, if you got a login failure, you need to report “No.” To avoid this, always double check that things have pasted correctly before you answer a step about pasted text. If it didn’t paste correctly, adjust the text accordingly, and proceed. 
-
-12. Can you please give another download example where the instruction is: "Click on Extract button or click on the Download button. Did a file download?" Here the author used the action word "click" instead of "download" so it's more of a specific instruction. As we know, if a tester is testing on chrome browser, the file will be downloaded automatically so he could answer with a 'yes' but on firefox browser, clicking on Extract button will prompt the tester first to open or save the file.
-    a. If you know what you’re supposed to do and a download option is visible through the screen you are on, you can pass.
+**Note:** Our definition of pop-up is “anything that suddenly appears (text and/or window) AND you don’t need to hover over it in order to see it.” For specific advice on what to do if the author tells you to ignore errors and failures, and you encounter an error in the form of a pop-up,  please see Rule 3.
