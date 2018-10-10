@@ -29,7 +29,7 @@ See our documentation on general guidelines on [when to use Suggest Improvement 
 # Rule 2 of 3: Pay Close Attention to Quotes & Placeholders 
 Quotes are used to indicate specific text or values to look out for, and Placeholders stand in for variable text that will populate in the app you’re testing. This is a very important rule, especially when it comes to exact matches. Some functionality may simply not work if certain criteria aren’t met.
 
-**What clients want:** With minor exceptions, it means the test author wants you to check that the text or values within quotes appears exactly as such in the app or that a certain value may be present in the app that they can’t specify exactly, so they will use a placeholder.
+**What clients want:** With minor exceptions, it means the test author wants you to check that the text or values within quotes appear exactly as such in the app or that a certain value may be present in the app that they can’t specify exactly, so they will use a placeholder.
 
 **What this means for you:** You must understand that words in quotes need to be matched exactly to the client’s specification, with minor exceptions (e.g. capitalization differences and where automatic number formatting comes in, as described later), and that placeholders can be placed both inside and outside quotes. You should also know that this is one of the hardest rules to enforce, and that human error may be present through typos, unfinished quotes, or other types of placeholders used. For that, we added several examples below. 
 
