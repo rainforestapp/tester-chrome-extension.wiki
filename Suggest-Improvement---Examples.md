@@ -1,6 +1,6 @@
-While we do recommend using the Suggest Improvement feature in certain cases,  it is not required and your work will not be rejected if you do not use it. If you choose not to use Suggest Improvements, follow the instruction to the best of your ability and answer Yes or No accordingly. Whenever you answer “No”, always be sure to leave a clear and concise comment about the issue you experienced.
+While we do recommend using the Suggest Improvement feature in certain cases,  it is not required and your work will not be rejected if you do not use it. If you choose not to use Suggest Improvement, follow the instruction to the best of your ability and answer Yes or No accordingly. Whenever you answer “No”, always be sure to leave a clear and concise comment about the issue you experienced.
 
-Read on for some general guidelines on how to use Suggest Improvements. See Rules 2 & 3 to learn how this feature should be applied to quotes, placeholders, and pop-ups! 
+Read on for some general guidelines on how to use Suggest Improvement. See Rules 2 & 3 to learn how this feature should be applied to quotes, placeholders, and pop-ups! 
 
 ## Suggested Improvement Basics
 * Suggested Improvement should not be used to move forward with a step that should be failed for any reason
