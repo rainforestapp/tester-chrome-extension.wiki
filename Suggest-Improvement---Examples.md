@@ -2,8 +2,8 @@ While we do recommend using the Suggest Improvement feature in certain cases,  i
 
 Read on for some general guidelines on how to use Suggest Improvement. See Rules 2 & 3 to learn how this feature should be applied to quotes, placeholders, and pop-ups! 
 
-## Suggested Improvement Basics
-* Suggested Improvement should not be used to move forward with a step that should be failed for any reason
+## Suggest Improvement Basics
+* Suggest Improvement should not be used to move forward with a step that should be failed for any reason
 * Please remember that SI comments should be left in **English only**
 * **Rude or unhelpful comments will not be tolerated, and can lead to your account being blocked.** You can find examples of helpful and unhelpful comments in the “Examples of when to apply each category” section below. 
 * Any VM issues should be reported to Rainforest staff through a help ticket, not in SI comment
