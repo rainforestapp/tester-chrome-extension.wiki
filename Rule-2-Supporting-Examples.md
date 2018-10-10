@@ -4,7 +4,7 @@ Quotes and Placeholders are important pieces of the test writer toolbox, so chan
 ## Examples of when to say YES:
 **Answer yes if all relevant aspects of the quoted text match what you see on the page, and placeholders are used correctly. For example:**
 * The instructions say _Look for the "log in" button_ and the button says LOG IN **→ remember that capitalization differences should not be reported or mentioned with Suggest Improvement.**
-* The instructions ask _Do you see a message that says "_ Users Online"?_ and you see the message _37 Users Online_ **→ answer YES and remember that it’s okay for customers to use _ placeholders within quotes** 
+* The instructions ask **Do you see a message that says "_ Users Online"?** and you see the message "37 Users Online" **→ answer YES and remember that it’s okay for customers to use _ placeholders within quotes** 
 * The instructions tell you to _Enter "123456789" into the online form_ and the number automatically formats to 123-456-789 after you enter it **→ remember that common, automatic formatting doesn’t need to be reported**
 * The instructions tell you to _Enter "08/15/2018" into the online form_ and the field is already formatted as / / (i.e. dashes are already included) → **remember that common, automatic formatting doesn’t need to be reported** and you just need to enter the numbers in each section. This may also apply to separation using spaces. 
 * The instructions ask _Click the "Create" button_ but you see a button that has Create with a symbol next to it (e.g. +Create) **→ even though there is other content around “Create”, in this case a + symbol, the quoted text is a match.** 
