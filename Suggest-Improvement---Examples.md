@@ -1,45 +1,55 @@
-# Leaving ‘Suggest Improvement’ comments:
-## Examples of good comments
--  If you see a typo in text that is not in quotes, you should click “Suggest Improvement”, select `I see an additional problem that is not asked as part of the question` and write a note explaining what you see. Be sure to be polite and courteous.
-  - If the instructions ask `Click on the login button` , but there is only a “loginn” button, answer Yes, but leave a comment explaining the typo.
+While we do recommend using the Suggest Improvement feature in certain cases,  it is not required and your work will not be rejected if you do not use it. If you choose not to use Suggest Improvements, follow the instruction to the best of your ability and answer Yes or No accordingly. Whenever you answer “No”, always be sure to leave a clear and concise comment about the issue you experienced.
+
+Read on for some general guidelines on how to use Suggest Improvements. See Rules 2 & 3 to learn how this feature should be applied to quotes, placeholders, and pop-ups! 
+
+## Suggested Improvement Basics
+* Suggested Improvement should not be used to move forward with a step that should be failed for any reason
+* Please remember that SI comments should be left in **English only**
+* **Rude or unhelpful comments will not be tolerated, and can lead to your account being blocked.** You can find examples of helpful and unhelpful comments in the “Examples of when to apply each category” section below. 
+* Any VM issues should be reported to Rainforest staff through a help ticket, not in SI comment
+* You can never be too polite when leaving a comment :)
+
+## Suggest Improvement Categories 
+* This step can be broken into multiple steps
+* These instructions are hard to understand
+* The action you want me to do is not fully described
+* I see an additional problem that is not asked as part of the question
+* There was an unexpected pop-up in this step
+
+**Note:** While we recommend the use of Suggest Improvement in certain situations, it is not required. If you choose not to use SI, follow the instruction to the best of your ability and answer Yes or No accordingly.
+
+## Examples of when to apply each category 
+### This step can be broken into multiple steps
+**Instructions:** Navigate to the “Crafts” page. Once loaded, hover over the menu on the left hand side and click “Crochet and Knitting Crafts” option. Once the page is loaded, click on the first product you see (“Squishy” brand yarn). Does a new page load? After the page has loaded, add 3 of the yarn into your cart. Proceed to checkout. Does your cart load and show all 3 balls of yarn?
+* **Helpful:** Having multiple questions in one step can be problematic, since it’s possible that the answer to one question could be “yes” while the answer to the other could be “no”, and we don’t have the ability to provide more than one answer per step. You may receive more accurate results if you break this up into two separate steps with one question each. 
+
+* **Not helpful:** This job is unfair to testers! This user always asks many questions in a step, it is very annoying and difficult to follow.
+
+### These instructions are hard to understand
+**Instructions:** Please fully read the instruction set before you begin the execution of the step, paying particular attention to the provided note and GIFs *** In the title, enter "Hello Tester867910". In the message section, type the message with special characters "Hi, Let's take a survey to decide the location for our next trip!!". Click on "insert placeholder" and add in "Add first name" by clicking on it. Please also click "Attach Document" and upload a file from the sample_media folder, and then click "Attach Photo" and upload an image from the sample_media folder. Note: After clicking Attach Document or Attach Photo buttons, click the Upload File button and in the file chooser window that appears navigate to the sample_media folder and pick a file or image from there. See gifs for reference : screenshot | screenshot. Does the text and photo display and were you able to attach the file?
+
+* **Helpful:** These instructions are difficult to follow.  I needed to read them a few times in order to retain & understand everything before beginning the execution of the step. It may help to simplify these instructions by breaking up some of the longer sentences and removing  quotes & other symbols (e.g. ****) where they aren’t completely necessary.
+
+* **Not Helpful:** these steps are too complicated! clients test are always poorly written and its impossible to know what you want us to do.
+
+### The action you want me to do is not fully described
+**Instructions:** Navigate to the “Dinner” menu. Were you able to download the “Dinner” menu?
+
+* **Helpful:** There is an additional “Download file” button to click that is not mentioned in the steps here. For clear and explicit instructions you may want to include this information. 
+
+* **Not Helpful:** instructions aren’t clear, we testers are not mind readers and don’t have access to crystal balls to guess what steps we need to take in between
+
+### I see an additional problem that is not asked as part of the question
+**Instructions:** “Scroll down the page and look for the social sharing buttons? Do you see the buttons in a single line at the bottom?”
+
+* **Helpful:** When reading through the page, I noticed that “working” is misspelled in the second paragraph.
 
 
-- If the page looks wrong (e.g. styling is weird), but you can follow the instructions exactly and the question does not ask about the overall look of the page, answer Yes, but click “Suggest Improvement”, select `I see an additional problem that is not asked as part of the question` and write a note explaining what you see. Be sure to be polite and courteous.
+* **Not Helpful:** there is a misspelled word on the page
 
+### There was an unexpected pop-up in this step
+**Instructions:** Click 'Learning'. Has another page loaded?
 
-- If there are multiple questions asked and ALL of them are true, answer Yes, but click ‘Suggest Improvement’, select `This step can be broken into multiple steps` and leave a comment explaining to the user that it’s better to have one question per step. Be sure to be polite and courteous. 
+* **Helpful:**  I was asked to confirm to leave the page after clicking ‘Learning’ as instructed. I confirmed in order to move forward.
 
-
-- If you are asked to download a file, but you must click a download icon before the download menu appears. This is still part of the download process, but some testers might be confused. You must click YES, but click “Suggest Improvement”, select `The action you want me to do is not fully described` and write a note explaining what you see. Be sure to be polite and courteous.
-
-**Good comment example:**
-* Category: This step can be broken into multiple steps
-* Details: Testers can sometimes be confused by multiple questions in one step. It may help you to split this into more steps.
-
-## Examples of bad comments
-- Rude or unhelpful comments will NOT be tolerated. You must say your comment in a helpful and constructive way. 
-
-**Bad Comment:**
-* Category: This step can be broken into multiple steps
-* Details: This test is unfair to testers. This user always asks many questions in a step and it is very annoying and unfair.
-
-## Suggest Improvements
-
-1. When for some reason, a click or sometimes because the virtual machine is slow and we took one step more, we can take a step back and mark a note about the reason why was made only a step back This would not apply to the errors, if I gave a bad click, does not apply, applies when I only give next, or double click, the idea is that it is very large jobs we have the option to return at least one step, nothing else 1 step in Every job for some small mistake
-    
-    a. This really isn’t related to suggesting improvements. It sounds like you want to undo a result you clicked if you make a mistake. Rainforest will have to consider this as a feature request some other time.
-2. RF has thousand members, I'm still confused how to determine the instruction can't be understand by other users. How if this rule applying to user it self so it's easier to determine we should leave a comment or not?
-
-    a. If you read the instructions and feel that they’re hard to understand, (even if you figure it out) or if you see problems with the instructions, or they seem to be asking you to do something that is not part of the rules, you can leave a helpful comment to give the TA feedback.
-3. Does the terminal problem like slow loading page can also reported on this feature or we should report it on other place?
-
-    a. No, you should let Rainforest know, not the TA. If you experience these kinds of problems, reporting them to Tester Support is the right approach.
-4. I think the "good comments" and "bad comments" part in the multiple steps category is a little confusing because it's all very subjective and it can lead to a lot of misunderstandings. What sounds completely neutral and respectful to someone can be perceived as rude by someone else. Wouldn't it be better to remove the comments for that category since it already describes the problem? Just to be clear, I mean that one specifically, not the rest. Thanks. 
-
-    a. We can consider this if it causes confusion. Basically, be as polite as you possibly can in your comments. You can never be too polite.
-5. Testers might give them the idea to just use the Suggest Improvement feature to report instructions that are against the rules such as mismatched text inside quotes since they understand the instruction anyway. Probably, it should be emphasized in this section that this feature is not meant for that.
-
-    a. You will be banned if you misuse the comments to get around the rules. Follow the rules, and use the comments to provide extra information. We monitor how they are used, and by which testers.
-6. I was part of the beta test group and I've raised this example in that survey as well. I feel that the feedback category "The action you want me to do is not fully described" is very vague and going to lead to a lot of inconsistent results. Until now we were told to follow the instructions exactly and only perform actions mentioned in them - we were interpreting this very strictly. For example, the test asks to download a pdf document and to perform a check in that file. The next step asks to perform an action on the website tab but we are still inside the pdf file and there is no mention of switching back to the website tab. We would report this as changing to the original tab is not mentioned. I feel with this new feedback option some testers will add a comment and pass this step, while others will still think that doing so would break the rules. There will certainly be a lot of discussion on the forum on when it is ok to pass a step with this new feature and when it's against the rules. It's adding a bit of uncertainty, I feel.
-
-    a.  If you need to perform extra actions to complete a task that are not explicitly defined (opening a menu to find a download option when the instruction just says ‘download’, or needing to figure out that you need to go back to a previous page in order to complete the action you’re asked) you should say NO. If the instructions are actionable from the page you’re on(download icon is present and you click it, but you need to click to save the file for the download to begin, which isn’t explicitly explained) you do not need to report this
+* **Not Helpful:** I closed a pop up
