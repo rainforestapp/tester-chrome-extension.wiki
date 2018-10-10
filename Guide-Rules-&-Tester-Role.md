@@ -12,7 +12,7 @@ Think back to when you were in school - teachers probably advised you not to rus
 * Sometimes actions may differ slightly from what you see in the testing environment because companies update their software all the time, and subtle changes aren’t instantly reflected across all of the client’s test cases. Anecdotally, we know clients want testers to focus on the question asked and whether you can confirm it (and let them know if a button has changed location compared to what the instructions say, for example).
 
 ## How to Apply This Rule
-* While it’s important you follow the instructions, there is an emphasis on the **question** asked because it’s designed to check that functionality you are testing works. 
+* While it’s important you follow the instructions, there is an emphasis on the **question** asked because it’s designed to check if functionality you are testing works. 
 * Make sure **you** understand what you should do, and the question you are asked to confirm. Think about the instructions and the question you need to answer every step of the way.
 * Only click YES if **you** fully understand the instructions and the question, if you followed them exactly, and if the answer to the question is YES. Otherwise, click NO.
 * If the test author asks you to remember some information for a future step, make sure to do so. **You can always hover over previous step numbers and see the instructions again**, and must make use of this functionality. If you weren't explicitly told to remember, and all the information needed was offered upfront in a previous step instruction that can be hovered over, you shouldn’t fail the step.   
