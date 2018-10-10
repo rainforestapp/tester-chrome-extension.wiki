@@ -22,7 +22,7 @@ Quotes and Placeholders are important pieces of the test writer toolbox, so chan
 
 **Say no if the instructions use a symbol other than _ as a placeholder and they don’t explain and/or it’s not obvious from instructions that some other symbol or character is supposed to act as placeholder.**
 
-**Say no if if you see any difference in spelling, words, or punctuation within the quotes.** For example…
+**Say no if you see any difference in spelling, words, or punctuation within the quotes.** For example…
 * The instructions say _Click the "Run tests!" button_, but the button says Run test without the second s or !
 * The instructions ask _Do you see a "Log In" button?_, but the button says login as one word
 * You enter a value into a field, but the value is transformed to a different value after you enter it (e.g. you are asked to enter or match“$327” (dollar value) but it turns into “£327” (pound sterling). 
