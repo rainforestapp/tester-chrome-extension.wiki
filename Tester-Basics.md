@@ -2,7 +2,7 @@ This article will recap some of the basics about being a tester at Rainforest, a
 
 ### Tester Role Overview
 
-Below you will find a general overview of your role as a Rainforest tester, when your work will be rejected, and what behaviors could result in a ban from Rainforest. You will also find a link to our Glossary of Terms where you can find definitions of common testing terms our customers use. 
+Below you will find a general overview of your role as a Rainforest tester, when your work will be rejected, and what behaviors could result in a ban from Rainforest. You will also find a link to our [Glossary of Terms](https://github.com/rainforestapp/tester-chrome-extension/wiki/Glossary) where you can find definitions of common testing terms our customers use. 
 
 ### Your Role as a Rainforest Tester
 
