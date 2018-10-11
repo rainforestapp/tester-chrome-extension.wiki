@@ -133,14 +133,18 @@ Question: Did “{{field1_random.text}}” populate the “Summary” field?
 
 ### 4. Enter / Fill in
 When you are instructed to ‘enter’ something, you can default to copying and pasting the value into an input field specified in the instructions. This also applies to fields that have placeholder text or previously entered text.
+
 Example Step:
 Action: Into the “Reminder” field, enter “Do not leave toast in the toaster unattended”.
+
 Question: Did the field populate with the text “Do not leave toast in the toaster unattended’?
 
 ### 5. Type in:
 When the test author specifically instructs testers to "type” something (or “start typing” something), testers should manually enter this information as instructed, because the test author may not want the tester to use copy+paste in this instance. Testers may use copy+paste if the instructions do not specify how details are to be entered.
+
 Example Step:
 Action: Type in “This is a test.” into the field underneath the “Category” header.
+
 Question: Was “This is a test” successfully entered in to the field?
 
 ### 6. Download
