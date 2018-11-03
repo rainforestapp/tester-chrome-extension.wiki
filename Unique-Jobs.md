@@ -1,1 +1,0 @@
-We have moved our help center from GitHub to a new site with Zendesk. You’ll find our new help center here: https://testersupport.rainforestqa.com/hc/en-us. Please update any bookmarks with the new link.
